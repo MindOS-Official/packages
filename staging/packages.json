@@ -1308283,17 +1308283,27 @@
   },
   {
    "name": "python3-motor",
-   "version": "2.3.0",
+   "version": "3.6.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "full-featured, non-blocking MongoDB driver - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-motor-2.3.0-1-x86_64.mind",
-   "sha256": "4a5663ba00fd5fa93d32477c09c910b39ecb577372a8370a67466a02b38fa487",
-   "size": 44084,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-motor-2.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-gridfs",
+    "python3-pymongo (>= 4.10.1-1)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-motor-3.6.0-2-1-x86_64.mind",
+   "sha256": "5056aef0abce53fcd6a256d5af5be5a665af5156c33d38ac322c7c450fcd3694",
+   "size": 81883,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-motor-3.6.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-mouseinfo",
@@ -1310255,31 +1310265,48 @@
   },
   {
    "name": "python3-namecheap",
-   "version": "0.0.3",
+   "version": "0.0.3-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "API library for DNS provider Namecheap (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-namecheap-0.0.3-1-x86_64.mind",
-   "sha256": "b36cd5805eebba74bd93f54aea972cabc3e64351d14f9c1795fd0e1065cefb85",
-   "size": 7569,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-namecheap-0.0.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-requests",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-namecheap-0.0.3-4-1-x86_64.mind",
+   "sha256": "ae5eecedd94c07dd1abed09239f66b16905116bb53bcce7ed192a92d13134c3d",
+   "size": 10611,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-namecheap-0.0.3-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-nameparser",
-   "version": "1.1.3",
+   "version": "1.1.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python 3 module for parsing names into individual components",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-nameparser-1.1.3-1-x86_64.mind",
-   "sha256": "1179e204f2b86320c2504c09b7ed88bd2f64c717df3096d3f63227ef5f4cd7f6",
-   "size": 26476,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-nameparser-1.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-nameparser-1.1.3-1-1-x86_64.mind",
+   "sha256": "733fb3ee13cbbb21c5ea4dcb25472b7852f3e3587a66cc405775ff827f50c2bf",
+   "size": 27733,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-nameparser-1.1.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-nanobind",
@@ -1310494,17 +1310521,34 @@
   },
   {
    "name": "python3-navarp",
-   "version": "1.6.0",
+   "version": "1.6.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Navigation tool for ARPES data (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-navarp-1.6.0-1-x86_64.mind",
-   "sha256": "5945232d023c5ced7d7c235dac0e2b139c39dad818f0bfd95ade135201f5cdb9",
-   "size": 90325,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-navarp-1.6.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-igor2",
+    "python3-click",
+    "python3-colorcet",
+    "python3-h5py (>= 2.9.0)",
+    "python3-matplotlib (>= 3.1.0)",
+    "python3-numpy",
+    "python3-pyqt5",
+    "python3-scipy",
+    "python3-yaml",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-navarp-1.6.0-4-1-x86_64.mind",
+   "sha256": "516867ccdef504b14b1e80d71a3af1ac50ea56dc40b7cab2725710b6ce48184b",
+   "size": 95098,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-navarp-1.6.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-nb2plots",
@@ -1311039,17 +1311083,26 @@
   },
   {
    "name": "python3-netfilter",
-   "version": "0.6.4",
+   "version": "0.6.4-4",
    "release": "1",
    "architecture": "x86_64",
-   "description": "Python module for manipulating netfilter rules (Python 3)",
+   "description": "Python module for manipulating netfilter rules",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-netfilter-0.6.4-1-x86_64.mind",
-   "sha256": "88bb4c114f2063f638580114516cb06ad517deac376f31b8a4802c8b9e4b835f",
-   "size": 9035,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-netfilter-0.6.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any",
+    "iptables"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-netfilter-0.6.4-4-1-x86_64.mind",
+   "sha256": "6c4ae4a750bfb7ca31701a3fcafcee865e62e51846ffd7ba1844d64fb8cb380e",
+   "size": 11355,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-netfilter-0.6.4-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-netfilterqueue",
@@ -1312507,17 +1312560,29 @@
   },
   {
    "name": "python3-normality",
-   "version": "2.5.0",
+   "version": "2.6.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Micro-library to normalize text strings in Python",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-normality-2.5.0-1-x86_64.mind",
-   "sha256": "4346a8a5c507f10b966a97b53f25f78241ef9e62c3ed252bbd345dec0287e172",
-   "size": 14698,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-normality-2.5.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-banal",
+    "python3-chardet",
+    "python3-charset-normalizer",
+    "python3-text-unidecode",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-normality-2.6.1-1-1-x86_64.mind",
+   "sha256": "230228de76872c4f7e0f116a262e0900909f94840814c12f75f76cc03ef1435a",
+   "size": 16566,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-normality-2.6.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-nose",
@@ -1315250,17 +1315315,26 @@
   },
   {
    "name": "python3-openid-cla",
-   "version": "1.2",
+   "version": "1.2-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenID CLA extension for python-openid (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-openid-cla-1.2-1-x86_64.mind",
-   "sha256": "fd4346f369bd2f819dc6016e5d7a37458181f5d18c7836ec04af4724fd5c2404",
-   "size": 4370,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-openid-cla-1.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-openid",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-openid-cla-1.2-4-1-x86_64.mind",
+   "sha256": "14301d887f4fee45a3509b6d2e05bd4692024366e6a7d9ba169dfe20795f3840",
+   "size": 5607,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-openid-cla-1.2-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-openid-teams",
@@ -1317625,17 +1317699,34 @@
   },
   {
    "name": "python3-oslotest",
-   "version": "1:4.5.0",
+   "version": "1:5.0.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack test framework - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-oslotest-1:4.5.0-1-x86_64.mind",
-   "sha256": "15723d1c9d42f1a14bae8fbb89b821a167cfbcc65e9fdd33e0cd471452cefc2f",
-   "size": 18213,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/python3-oslotest-1.4.5.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "python3-debtcollector",
+    "python3-fixtures",
+    "python3-os-client-config",
+    "python3-pbr",
+    "python3-stestr",
+    "python3-testtools",
+    "subunit",
+    "python3-subunit",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "python3-oslotest-1:5.0.0-4-1-x86_64.mind",
+   "sha256": "604a4b001cc92188d22b219d0c07fd4a8f108458a0b74a2a2d8c29fe76b314dd",
+   "size": 20062,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-oslotest-1.5.0.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-osmapi",
@@ -1318296,17 +1318387,25 @@
   },
   {
    "name": "python3-pager",
-   "version": "3.3",
+   "version": "3.3-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "terminal/console pager module in pure Python - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pager-3.3-1-x86_64.mind",
-   "sha256": "6eb134f3671495e9cfb9b4140ef38b14165fa4350a3a2acb59929b13891edbba",
-   "size": 10316,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-pager-3.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pager-3.3-3-1-x86_64.mind",
+   "sha256": "8db987aef0bbfd86ea71d782610dbea8afdae180992314d6093a82bdd3994d61",
+   "size": 11493,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pager-3.3-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-paginate",
@@ -1318798,17 +1318897,30 @@
   },
   {
    "name": "python3-panwid",
-   "version": "0.3.5",
+   "version": "0.3.5-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Useful widgets for urwid",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-panwid-0.3.5-1-x86_64.mind",
-   "sha256": "0b020fc675d9552d4d604f664523182ec70c97574be4fb69aac1b34171c4c04c",
-   "size": 61491,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-panwid-0.3.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-orderedattrdict",
+    "python3-raccoon",
+    "python3-urwid",
+    "python3-urwid-readline",
+    "python3-urwid-utils",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-panwid-0.3.5-3-1-x86_64.mind",
+   "sha256": "7304ab543790c89e0a94f1d95fa560e11577e2e399c45884966ffa755e0a7122",
+   "size": 62521,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-panwid-0.3.5-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-papermill",
@@ -1319505,17 +1319617,25 @@
   },
   {
    "name": "python3-patch-ng",
-   "version": "1.17.4",
+   "version": "1.17.4-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Patch NG (New Generation)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-patch-ng-1.17.4-1-x86_64.mind",
-   "sha256": "f00e51aa36b60b47cd22d5eb0ebd6a3b83aa3e3c94c722a244e720994fdba11d",
-   "size": 18916,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-patch-ng-1.17.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-patch-ng-1.17.4-3-1-x86_64.mind",
+   "sha256": "e2bc14334d70987a79bad876652aeef8111e7265b73df82e7db63661eae56bbe",
+   "size": 20671,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-patch-ng-1.17.4-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-path",
@@ -1319725,17 +1319845,38 @@
   },
   {
    "name": "python3-pattern",
-   "version": "2.6",
+   "version": "2.6+git20180818-4.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "web mining module for Python 3",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pattern-2.6-1-x86_64.mind",
-   "sha256": "cdc72ecb9d6d2bac13617d61f5064499a4dc3b18ec6bcaf8e90d7551b48c9b26",
-   "size": 20642586,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-pattern-2.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-bs4",
+    "python3-cherrypy3",
+    "python3-docx",
+    "python3-feedparser",
+    "python3-lxml",
+    "python3-nltk",
+    "python3-numpy",
+    "python3-pdfminer",
+    "python3-requests",
+    "python3-scipy",
+    "python3:any",
+    "python3-liblinear",
+    "python3-simplejson",
+    "wordnet-base"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pattern-2.6+git20180818-4.1-1-x86_64.mind",
+   "sha256": "fb10f90c4019c08a8942aa26c2dd232c0a82291d71c50ef34bc679541c20a53d",
+   "size": 20638217,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pattern-2.6%2Bgit20180818-4.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pauvre",
@@ -1320937,17 +1321078,22 @@
   },
   {
    "name": "python3-petsc4py-64-real",
-   "version": "3.19.6",
+   "version": "3.22.4-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python 3 bindings for 64-bit PETSc libraries (real numbers)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-petsc4py-64-real-3.19.6-1-x86_64.mind",
-   "sha256": "c0db6f5e7a4e744bc85b4ccb086ea99723adeb1505b59f8326038c824e872236",
-   "size": 2116,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-petsc4py-64-real-3.19.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-petsc4py-64-real3.22"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-petsc4py-64-real-3.22.4-1-1-x86_64.mind",
+   "sha256": "01439397dcf477d354862909c6674f51b661a56ca5267fb56d489a27cb9a9595",
+   "size": 10514,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-petsc4py-64-real-3.22.4-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-petsc4py-64-real3.19",
@@ -1321232,17 +1321378,30 @@
   },
   {
    "name": "python3-pglast",
-   "version": "6.2",
+   "version": "7.7-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "PostgreSQL Languages AST and statements prettifier (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pglast-6.2-1-x86_64.mind",
-   "sha256": "376bb52e24d60904615403ce77eec044c7531935705e036f7c17fbd22c104588",
-   "size": 372891,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-pglast-6.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3-pkg-resources",
+    "python3:any",
+    "libc6 (>= 2.4)",
+    "libpg-query1706.0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pglast-7.7-1-1-x86_64.mind",
+   "sha256": "041791466567b29ae030aefa29706d5d0f5113150a34b18cee2272c45520f681",
+   "size": 435312,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pglast-7.7-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pgmagick",
@@ -1323314,17 +1323473,28 @@
   },
   {
    "name": "python3-polyline",
-   "version": "2.0.0",
+   "version": "2.0.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python library to encode/decode polylines",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-polyline-2.0.0-1-x86_64.mind",
-   "sha256": "e20a9feda78d7f78bb662aec83bac2493dbcd39296415bf66a6d268d989362b4",
-   "size": 19663,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-polyline-2.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any",
+    "libjs-jquery (>= 3.6.0)",
+    "libjs-sphinxdoc (>= 8.1)",
+    "sphinx-rtd-theme-common (>= 3.0.2+dfsg)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-polyline-2.0.0-2-1-x86_64.mind",
+   "sha256": "176262cea20cd18b8c9da52323d8aaddf27fde123236562a78fc1faf1dd8e10f",
+   "size": 23918,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-polyline-2.0.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pomegranate",
@@ -1325741,17 +1325911,26 @@
   },
   {
    "name": "python3-purl",
-   "version": "1.6",
+   "version": "1.6-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "URL interrogation and manipulation (Python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-purl-1.6-1-x86_64.mind",
-   "sha256": "54dba253d219499aa033acfa4dcac36a0b58572ca637cea61057d5f93b47e6fb",
-   "size": 14088,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-purl-1.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-six",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-purl-1.6-1-1-x86_64.mind",
+   "sha256": "484a7d28814aaaf20ffb6bf3a30ebdb69fa74a9a2d766f13fc3bf5cfb1a2b823",
+   "size": 15515,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-purl-1.6-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pusimp",
@@ -1326454,17 +1326633,25 @@
   },
   {
    "name": "python3-pyao",
-   "version": "0.82",
+   "version": "0.82+ds1-7+b6",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python interface to the Audio Output library (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyao-0.82-1-x86_64.mind",
-   "sha256": "f1b9deb24094f8a789c8cd79d3c38e0d501673f91a41b3b33c77e139497dd0e1",
-   "size": 13363,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyao-0.82-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "libao4 (>= 1.2.2)",
+    "libc6 (>= 2.14)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-pyao-0.82+ds1-7+b6-1-x86_64.mind",
+   "sha256": "a9887528c00897dbeb8b9f7ce64694a343e377105b555ebff8993df6b14f8569",
+   "size": 15192,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pyao-0.82%2Bds1-7%2Bb6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pyaps3",
@@ -1328969,17 +1329156,26 @@
   },
   {
    "name": "python3-pyequihash",
-   "version": "0.2",
+   "version": "0.2-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "python bindings for libequihash: memory-hard Proof-of-Work",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyequihash-0.2-1-x86_64.mind",
-   "sha256": "aec8ba906353caf2b06536da8e666b5b4a80a2aca4054fa24b1d66bbac27fc07",
-   "size": 3043,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyequihash-0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3:any",
+    "libequihash0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyequihash-0.2-3-1-x86_64.mind",
+   "sha256": "2df6447e4b039eb1eb331ed051a983667b37e8d80799bb717da2a65d8fbaa580",
+   "size": 4193,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pyequihash-0.2-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pyethash",
@@ -1329382,17 +1329578,30 @@
   },
   {
    "name": "python3-pyfribidi",
-   "version": "0.12.0",
+   "version": "0.12.0+repack-12+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "FriBidi Python bindings",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyfribidi-0.12.0-1-x86_64.mind",
-   "sha256": "8118f6fa9976c8b0120d06ca6ae3d220a3652c3a1d1beb214fff38c4e7772bf5",
-   "size": 8326,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyfribidi-0.12.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3-six",
+    "python3:any",
+    "libc6 (>= 2.4)",
+    "libfribidi0 (>= 0.19.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyfribidi-0.12.0+repack-12+b1-1-x86_64.mind",
+   "sha256": "bc425be2079da37d478611bbfc5a308b28ec04477f37951a715f4badd72e8e66",
+   "size": 11469,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pyfribidi-0.12.0%2Brepack-12%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pyfritzhome",
@@ -1330477,31 +1330686,56 @@
   },
   {
    "name": "python3-pyimagetool",
-   "version": "1.0",
+   "version": "1.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Image Tool for multidimensional analysis (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyimagetool-1.0-1-x86_64.mind",
-   "sha256": "de67ff5042953ec9fcb04b7f1fe5b270e7d310cf5ccdabeb51278a1c9626ca52",
-   "size": 5027677,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyimagetool-1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-numpy",
+    "python3-pil",
+    "python3-pyqtgraph",
+    "python3-scipy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyimagetool-1.0-2-1-x86_64.mind",
+   "sha256": "463421e7aabeabe82bc501c9f6e213f8fb67ed7541f27c120bfb156a9612cab2",
+   "size": 5639150,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pyimagetool-1.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pyina",
-   "version": "0.2.9",
+   "version": "0.3.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "MPI parallel map and cluster scheduling",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyina-0.2.9-1-x86_64.mind",
-   "sha256": "b91201d488955a4ad322e4128000d7def390777161afcb847b076883cee6cbb7",
-   "size": 31840,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyina-0.2.9-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-dill (>= 0.3.9)",
+    "python3-mpi4py",
+    "python3-numpy",
+    "python3-pathos (>= 0.3.3)",
+    "python3-pox (>= 0.3.5)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyina-0.3.0-2-1-x86_64.mind",
+   "sha256": "9e65476b8c033137a16e60a1617665e87138ab93808f749dd2beff2e8d1d5643",
+   "size": 33196,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pyina-0.3.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pyinotify",
@@ -1342986,17 +1343220,25 @@
   },
   {
    "name": "python3-pytkdocs",
-   "version": "0.16.1",
+   "version": "0.16.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Load Python objects documentation",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pytkdocs-0.16.1-1-x86_64.mind",
-   "sha256": "1e47e160ebdc8b83660f79d472ac732ca5df1b16424303b5b9c79f2b2413516e",
-   "size": 35064,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pytkdocs-0.16.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pytkdocs-0.16.5-1-1-x86_64.mind",
+   "sha256": "556d1c2c4cc04c0eb2481aa62ef15a695cb13a2739d49ab574a9dd4b29408e79",
+   "size": 44067,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-pytkdocs-0.16.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-pytoolconfig",
@@ -1345633,17 +1345875,25 @@
   },
   {
    "name": "python3-railroad-diagrams",
-   "version": "1.1.1",
+   "version": "3.0.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "library for generating railroad diagrams - Python port",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-railroad-diagrams-1.1.1-1-x86_64.mind",
-   "sha256": "e96786dab053b8c6e456040c8533440bed387fc07cda4b2faa7510914cab55d2",
-   "size": 14876,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-railroad-diagrams-1.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-railroad-diagrams-3.0.1-1-1-x86_64.mind",
+   "sha256": "96bea4f881290adae082d8ce1b18b25ca39f524eeaad8097f46ca4d10ef1acd4",
+   "size": 17734,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-railroad-diagrams-3.0.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-rally",
@@ -1347059,17 +1347309,25 @@
   },
   {
    "name": "python3-reparser",
-   "version": "1.4.3",
+   "version": "1.4.3-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple regex-based lexer/parser for inline markup",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-reparser-1.4.3-1-x86_64.mind",
-   "sha256": "1fcdf32d3a42ddca6fc5a6097f0518bc7bc822615a02e847c1d1537c192601ca",
-   "size": 4594,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-reparser-1.4.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-reparser-1.4.3-4-1-x86_64.mind",
+   "sha256": "cd3a8bdd1ff4bf4fe83ecd0c6a8aadc259a93e71321ff8016e893dd89cd4323d",
+   "size": 6109,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-reparser-1.4.3-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-reportbug",
@@ -1348354,17 +1348612,25 @@
   },
   {
    "name": "python3-rl-renderpm",
-   "version": "4.0.3",
+   "version": "4.0.3+repack-9",
    "release": "1",
    "architecture": "x86_64",
    "description": "contains the ReportLab accelerator module",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-rl-renderpm-4.0.3-1-x86_64.mind",
-   "sha256": "82cfde72e9c1ac7f192462f6ce77746279b5b390e3887cb066e15db21ecd1d97",
-   "size": 73263,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-rl-renderpm-4.0.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "libc6 (>= 2.14)",
+    "libfreetype6 (>= 2.2.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-rl-renderpm-4.0.3+repack-9-1-x86_64.mind",
+   "sha256": "5b6ffbcf69f6c1ea8a771474f5cd6156c95e906f8ab598fd3def283e6efecb5a",
+   "size": 65027,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-rl-renderpm-4.0.3%2Brepack-9-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-rlp",
@@ -1351871,17 +1352137,27 @@
   },
   {
    "name": "python3-sdjson",
-   "version": "0.4.0",
+   "version": "0.5.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "single-dispatch JSON encoder for Python",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-sdjson-0.4.0-1-x86_64.mind",
-   "sha256": "4ca2bb02dcb3bfa20ef4ea85b1fb377ec45f2268640f672214466ebe146166c7",
-   "size": 17193,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-sdjson-0.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-domdf-python-tools",
+    "python3-typing-extensions",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-sdjson-0.5.0-4-1-x86_64.mind",
+   "sha256": "0ec2a55e8b2885179e0d44b36225dfa128e19fc2d2fab7a6f75d2133c5ae5d70",
+   "size": 20031,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-sdjson-0.5.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-sdl2",
@@ -1352847,17 +1353123,35 @@
   },
   {
    "name": "python3-seqcluster",
-   "version": "1.2.9",
+   "version": "1.2.9+ds-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "analysis of small RNA in NGS data",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-seqcluster-1.2.9-1-x86_64.mind",
-   "sha256": "c71e032468649d5044a140aa0ae1e5057596bd76fecb946e1f6260923d9f5f2e",
-   "size": 1876734,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-seqcluster-1.2.9-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3:any",
+    "python3-pysam",
+    "python3-pybedtools",
+    "python3-scipy",
+    "python3-numpy",
+    "python3-progressbar",
+    "python3-pandas",
+    "python3-colorlog",
+    "python3-mirtop",
+    "python3-myst-parser",
+    "python3-yaml"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-seqcluster-1.2.9+ds-5-1-x86_64.mind",
+   "sha256": "15de9bce27137ea8f80e4b94be72b66d2a65283cd91d0583feb3c4ce9b76997f",
+   "size": 1806916,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-seqcluster-1.2.9%2Bds-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-seqdiag",
@@ -1354289,17 +1354583,26 @@
   },
   {
    "name": "python3-simpleobsws",
-   "version": "1.3.1",
+   "version": "1.3.1+git20220914-8e5b58d-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "simple obs-websocket library in Python for people who just want JSON output",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-simpleobsws-1.3.1-1-x86_64.mind",
-   "sha256": "b2ddd8c6f3efd050b089aa209df2188886c2f4cf475877d624998049b10c2b4c",
-   "size": 5924,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-simpleobsws-1.3.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-websockets",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-simpleobsws-1.3.1+git20220914-8e5b58d-2-1-x86_64.mind",
+   "sha256": "6fc79f76a5dc3288a3223a32df2fdaf3f3a201b71658e3233654fed8016765d2",
+   "size": 7112,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-simpleobsws-1.3.1%2Bgit20220914-8e5b58d-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-simplepush",
@@ -1359074,17 +1359377,27 @@
   },
   {
    "name": "python3-sphinxcontrib.trio",
-   "version": "1.1.2",
+   "version": "1.1.2-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Make Sphinx better at documenting Python functions and methods",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-sphinxcontrib.trio-1.1.2-1-x86_64.mind",
-   "sha256": "46e47ede0727c977945b4d36f06eeb3fb0c9703b15d0aa634bc03012fa3d0b45",
-   "size": 35924,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-sphinxcontrib.trio-1.1.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-sphinx",
+    "python3:any",
+    "libjs-sphinxdoc (>= 5.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-sphinxcontrib.trio-1.1.2-3-1-x86_64.mind",
+   "sha256": "444fe1c34774ca5c790b4bc61260fe5b68eac213af536081fac1d14ddcbfe64b",
+   "size": 40566,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-sphinxcontrib.trio-1.1.2-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-sphinxcontrib.websupport",
@@ -1360001,17 +1360314,25 @@
   },
   {
    "name": "python3-srs",
-   "version": "1.0.4",
+   "version": "1.0.4-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python3 SRS (Sender Rewriting Scheme) library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-srs-1.0.4-1-x86_64.mind",
-   "sha256": "0186bcb47c0a9fd77c78d8fffe61660bbbe2cc76ff60330a5ef5cbb8a3952631",
-   "size": 28686,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-srs-1.0.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-srs-1.0.4-2-1-x86_64.mind",
+   "sha256": "618fa6f05317e963aa86e8e662a516d3d86e7d7ac0b7551b001779e30ed56226",
+   "size": 30556,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-srs-1.0.4-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-srsly",
@@ -1360698,17 +1361019,25 @@
   },
   {
    "name": "python3-static3",
-   "version": "0.7.0",
+   "version": "0.7.0-8",
    "release": "1",
    "architecture": "x86_64",
    "description": "Really simple WSGI way to serve static content (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-static3-0.7.0-1-x86_64.mind",
-   "sha256": "df171f4f9b8e2cc39040056dd8f6e904c903469c18a78208cc64f9220e118015",
-   "size": 12970,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-static3-0.7.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-static3-0.7.0-8-1-x86_64.mind",
+   "sha256": "0890dd2b3689cf2fa23fb2b65c348123c2fb3cb0098c8827b92f2e09faef8f1b",
+   "size": 14138,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-static3-0.7.0-8-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-staticconf",
@@ -1362071,17 +1362400,26 @@
   },
   {
    "name": "python3-sure",
-   "version": "2.0.1",
+   "version": "2.0.1+git.2023.02.06.3aef950b7c-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "utility belt for automated testing",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-sure-2.0.1-1-x86_64.mind",
-   "sha256": "c34d6d00705cda876e10b59383f96857965747010ec4d794c0120bc2945127ae",
-   "size": 21459,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-sure-2.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-six",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-sure-2.0.1+git.2023.02.06.3aef950b7c-4-1-x86_64.mind",
+   "sha256": "93f7bbfe2681414e2be14f44d1b2c73cc76a3ae7223203bb213cc9fa184c9b30",
+   "size": 24032,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-sure-2.0.1%2Bgit.2023.02.06.3aef950b7c-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-surepy",
@@ -1362152,17 +1362490,28 @@
   },
   {
    "name": "python3-sushy-cli",
-   "version": "0.4.0",
+   "version": "0.4.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Redfish CLI tool based on sushy Redfish client library - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-sushy-cli-0.4.0-1-x86_64.mind",
-   "sha256": "2c20f9cd41ec0712acf252e6204ca72adee5fb96974849ec778e9172f2f83819",
-   "size": 13380,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-sushy-cli-0.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-cliff",
+    "python3-sushy",
+    "python3-urllib3",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-sushy-cli-0.4.0-4-1-x86_64.mind",
+   "sha256": "2a799a4f98951712af24a9e0500a4d220097e90bf5d000960246c1549ed292c6",
+   "size": 14839,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-sushy-cli-0.4.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-sushy-oem-idrac",
@@ -1364099,17 +1364448,28 @@
   },
   {
    "name": "python3-testing.postgresql",
-   "version": "1.3.0",
+   "version": "1.3.0-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python testing.* framework - PostgreSQL helpers (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-testing.postgresql-1.3.0-1-x86_64.mind",
-   "sha256": "169d014f10609560110ae673a2818e65c5fa3b345d79727321a056e9f3b1500f",
-   "size": 6776,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-testing.postgresql-1.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "postgresql",
+    "python3-pg8000",
+    "python3-testing.common.database (>= 2.0.3)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-testing.postgresql-1.3.0-6-1-x86_64.mind",
+   "sha256": "de6e3b8a37ad26ab4fd576228310c57cf97906a7cf0cc557806c82e5105532e8",
+   "size": 9109,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-testing.postgresql-1.3.0-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-testpath",
@@ -1365138,17 +1365498,26 @@
   },
   {
    "name": "python3-tiny-proxy",
-   "version": "0.2.1",
+   "version": "0.2.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple proxy server (SOCKS4, SOCKS5, HTTP tunneling) for Python",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-tiny-proxy-0.2.1-1-x86_64.mind",
-   "sha256": "8f8c6bbfb7eaef246381ed6cbe862dadb738535fabbca6bd161a4df3c37bf696",
-   "size": 7671,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-tiny-proxy-0.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-anyio",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-tiny-proxy-0.2.1-1-1-x86_64.mind",
+   "sha256": "525c18ece68b1f1843b7dbf1c24cf10a2a162f93ff27a6c94248418ab10626db",
+   "size": 8870,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-tiny-proxy-0.2.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-tinyalign",
@@ -1367931,17 +1368300,27 @@
   },
   {
    "name": "python3-txi2p-tahoe",
-   "version": "0.3.7",
+   "version": "0.3.7-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "txi2p is a set of I2P bindings for Twisted",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-txi2p-tahoe-0.3.7-1-x86_64.mind",
-   "sha256": "bc436f50a322261cbbcd023f563139ad8d9e8c4762595f60170bdb43c464d875",
-   "size": 33881,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-txi2p-tahoe-0.3.7-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-parsley",
+    "python3-twisted",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-txi2p-tahoe-0.3.7-4-1-x86_64.mind",
+   "sha256": "74ba52ef23fe26b1ac54bcf14a5e4cbe099739518dfee45e5cead87067c09da8",
+   "size": 35326,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-txi2p-tahoe-0.3.7-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-txrequests",
@@ -1368419,17 +1368798,25 @@
   },
   {
    "name": "python3-ubelt",
-   "version": "1.3.3",
+   "version": "1.3.7-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python Utility Belt Library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-ubelt-1.3.3-1-x86_64.mind",
-   "sha256": "63a193b2e0cdd3fea271f6b991a0fc265d3bb3a6d9de392993ceb335c1d7f6b2",
-   "size": 195860,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-ubelt-1.3.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-ubelt-1.3.7-1-1-x86_64.mind",
+   "sha256": "c692105f94f1e8a6b054a861aad8d6b4f9a1913799c51e8ca191b03f36e41a6d",
+   "size": 226073,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-ubelt-1.3.7-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-ubjson",
@@ -1368607,17 +1368994,33 @@
   },
   {
    "name": "python3-ufo-tofu",
-   "version": "0.12.0",
+   "version": "0.12.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Fast, versatile and user-friendly image processing toolkit",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-ufo-tofu-0.12.0-1-x86_64.mind",
-   "sha256": "e348467bdf665a20542b1379ae624ccd4eadbb406cc585f90ba1ca5a39a63601",
-   "size": 177680,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-ufo-tofu-0.12.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-gi",
+    "python3-imageio",
+    "python3-networkx",
+    "python3-numpy",
+    "python3-pyqt5",
+    "python3-pyqtconsole",
+    "python3-qtpynodeeditor",
+    "python3-xdg",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-ufo-tofu-0.12.0-3-1-x86_64.mind",
+   "sha256": "685731dc2c1b0a22c13f8f06bc865770b7b0678bb4f1e7370d0dafc9747a20ff",
+   "size": 180048,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-ufo-tofu-0.12.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-ufo2ft",
@@ -1374428,17 +1374831,31 @@
   },
   {
    "name": "python3-xraylib",
-   "version": "4.0.0",
+   "version": "4.0.0+dfsg1-8+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "library for interactions of X-rays with matter (Python bindings)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-xraylib-4.0.0-1-x86_64.mind",
-   "sha256": "f8c8a758bb9ff56c4637c7eb05cc3c4eb0ad0717e71cddb1b39be4cf972bce61",
-   "size": 281993,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-xraylib-4.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3-numpy2-abi0 | python3-numpy-abi9",
+    "python3:any",
+    "libc6 (>= 2.14)",
+    "libgomp1 (>= 4.9)",
+    "libxrl11 (>= 4.0.0+dfsg1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-xraylib-4.0.0+dfsg1-8+b1-1-x86_64.mind",
+   "sha256": "176483adc8ddb4752b2e3e6dace397b81ce97c8afcdf65f72457937e37b81924",
+   "size": 278644,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-xraylib-4.0.0%2Bdfsg1-8%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-xrayutilities",
@@ -1376527,17 +1376944,29 @@
   },
   {
    "name": "python3-zc.buildout",
-   "version": "2.13.2",
+   "version": "4.1.6-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "system for managing development buildouts",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-zc.buildout-2.13.2-1-x86_64.mind",
-   "sha256": "f445e845522b8f808318c18c4872af6fdc482289d217d9ea43317649c2253a7c",
-   "size": 199245,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/python3-zc.buildout-2.13.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "python3-packaging",
+    "python3-pip",
+    "python3-pkg-resources",
+    "python3-wheel",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-zc.buildout-4.1.6-1-1-x86_64.mind",
+   "sha256": "3c1b15cf933c1dd74589e56d3d65a80196fa1034a075cb4e4019f91c41fcd864",
+   "size": 175355,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/python3-zc.buildout-4.1.6-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "python3-zc.customdoctests",
@@ -1441680,17 +1442109,49 @@
   },
   {
    "name": "restfuldb",
-   "version": "0.16.0",
+   "version": "0.16.0+dfsg-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Web frontend for relational databases",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "restfuldb-0.16.0-1-x86_64.mind",
-   "sha256": "a873456ad2255fe17d8c42b883b699fd3d900d1f23f7a3360eca32c6f9551c53",
-   "size": 126562,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/restfuldb-0.16.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "apache2",
+    "javascript-common",
+    "libauthen-oath-perl",
+    "libcgi-pm-perl",
+    "libdata-validate-uri-perl",
+    "libdatetime-perl",
+    "libexcel-writer-xlsx-perl",
+    "libfile-mimeinfo-perl",
+    "libhash-merge-perl",
+    "libhtml-fromtext-perl",
+    "libhtml-restrict-perl",
+    "libjs-jquery",
+    "libjs-select2.js",
+    "liblist-moreutils-perl",
+    "librestfuldb-perl",
+    "libspreadsheet-wright-perl",
+    "libtext-csv-perl",
+    "libtext-csv-xs-perl",
+    "libtext-markdown-perl",
+    "libtext-sprintfn-perl",
+    "liburi-encode-perl",
+    "liburl-encode-perl",
+    "libxml-libxml-perl",
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "restfuldb-0.16.0+dfsg-1.1-1-x86_64.mind",
+   "sha256": "9337bec116789ad5b4a4a389084c713d415a347d808bfbe7c8816ae3b7642096",
+   "size": 138096,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/restfuldb-0.16.0%2Bdfsg-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "restic",
@@ -1450491,7 +1450952,7 @@
   },
   {
    "name": "rt5-fcgi",
-   "version": "5.0.7+dfsg-4+deb13u3",
+   "version": "5.0.7+dfsg-4+deb13u4",
    "release": "1",
    "architecture": "x86_64",
    "description": "External FastCGI support for request-tracker5",
@@ -1450510,11 +1450971,11 @@
     "prerm",
     "postrm"
    ],
-   "filename": "rt5-fcgi-5.0.7+dfsg-4+deb13u3-1-x86_64.mind",
-   "sha256": "ada6540b4e89e51c454de4098c0ee8d9c59a12f8b2c0234f65658a674d5e88c4",
-   "size": 28357,
-   "chunk_tag": "v1.0-chunk-78",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-78/rt5-fcgi-5.0.7+dfsg-4+deb13u3-1-x86_64.mind"
+   "filename": "rt5-fcgi-5.0.7+dfsg-4+deb13u4-1-x86_64.mind",
+   "sha256": "64debf30eabb7550fdd3e292014c5f5fac72b8fc3270e58f9754f76c8c4defc6",
+   "size": 31406,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/rt5-fcgi-5.0.7%2Bdfsg-4%2Bdeb13u4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "rt5-standalone",
@@ -1451917,17 +1452378,24 @@
   },
   {
    "name": "ruby-acts-as-taggable-on",
-   "version": "10.0.0",
+   "version": "11.0.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "provides advanced tagging for Rails",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-acts-as-taggable-on-10.0.0-1-x86_64.mind",
-   "sha256": "26e9503df412bf7e7eee650a08b4f621c1add60c140662669ff12e870ecb405e",
-   "size": 22252,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-acts-as-taggable-on-10.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby-activerecord (>= 2:7.0)",
+    "ruby-zeitwerk (<< 3.0)",
+    "ruby-zeitwerk (>= 2.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-acts-as-taggable-on-11.0.0-2-1-x86_64.mind",
+   "sha256": "3da6ef2d446faa3e657e7d953532e9932ab3683e974d283c40a50527bfc5a652",
+   "size": 28120,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-acts-as-taggable-on-11.0.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-acts-as-tree",
@@ -1452212,17 +1452680,23 @@
   },
   {
    "name": "ruby-amazon-ec2",
-   "version": "0.9.17",
+   "version": "0.9.17-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby library for accessing Amazon EC2",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-amazon-ec2-0.9.17-1-x86_64.mind",
-   "sha256": "1a5b2597cb6768a9a9daade25033ffc773a1b4f637ad053e358342b2b12a8b7a",
-   "size": 47983,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-amazon-ec2-0.9.17-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby-xml-simple (>= 1.0.12)",
+    "ruby"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-amazon-ec2-0.9.17-5-1-x86_64.mind",
+   "sha256": "770e0fcd37c350ebe0b8bc316dc19c74d214ede313530cbedd22b961c7bf8d92",
+   "size": 56323,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-amazon-ec2-0.9.17-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-ammeter",
@@ -1452470,17 +1452944,26 @@
   },
   {
    "name": "ruby-asana",
-   "version": "0.10.13",
+   "version": "2.0.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "official Ruby client for the Asana API",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-asana-0.10.13-1-x86_64.mind",
-   "sha256": "61b0dd48059202ce79f47e853a36278d941fcaad941a8e0586724204b52f3b95",
-   "size": 59856,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-asana-0.10.13-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby-faraday (>= 2.0)",
+    "ruby-faraday-follow-redirects",
+    "ruby-faraday-multipart",
+    "ruby-oauth2 (>= 1.4)",
+    "ruby-oauth2 (<< 3)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-asana-2.0.3-1-1-x86_64.mind",
+   "sha256": "0edfe9a0ad499a4028461900cedd068894da575019aa1735e144f5755a2591aa",
+   "size": 62330,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-asana-2.0.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-ascii85",
@@ -1452608,17 +1453091,24 @@
   },
   {
    "name": "ruby-asetus",
-   "version": "0.3.0",
+   "version": "0.3.0-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "configuration library with YAML/JSON/TOML backends",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-asetus-0.3.0-1-x86_64.mind",
-   "sha256": "c8a5a31bc85000201143ae114df365c2a2c4685028e09fcd55e9e673e4f1b4ba",
-   "size": 6053,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-asetus-0.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-toml",
+    "ruby-json"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-asetus-0.3.0-1.1-1-x86_64.mind",
+   "sha256": "9733900f353bb2fa20f83a93d2695c812bec9eecc4e2a0aa8898f2945158fe81",
+   "size": 6099,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-asetus-0.3.0-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-asset-sync",
@@ -1452993,17 +1453483,20 @@
   },
   {
    "name": "ruby-awrence",
-   "version": "1.1.1",
+   "version": "1.1.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Camelize your snake keys when working with JSON APIs",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-awrence-1.1.1-1-x86_64.mind",
-   "sha256": "e18a9889e8924fa9a1bac39970f25ddda3c43185c61c119eb9fda1758cb02b0d",
-   "size": 4765,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-awrence-1.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-awrence-1.1.1-2-1-x86_64.mind",
+   "sha256": "e40a74667bf5dd7afa0f2954eed7d58c9c36dc19676fe1706bd082853622e334",
+   "size": 4791,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-awrence-1.1.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-aws",
@@ -1453079,17 +1453572,23 @@
   },
   {
    "name": "ruby-aws-sdk-cloudformation",
-   "version": "1.41.0",
+   "version": "1.41.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "AWS SDK for Ruby - AWS CloudFormation",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-aws-sdk-cloudformation-1.41.0-1-x86_64.mind",
-   "sha256": "33684df5d02e8a5a0f633fce977e6b4fe43bdd5e9c307db1da7ca9ba740a5f62",
-   "size": 99891,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-aws-sdk-cloudformation-1.41.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby-aws-sdk-core (>= 3.99.0)",
+    "ruby-aws-sigv4 (>= 1.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-aws-sdk-cloudformation-1.41.0-2-1-x86_64.mind",
+   "sha256": "f08551c868dc90ea52cce38922627c6ac8504dd276ebda37edbc3e78031e1b29",
+   "size": 99589,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-aws-sdk-cloudformation-1.41.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-aws-sdk-core",
@@ -1453290,17 +1453789,22 @@
   },
   {
    "name": "ruby-barby",
-   "version": "0.6.8",
+   "version": "0.6.8+dfsg-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby library for barcode generation",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-barby-0.6.8-1-x86_64.mind",
-   "sha256": "17bc084df8bf3b1b422dd74e6dfd18e21ebe828a23e678dd7d9bba0e7bec0d88",
-   "size": 52660,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-barby-0.6.8-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-barby-0.6.8+dfsg-5-1-x86_64.mind",
+   "sha256": "f44721ca6321987af4612cffb1a4b95d8b968c505ba42257a0d86c0d0a429b08",
+   "size": 34836,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-barby-0.6.8%2Bdfsg-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-barrier",
@@ -1453438,17 +1453942,20 @@
   },
   {
    "name": "ruby-beaneater",
-   "version": "1.1.1",
+   "version": "1.1.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "simple beanstalkd client for Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-beaneater-1.1.1-1-x86_64.mind",
-   "sha256": "b5f2a3b99ff3ba93ed9b7597ce51a4a12de3f62164156150987910690490e9f6",
-   "size": 23742,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-beaneater-1.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-beaneater-1.1.3-1-1-x86_64.mind",
+   "sha256": "3378be3053d1590176fa7ae2d107edf756f9ead08f625d49671a688a38f23adf",
+   "size": 25082,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-beaneater-1.1.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-beautify",
@@ -1453808,17 +1454315,24 @@
   },
   {
    "name": "ruby-bootstrap-form",
-   "version": "4.2.0",
+   "version": "4.2.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "makes it easy to style forms using Twitter Bootstrap 3+",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-bootstrap-form-4.2.0-1-x86_64.mind",
-   "sha256": "2e1af1666db2a1ca934d6216d7ba30336a45f954579be64972854330f61e5784",
-   "size": 92487,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-bootstrap-form-4.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-actionpack (>= 5.0)",
+    "ruby-activemodel (>= 5.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-bootstrap-form-4.2.0-2-1-x86_64.mind",
+   "sha256": "11b6100aa8cce62421cf4bf65b18db9524420bbc985e06bcb69127af26aeb2ef",
+   "size": 98131,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-bootstrap-form-4.2.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-bootstrap-sass",
@@ -1454751,17 +1455265,23 @@
   },
   {
    "name": "ruby-climate-control",
-   "version": "0.0.3",
+   "version": "0.0.3-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "library to easily manage environment variables",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-climate-control-0.0.3-1-x86_64.mind",
-   "sha256": "98c4fa61fbef2dc6e1330af11d29c399c1b507592763e4032da355486163907d",
-   "size": 4382,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/ruby-climate-control-0.0.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-activesupport (>= 3.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-climate-control-0.0.3-1.1-1-x86_64.mind",
+   "sha256": "5c5b1870de42ed55aa813b9601476aeb9a5f4a40d74de78b1e74cc2d36c0552d",
+   "size": 4530,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-climate-control-0.0.3-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-cliver",
@@ -1455252,17 +1455772,23 @@
   },
   {
    "name": "ruby-cose",
-   "version": "1.2.0",
+   "version": "1.3.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "RFC 8152 CBOR Object Signing and Encryption (COSE)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-cose-1.2.0-1-x86_64.mind",
-   "sha256": "01c00bd668b0f92c73279f3044a2fe2cf0c7935adb9a889919497376337b6b2f",
-   "size": 11342,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-17/ruby-cose-1.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-17"
+   "dependencies": [
+    "ruby-cbor (>= 0.5.9)",
+    "ruby-openssl-signature-algorithm (>= 1.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-cose-1.3.1-1-1-x86_64.mind",
+   "sha256": "3cc52860470febec2e9ab504cc455be81216f72a0d74606e8faacbcbc1213aba",
+   "size": 14021,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-cose-1.3.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-countries",
@@ -1455663,17 +1456189,22 @@
   },
   {
    "name": "ruby-dalli",
-   "version": "3.0.6",
+   "version": "3.2.8-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "memcached client library for Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-dalli-3.0.6-1-x86_64.mind",
-   "sha256": "3a18e4fe3e6c95459b94b9c37561c58b679e6c4b1c2138d4bd9039b09d9dddca",
-   "size": 30983,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-dalli-3.0.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-connection-pool"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-dalli-3.2.8-2-1-x86_64.mind",
+   "sha256": "0fbf92a282289fd0f70d3bc00b445d402cd3454817408d464fadaa80320e267b",
+   "size": 48404,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-dalli-3.2.8-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-damerau-levenshtein",
@@ -1455738,17 +1456269,23 @@
   },
   {
    "name": "ruby-dbf",
-   "version": "4.2.4",
+   "version": "4.3.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "small fast Ruby library for reading database files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-dbf-4.2.4-1-x86_64.mind",
-   "sha256": "bc1f9e526cd176222813783a9851cf2d4de906cca0134bd5ee0ada01832b616a",
-   "size": 19447,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-dbf-4.2.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby",
+    "ruby-csv"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-dbf-4.3.2-1-1-x86_64.mind",
+   "sha256": "1a9090d513121dbd9864a11b4f6ceeb64078ba78454bf21576bf0d8803811ed2",
+   "size": 23057,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-dbf-4.3.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-dbm",
@@ -1455795,17 +1456332,24 @@
   },
   {
    "name": "ruby-ddmemoize",
-   "version": "1.0.0",
+   "version": "1.0.0-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby library providing support for memoizing functions",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-ddmemoize-1.0.0-1-x86_64.mind",
-   "sha256": "d320e58051f8bf3f38a6e422c61c6f1896647f7a9cec644fabb86d4deaf37e9d",
-   "size": 4750,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-ddmemoize-1.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-ddmetrics (>= 1.0)",
+    "ruby-ref (>= 2.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-ddmemoize-1.0.0-1.1-1-x86_64.mind",
+   "sha256": "c9bafc68d6fffa58773cdcd4f1e98cd40010bd2382b629fae499699b40fe683d",
+   "size": 4801,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-ddmemoize-1.0.0-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-ddmetrics",
@@ -1456288,17 +1456832,23 @@
   },
   {
    "name": "ruby-discordrb-webhooks",
-   "version": "3.4.2",
+   "version": "3.5.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "webhook client for discordrb",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-discordrb-webhooks-3.4.2-1-x86_64.mind",
-   "sha256": "a1548526aec269cdc5a7814da6eb62b2c5db81e595c22bf926cfe41733b16a66",
-   "size": 7005,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-discordrb-webhooks-3.4.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-rest-client"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-discordrb-webhooks-3.5.0-1-1-x86_64.mind",
+   "sha256": "ed349aed8e87f859f0571e3b79d157d1ec2890c234b5d0f887eca2e07703a9f9",
+   "size": 10288,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-discordrb-webhooks-3.5.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-discourse-diff",
@@ -1456531,31 +1457081,43 @@
   },
   {
    "name": "ruby-dry-configurable",
-   "version": "0.9.0",
+   "version": "0.9.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple mixin to make Ruby classes configurable",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-dry-configurable-0.9.0-1-x86_64.mind",
-   "sha256": "514f50a002e0d56425ea80b80f4daac62b573e73dc818836b889249f334daeb0",
-   "size": 8502,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/ruby-dry-configurable-0.9.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "ruby-concurrent (>= 1.0)",
+    "ruby-dry-core (>= 0.4.7)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-dry-configurable-0.9.0-2-1-x86_64.mind",
+   "sha256": "3846f5935aabdd83d694673337a9e053074f3d4ee9e8964590a233d502c80d9b",
+   "size": 10113,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-dry-configurable-0.9.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-dry-container",
-   "version": "0.7.2",
+   "version": "0.7.2-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple, configurable object container implemented in Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-dry-container-0.7.2-1-x86_64.mind",
-   "sha256": "5dade9c2bf59bc2117dffb2cec2c8442c6b1149bc21a590de9eaf1cfe5e65fbb",
-   "size": 8163,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-dry-container-0.7.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-concurrent (>= 1.0)",
+    "ruby-dry-configurable (>= 0.1.3)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-dry-container-0.7.2-2-1-x86_64.mind",
+   "sha256": "63f9cdf378e2deac951713c7eba509f7cb86e09ae2f701ba8a3dabc9849fe35b",
+   "size": 9825,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-dry-container-0.7.2-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-dry-core",
@@ -1456687,17 +1457249,20 @@
   },
   {
    "name": "ruby-e2mmap",
-   "version": "0.1.0",
+   "version": "0.1.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "define custom exceptions with specific messages",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-e2mmap-0.1.0-1-x86_64.mind",
-   "sha256": "bce39725ba8d5e2f0177a2b73b6116aa8f18b2e220f47944b894ee2427fce0b7",
-   "size": 4449,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-e2mmap-0.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-e2mmap-0.1.0-3-1-x86_64.mind",
+   "sha256": "ba6fcc4ee666e832e400d6fe23f9205e3f0ff239fb5147c88a853b5bcca10026",
+   "size": 4728,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-e2mmap-0.1.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-ecasound",
@@ -1456757,31 +1457322,39 @@
   },
   {
    "name": "ruby-eim-xml",
-   "version": "0.0.4",
+   "version": "1.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Easy IMplemented XML by Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-eim-xml-0.0.4-1-x86_64.mind",
-   "sha256": "c0185a940e31c1eb4862a98d9835988d9bdae46e62b32f440dfd69a6fcb9c284",
-   "size": 7640,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-eim-xml-0.0.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-eim-xml-1.0.0-1-1-x86_64.mind",
+   "sha256": "07017fd722d9f8f46eed250b3b233dfc150c6af38de14c051430ca0b6caade33",
+   "size": 8290,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-eim-xml-1.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-ejs",
-   "version": "1.1.1",
+   "version": "1.1.1-2.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "EJS (Embedded JavaScript) template compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-ejs-1.1.1-1-x86_64.mind",
-   "sha256": "673b654ca16c12d78a34e003b62683a2cf57f5b55fdde9a3512039ef28a761ad",
-   "size": 4377,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-ejs-1.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-ejs-1.1.1-2.1-1-x86_64.mind",
+   "sha256": "771d71cbc7d3f1248443cf236d033a6f01b4a32fbde4af51c4198207742ad227",
+   "size": 4405,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-ejs-1.1.1-2.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-elasticsearch",
@@ -1456997,17 +1457570,22 @@
   },
   {
    "name": "ruby-email-reply-parser",
-   "version": "0.5.8",
+   "version": "0.5.8-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Small library to parse plain text email content",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-email-reply-parser-0.5.8-1-x86_64.mind",
-   "sha256": "0133550eb99cfb5cd37be033c07e74f2dd9ce979f9de2ef8202bc3d460a00bc1",
-   "size": 7029,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-email-reply-parser-0.5.8-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-re2"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-email-reply-parser-0.5.8-3-1-x86_64.mind",
+   "sha256": "b74d57692fb382deab440d1bacc8ab7bfba5ffb9505d2552ec98aa2460576d6a",
+   "size": 7559,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-email-reply-parser-0.5.8-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-email-reply-trimmer",
@@ -1457582,17 +1458160,20 @@
   },
   {
    "name": "ruby-fakeweb",
-   "version": "1.3.0",
+   "version": "1.3.0+git20170806+dfsg1-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "tool for faking responses to HTTP requests",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-fakeweb-1.3.0-1-x86_64.mind",
-   "sha256": "3bb2873df741d49b50418738847c629f20ef295bd5db4fa8180b38412ea90efd",
-   "size": 15447,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-fakeweb-1.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-fakeweb-1.3.0+git20170806+dfsg1-4-1-x86_64.mind",
+   "sha256": "373a7ab37505d602843cebd7834a84cc0f129e96baf43aa169433fc2a6c94831",
+   "size": 18187,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-fakeweb-1.3.0%2Bgit20170806%2Bdfsg1-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-faraday",
@@ -1457755,17 +1458336,25 @@
   },
   {
    "name": "ruby-fast-blank",
-   "version": "1.0.1",
+   "version": "1.0.1-1+b7",
    "release": "1",
    "architecture": "x86_64",
    "description": "Fast String blank? implementation",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-fast-blank-1.0.1-1-x86_64.mind",
-   "sha256": "be7ab93087019dc0f173023fa16ef1d83421a97af6a137668daafa5cbd23cb04",
-   "size": 7641,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-fast-blank-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "libc6 (>= 2.4)",
+    "libruby3.3 (>= 3.3.0~preview1)",
+    "libruby (>= 1:3.3~0)",
+    "libruby (<< 1:3.4~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-fast-blank-1.0.1-1+b7-1-x86_64.mind",
+   "sha256": "b97a3161cfaf2725400f658b177c35f1154a395fb0bf790383ee505728f2b2d4",
+   "size": 7712,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-fast-blank-1.0.1-1%2Bb7-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-fast-gettext",
@@ -1458296,17 +1458885,23 @@
   },
   {
    "name": "ruby-flowdock",
-   "version": "0.7.1",
+   "version": "0.7.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby library for using Flowdock's API",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-flowdock-0.7.1-1-x86_64.mind",
-   "sha256": "cf52e9d214c86edfea2b4e229495c6fcca77e06ddd28c92d319958515146f333",
-   "size": 7553,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-flowdock-0.7.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-httparty (>= 0.7)",
+    "ruby-multi-json"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-flowdock-0.7.1-2-1-x86_64.mind",
+   "sha256": "aca50db3798ebe2b3506f462bd04df4706effec676ff6ddd4a90d3533fe375f3",
+   "size": 7917,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-flowdock-0.7.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-fog-aliyun",
@@ -1458324,17 +1458919,24 @@
   },
   {
    "name": "ruby-fog-aws",
-   "version": "3.18.0",
+   "version": "3.18.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "module for the 'fog' gem to support Amazon Web Services",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-fog-aws-3.18.0-1-x86_64.mind",
-   "sha256": "12b749e07c94effc462c1dd11ec3501451ad7290396117dae27ae4dfd9ce0480",
-   "size": 462498,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-fog-aws-3.18.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-fog-core (>= 2.1)",
+    "ruby-fog-json (>= 1.1)",
+    "ruby-fog-xml (>= 0.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-fog-aws-3.18.0-2-1-x86_64.mind",
+   "sha256": "61bb2e94c6872c6d88a16d4678d1ca9a5888967649b51de7e59e8ea23b64b4a2",
+   "size": 490113,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-fog-aws-3.18.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-fog-core",
@@ -1458361,17 +1458963,32 @@
   },
   {
    "name": "ruby-fog-google",
-   "version": "1.19.0",
+   "version": "1.19.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "module for the 'fog' library to support Google cloud services",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-fog-google-1.19.0-1-x86_64.mind",
-   "sha256": "826e27e85314a304381cde1d2e1aa6fe776051dcd9a52b4b7ae82e4e879449b4",
-   "size": 108559,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-fog-google-1.19.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-fog-core (>= 2.1)",
+    "ruby-fog-json (>= 1.2)",
+    "ruby-fog-xml (>= 0.1.0)",
+    "ruby-google-apis-storage-v1 (>= 0.6)",
+    "ruby-google-apis-iamcredentials-v1 (>= 0.6)",
+    "ruby-google-apis-compute-v1 (>= 0.14)",
+    "ruby-google-apis-monitoring-v3 (>= 0.12)",
+    "ruby-google-apis-dns-v1 (>= 0.12)",
+    "ruby-google-apis-pubsub-v1 (>= 0.7)",
+    "ruby-google-apis-sqladmin-v1beta4 (>= 0.13)",
+    "ruby-google-cloud-env (>= 1.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-fog-google-1.19.0-3-1-x86_64.mind",
+   "sha256": "f4ea7609b2dd7871a6ad344f6a6e7fac3c78974e8a94296caf7121b89f900416",
+   "size": 115917,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-fog-google-1.19.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-fog-json",
@@ -1458538,17 +1459155,23 @@
   },
   {
    "name": "ruby-fogbugz",
-   "version": "0.3.0",
+   "version": "0.3.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby wrapper for the Fogbugz API",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-fogbugz-0.3.0-1-x86_64.mind",
-   "sha256": "032381d7e46c62fb00d3bf525ed595d7256d7df09fdd77c731f2aaf6a1d31eab",
-   "size": 6334,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-fogbugz-0.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-crack (>= 0.4)",
+    "ruby-multipart-post (>= 2.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-fogbugz-0.3.0-2-1-x86_64.mind",
+   "sha256": "9e0e2c7dcf4b799f390836f1dceb52cb3a4b1fbdafcf9f0cbdcc064f7b936b3c",
+   "size": 6385,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-fogbugz-0.3.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-font-awesome-rails",
@@ -1458726,17 +1459349,23 @@
   },
   {
    "name": "ruby-fuubar",
-   "version": "2.5.0",
+   "version": "2.5.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "instafailing RSpec progress bar formatter",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-fuubar-2.5.0-1-x86_64.mind",
-   "sha256": "8e6121142905f5a8addbb783f377414ead030aaa31b823ffe04f799b1e8c9597",
-   "size": 7532,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-fuubar-2.5.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-rspec-core (>= 3.0)",
+    "ruby-progressbar (>= 1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-fuubar-2.5.1-2-1-x86_64.mind",
+   "sha256": "e10e1e4bff02d9c2397eb669576418812d6543c5e7a2017d504453d242c31585",
+   "size": 11022,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-fuubar-2.5.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-fuzzyurl",
@@ -1459320,17 +1459949,23 @@
   },
   {
    "name": "ruby-gitlab-markup",
-   "version": "1.9.0",
+   "version": "1.9.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Fork from github-markup GitLab uses to render non markdown content",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-gitlab-markup-1.9.0-1-x86_64.mind",
-   "sha256": "1ba39b5c1f5de9c8716c87efdd5986831d830d0b5ef04f2e160aac56f0da92aa",
-   "size": 11275,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-gitlab-markup-1.9.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby",
+    "python3"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-gitlab-markup-1.9.0-2-1-x86_64.mind",
+   "sha256": "125a219084f04f11296e031922e9825f95e8ade17f093626299999c0384a5df7",
+   "size": 13377,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-gitlab-markup-1.9.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-gitlab-sdk",
@@ -1459953,17 +1460588,24 @@
   },
   {
    "name": "ruby-graffiti",
-   "version": "2.3.2",
+   "version": "2.3.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Relational RDF store for Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-graffiti-2.3.2-1-x86_64.mind",
-   "sha256": "fa69656ed3aefbc5eed3f1d966a48ec913e75b60ce9b7b4176e0e970fdd9258b",
-   "size": 32830,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-graffiti-2.3.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-pg | ruby-mysql2 | ruby-sqlite3",
+    "ruby-sequel",
+    "syncache"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-graffiti-2.3.2-1-1-x86_64.mind",
+   "sha256": "ed6542dbcb6bfb02afc70af1acdd447de7d84419836ebaeff2d09f8c7ca7c743",
+   "size": 32779,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-graffiti-2.3.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-grape",
@@ -1460512,17 +1461154,29 @@
   },
   {
    "name": "ruby-hamlit",
-   "version": "2.15.1",
+   "version": "2.15.1-3+b3",
    "release": "1",
    "architecture": "x86_64",
    "description": "high performance Haml implementation",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-hamlit-2.15.1-1-x86_64.mind",
-   "sha256": "56a89dd646677056c64cec45c970ec7b60ef0d132ce667016778d1beef4cd7d3",
-   "size": 58931,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-hamlit-2.15.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-temple (>= 0.8.2)",
+    "ruby-thor",
+    "ruby-tilt",
+    "libc6 (>= 2.14)",
+    "libruby3.3 (>= 3.3.0~preview1)",
+    "libruby (>= 1:3.3~0)",
+    "libruby (<< 1:3.4~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-hamlit-2.15.1-3+b3-1-x86_64.mind",
+   "sha256": "9aeab1219ed4d9014eb0636e7b02ea94fce7eef1874cadb5551c718e524fc8c5",
+   "size": 66371,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-hamlit-2.15.1-3%2Bb3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-hamster",
@@ -1460708,17 +1461362,23 @@
   },
   {
    "name": "ruby-health-check",
-   "version": "3.0.0",
+   "version": "3.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple health check of Rails app for uptime monitoring",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-health-check-3.0.0-1-x86_64.mind",
-   "sha256": "1ff0a96b77d009fb50593880c23b8a2092d324e5ed386a766001b310613eb489",
-   "size": 14703,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-health-check-3.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-rails (>= 2.3.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-health-check-3.0.0-1-1-x86_64.mind",
+   "sha256": "b885e3b44dc59934c3175c5fedae71a9ed5922a8a19e93f56d384f2a87e14dde",
+   "size": 17213,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-health-check-3.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-heapy",
@@ -1461135,17 +1461795,23 @@
   },
   {
    "name": "ruby-http-connection",
-   "version": "1.4.4",
+   "version": "1.4.4-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "HTTP helper library for Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-http-connection-1.4.4-1-x86_64.mind",
-   "sha256": "45e853b58aeacc9af8d8f8d7ad22624453e3ef0cb79d8cd6eacc4a297b054579",
-   "size": 117741,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-http-connection-1.4.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "libjs-jquery"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-http-connection-1.4.4-1.1-1-x86_64.mind",
+   "sha256": "5ca3c36d639e246e9ccda7f92e5f8b63df3a3212fb62de2bd41462524b496194",
+   "size": 118468,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-http-connection-1.4.4-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-http-cookie",
@@ -1461338,17 +1462004,22 @@
   },
   {
    "name": "ruby-i18n-data",
-   "version": "0.15.0",
+   "version": "0.15.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "country/language names and 2-letter-code pairs, in 85 languages",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-i18n-data-0.15.0-1-x86_64.mind",
-   "sha256": "bb27e7191303630767d7b4e9cbf16f5e8b4ca9b8f4e5c1818b3253610affca98",
-   "size": 283701,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-i18n-data-0.15.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-simple-po-parser (>= 1.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-i18n-data-0.15.0-2-1-x86_64.mind",
+   "sha256": "de3ed02f3b07e95f9416000133f6e3e4667537dd1f5d8b070937d79155cdeef5",
+   "size": 285702,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-i18n-data-0.15.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-i18n-inflector",
@@ -1462071,17 +1462742,24 @@
   },
   {
    "name": "ruby-jekyll-github-metadata",
-   "version": "2.15.0",
+   "version": "2.15.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Jekyll plugin to propagate the site.github namespace",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-jekyll-github-metadata-2.15.0-1-x86_64.mind",
-   "sha256": "20b08720f6aee5aa9a71d7506c1fa99b03afead018ffab57a6b32aed267c3e73",
-   "size": 18677,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-jekyll-github-metadata-2.15.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "jekyll (>= 3.4)",
+    "jekyll (<< 5.0)",
+    "ruby-octokit (>= 4.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-jekyll-github-metadata-2.15.0-2-1-x86_64.mind",
+   "sha256": "33288b72fc03e6e300af211cff6dfe553497444259bec1929f2c93de828f3ca7",
+   "size": 22759,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-jekyll-github-metadata-2.15.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-jekyll-include-cache",
@@ -1462572,17 +1463250,26 @@
   },
   {
    "name": "ruby-jquery-datatables-rails",
-   "version": "3.4.0",
+   "version": "3.4.0+dfsg-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "jquery datatables for rails",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-jquery-datatables-rails-3.4.0-1-x86_64.mind",
-   "sha256": "8630329971b2e77483e36efc6f964af9e0d78189ea95d99c1292569f56a9e2da",
-   "size": 262164,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-jquery-datatables-rails-3.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "rake",
+    "ruby | ruby-interpreter",
+    "ruby-actionpack",
+    "ruby-jquery-rails",
+    "ruby-railties"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-jquery-datatables-rails-3.4.0+dfsg-1.1-1-x86_64.mind",
+   "sha256": "9dcc4f41a86cd292a67c4671521952b3a35291733ebaf6af81a293d99ac0d09b",
+   "size": 265533,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-jquery-datatables-rails-3.4.0%2Bdfsg-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-jquery-rails",
@@ -1462657,17 +1463344,24 @@
   },
   {
    "name": "ruby-js-regex",
-   "version": "3.8.0",
+   "version": "3.8.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Converts Ruby regexes to JavaScript regexes",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-js-regex-3.8.0-1-x86_64.mind",
-   "sha256": "7d2de5fe406ef6edfb05932b301c66921a9416e143519c50793b9c8915042ecd",
-   "size": 15731,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-js-regex-3.8.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-character-set (>= 1.4)",
+    "ruby-regexp-parser (>= 2.5)",
+    "ruby-regexp-property-values (>= 1.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-js-regex-3.8.0-1-1-x86_64.mind",
+   "sha256": "deb853484b9f2d495090b9e4c9efc61c2bd5f6929e496e5a07805c328ce3d316",
+   "size": 15832,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-js-regex-3.8.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-js-routes",
@@ -1462820,17 +1463514,23 @@
   },
   {
    "name": "ruby-jsonpath",
-   "version": "1.1.0",
+   "version": "1.1.5-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby implementation of JsonPath",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-jsonpath-1.1.0-1-x86_64.mind",
-   "sha256": "832bf5ebe666ddf42f95fc1b2aa89fbc104ccb811e514e8df6cf4277b8587729",
-   "size": 12893,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-jsonpath-1.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby",
+    "ruby-multi-json"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-jsonpath-1.1.5-2-1-x86_64.mind",
+   "sha256": "a010d76390ebaacc42d082a5313afa9a945166595262fde5a9f78323b5465bd4",
+   "size": 13653,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-jsonpath-1.1.5-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-jwt",
@@ -1464480,45 +1465180,62 @@
   },
   {
    "name": "ruby-minitest-focus",
-   "version": "1.1.2",
+   "version": "1.1.2-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "provides ability to focus on a few tests easily",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-minitest-focus-1.1.2-1-x86_64.mind",
-   "sha256": "46a7215237d58841144b9c5b16827be7d6b36d5ada543e9462efb0a5e0585ee4",
-   "size": 4928,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-minitest-focus-1.1.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-minitest (<< 6)",
+    "ruby-minitest (>= 4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-minitest-focus-1.1.2-1.1-1-x86_64.mind",
+   "sha256": "f1580396033e46b7c5cee13e49135e8a0e0aa7478e041d87a38dfaa96c4713a8",
+   "size": 5284,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-minitest-focus-1.1.2-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-minitest-global-expectations",
-   "version": "1.0.1",
+   "version": "1.0.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Support minitest expectation methods for all objects",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-minitest-global-expectations-1.0.1-1-x86_64.mind",
-   "sha256": "6de0e3f97527db5a760cd0b05c7082bda79b55796613d6ff06d740be7e6dd8b7",
-   "size": 3409,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-minitest-global-expectations-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-minitest (>> 5)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-minitest-global-expectations-1.0.1-2-1-x86_64.mind",
+   "sha256": "a6b2fc914c6f611be9b90eef11071a116973c93fbd6bf558a01de8d2d0431c0b",
+   "size": 3577,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-minitest-global-expectations-1.0.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-minitest-hooks",
-   "version": "1.5.0",
+   "version": "1.5.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Around and before_all/after_all/around_all hooks for Minitest",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-minitest-hooks-1.5.0-1-x86_64.mind",
-   "sha256": "2185174721e92e10826e3657f823b4105e3a6012f084c086873cf2ba75233476",
-   "size": 6904,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-minitest-hooks-1.5.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby-minitest (>> 5.3)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-minitest-hooks-1.5.1-1-1-x86_64.mind",
+   "sha256": "bea9ce00806c59254267ae5a2b9aba3755ba23b0fa7d2f096e404e94f4797150",
+   "size": 7621,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-minitest-hooks-1.5.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-minitest-power-assert",
@@ -1464572,17 +1465289,20 @@
   },
   {
    "name": "ruby-minitest-stub-const",
-   "version": "0.4",
+   "version": "0.6-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Stub constants for the duration of a block in MiniTest",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-minitest-stub-const-0.4-1-x86_64.mind",
-   "sha256": "9f87ccabf95fcd25dabcc437aa6a13f146c93e35def97f4728e07aaa81f0e351",
-   "size": 3091,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-minitest-stub-const-0.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-minitest-stub-const-0.6-2-1-x86_64.mind",
+   "sha256": "3f1ebba35afebc729b087d188a393c9e34c79bb66f6cba3012a058c7e0a2192b",
+   "size": 4368,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-minitest-stub-const-0.6-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-minitest-utils",
@@ -1464724,17 +1465444,22 @@
   },
   {
    "name": "ruby-mixlib-versioning",
-   "version": "1.1.0",
+   "version": "1.1.0-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby library to parse, compare and manipulate version strings",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-mixlib-versioning-1.1.0-1-x86_64.mind",
-   "sha256": "baef48d0309c2b2fa51693b53a43cde829fcc5538e1ed93daac5966b0d1dbaf8",
-   "size": 13378,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-18/ruby-mixlib-versioning-1.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-18"
+   "dependencies": [
+    "ruby | ruby-interpreter"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-mixlib-versioning-1.1.0-1.1-1-x86_64.mind",
+   "sha256": "ac56885f0268ed8601d2f8c8d8e87d024f6f34944611361807d894db69dfd7ec",
+   "size": 13692,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-mixlib-versioning-1.1.0-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-mizuho",
@@ -1465021,17 +1465746,22 @@
   },
   {
    "name": "ruby-msfrpc-client",
-   "version": "1.1.2",
+   "version": "1.1.2-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Rapid7 Metasploit API client library written in Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-msfrpc-client-1.1.2-1-x86_64.mind",
-   "sha256": "c28f5785b492afb3532f8667f77a4673d115978d2ae041173fc3ce1b7fd54247",
-   "size": 6170,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-msfrpc-client-1.1.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby-msgpack (>= 1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-msfrpc-client-1.1.2-2-1-x86_64.mind",
+   "sha256": "1247bf872c6c393ff1710768d40658841d4af1f351c48433b54868b4c8d80cb7",
+   "size": 6199,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-msfrpc-client-1.1.2-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-msgpack",
@@ -1465677,17 +1466407,22 @@
   },
   {
    "name": "ruby-net-irc",
-   "version": "0.0.9",
+   "version": "0.0.9-3.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby IRC library (Client, Server and many IRC gateways to webservice)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-net-irc-0.0.9-1-x86_64.mind",
-   "sha256": "94764bc2154a99f2220dba984213788c33fb40ae48eba2af9b0d869edf6c0013",
-   "size": 58281,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-net-irc-0.0.9-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby | ruby-interpreter"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-net-irc-0.0.9-3.1-1-x86_64.mind",
+   "sha256": "ff9300df0e840f730e9d0cc78ada8187e50d244bd11c668867cc8182bf874e1a",
+   "size": 58989,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-net-irc-0.0.9-3.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-net-ldap",
@@ -1466553,17 +1467288,22 @@
   },
   {
    "name": "ruby-omniauth-facebook",
-   "version": "4.0.0",
+   "version": "4.0.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Oauth2 facebook strategy for OmniAuth",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-omniauth-facebook-4.0.0-1-x86_64.mind",
-   "sha256": "085985250969c178f5cd2c4b61932063be8c4e03754158fe578e7e1e9ac1f57d",
-   "size": 10136,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-omniauth-facebook-4.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby-omniauth-oauth2 (>= 1.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-omniauth-facebook-4.0.0-3-1-x86_64.mind",
+   "sha256": "2118f361216b337db02e923692dddcc14fbc08ba2aac078c5f8be56114898128",
+   "size": 12053,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-omniauth-facebook-4.0.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-omniauth-github",
@@ -1466876,17 +1467616,33 @@
   },
   {
    "name": "ruby-openid-connect",
-   "version": "1.3.0",
+   "version": "2.3.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenID Connect Server & Client Library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-openid-connect-1.3.0-1-x86_64.mind",
-   "sha256": "3df70cc19e2fcf531638a323bf9f057a7968e1dfaa3533c996a3755a3df2cd04",
-   "size": 13875,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-openid-connect-1.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby-tzinfo",
+    "ruby-attr-required (>= 1.0.0)",
+    "ruby-activemodel",
+    "ruby-validate-url",
+    "ruby-email-validator",
+    "ruby-mail",
+    "ruby-faraday (>= 2.0)",
+    "ruby-faraday-follow-redirects",
+    "ruby-json-jwt (>= 1.16)",
+    "ruby-swd (>= 2.0)",
+    "ruby-webfinger (>= 2.0)",
+    "ruby-rack-oauth2 (>= 2.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-openid-connect-2.3.1-2-1-x86_64.mind",
+   "sha256": "9084f1e94adbbd486249411e05ae86cd1a1b7c0f4a82757835ed227b5a0cd9bf",
+   "size": 14435,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-openid-connect-2.3.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-openssl-signature-algorithm",
@@ -1467235,17 +1467991,20 @@
   },
   {
    "name": "ruby-parseconfig",
-   "version": "1.0.8",
+   "version": "1.0.8-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple standard configuration file parser for Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-parseconfig-1.0.8-1-x86_64.mind",
-   "sha256": "232b0e6ca084c749014759fbedb1429b8bd1690652c8e2dbd8a9b00ae2698e0f",
-   "size": 5767,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-parseconfig-1.0.8-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-parseconfig-1.0.8-1-1-x86_64.mind",
+   "sha256": "889b44129ced7439f057c4fe48249fd9cfd92dfe78c5abc82fb934861caabc9c",
+   "size": 7684,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-parseconfig-1.0.8-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-parslet",
@@ -1468591,17 +1469350,23 @@
   },
   {
    "name": "ruby-rack-accept",
-   "version": "0.4.5",
+   "version": "0.4.5-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "suite of tools for interpreting HTTP Accept family for Ruby/Rack",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-rack-accept-0.4.5-1-x86_64.mind",
-   "sha256": "42a3d8193e14d0967087014f2a6520b313c0fa068d378daa70a8548d62774a7b",
-   "size": 10731,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-rack-accept-0.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby | ruby-interpreter",
+    "ruby-rack"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-rack-accept-0.4.5-4-1-x86_64.mind",
+   "sha256": "e4793204f082683990c14b8cd44a564e27e9dc201ddee1aeed167f0dee8f0643",
+   "size": 11456,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-rack-accept-0.4.5-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-rack-attack",
@@ -1469686,17 +1470451,20 @@
   },
   {
    "name": "ruby-rake-ant",
-   "version": "1.0.4",
+   "version": "1.0.4-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ant tasks and integration for Rake",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-rake-ant-1.0.4-1-x86_64.mind",
-   "sha256": "63823ee8009c5a58251e6d19f6286cc998a071cd8543c4a436a343142844b457",
-   "size": 13350,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-rake-ant-1.0.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-rake-ant-1.0.4-2-1-x86_64.mind",
+   "sha256": "962d2e73cfb952bb3f9ec70d062f844b5d81bb7bb6fbd09f8259866afadc6cd9",
+   "size": 13322,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-rake-ant-1.0.4-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-rantly",
@@ -1469886,17 +1470654,24 @@
   },
   {
    "name": "ruby-rbvmomi",
-   "version": "1.8.2",
+   "version": "1.8.2-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Ruby interface to the VMware vSphere API",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-rbvmomi-1.8.2-1-x86_64.mind",
-   "sha256": "8065a22baba6d94449b98dfde48cd8a5471aa1e457e68b6d356e9f0cd5cd6090",
-   "size": 188307,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-rbvmomi-1.8.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby-builder",
+    "ruby-nokogiri (>= 1.4.1)",
+    "ruby-trollop"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-rbvmomi-1.8.2-2-1-x86_64.mind",
+   "sha256": "ac77bb2cbe0b8051b8b1b1d79b1916f98ef53beea3d4a4ec7d835e99dd4ca70b",
+   "size": 187969,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-rbvmomi-1.8.2-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-rc4",
@@ -1470250,17 +1471025,22 @@
   },
   {
    "name": "ruby-ref",
-   "version": "2.0.0",
+   "version": "2.0.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "library implements weak, soft, and strong references in Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-ref-2.0.0-1-x86_64.mind",
-   "sha256": "f2e40141bbedc969b32c166b9eadfa3be9f47db677c7b6563a79c802d33bcef2",
-   "size": 10767,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-ref-2.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-ref-2.0.0-2-1-x86_64.mind",
+   "sha256": "0036b609b2450dd2fd504241fed101c1c9390e45e7f8f643af74e107e105d810",
+   "size": 11440,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-ref-2.0.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-referer-parser",
@@ -1470481,17 +1471261,20 @@
   },
   {
    "name": "ruby-retryable",
-   "version": "3.0.5",
+   "version": "3.0.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "module that allows one to retry a code block",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "ruby-retryable-3.0.5-1-x86_64.mind",
-   "sha256": "7fa5d167cc23e300a0a612be2d93456738d080653a0f658931123bf9b8d5c717",
-   "size": 8733,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-retryable-3.0.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-retryable-3.0.5-1-1-x86_64.mind",
+   "sha256": "897ae23c91b46d844a34ea88ff509be764580b82015a368e1063d921e41c30e3",
+   "size": 10216,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-retryable-3.0.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-reverse-markdown",
@@ -1471483,17 +1472266,23 @@
   },
   {
    "name": "ruby-rubocop-packaging",
-   "version": "0.5.1",
+   "version": "0.5.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Automatic downstream compatibility checking tool for Ruby code",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-rubocop-packaging-0.5.1-1-x86_64.mind",
-   "sha256": "0d52129805f2b0f6751fa9333128b9221909c6c5501515e3258f1ff2abbfd76b",
-   "size": 8156,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-rubocop-packaging-0.5.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "rubocop (>= 0.89)",
+    "rubocop (<< 2.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-rubocop-packaging-0.5.1-1-1-x86_64.mind",
+   "sha256": "0c55c8935a8753dc251c995ef0944d6caf620c598a1660394d59ab9d82b30608",
+   "size": 8193,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-rubocop-packaging-0.5.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-rubocop-performance",
@@ -1471612,17 +1472401,22 @@
   },
   {
    "name": "ruby-ruby-version",
-   "version": "1.0.1",
+   "version": "1.0.1-2.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Provide the RubyVersion pseudo-constant",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-ruby-version-1.0.1-1-x86_64.mind",
-   "sha256": "ed06131dbce93e8fd58c8c1281a66ce02af4e1c8e8cc5c792dd17df02c6f0327",
-   "size": 4176,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-ruby-version-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby | ruby-interpreter"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-ruby-version-1.0.1-2.1-1-x86_64.mind",
+   "sha256": "a5c11469ebbc70b9bc71c838d22745ec483ac27da53538a2192d8b52ec0150a7",
+   "size": 4390,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-ruby-version-1.0.1-2.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-ruby2-keywords",
@@ -1471799,17 +1472593,22 @@
   },
   {
    "name": "ruby-rugments",
-   "version": "1.0.0~beta8",
+   "version": "1.0.0~beta8-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "pure-ruby syntax highlighter replacement for pygments",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-rugments-1.0.0~beta8-1-x86_64.mind",
-   "sha256": "706a95030a063d221d039eb17ea28a70abb8ccb1756ee6e44b4d651676b60783",
-   "size": 159649,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-rugments-1.0.0.beta8-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby | ruby-interpreter"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-rugments-1.0.0~beta8-1.1-1-x86_64.mind",
+   "sha256": "21525ad6a68cfaa8ad1f36a77556c56693a3e1ef46fd638200db7c3a14ded40b",
+   "size": 159286,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-rugments-1.0.0.beta8-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-rushover",
@@ -1472555,17 +1473354,22 @@
   },
   {
    "name": "ruby-settingslogic",
-   "version": "2.0.9",
+   "version": "2.0.9-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "simple settings solution for Ruby",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-settingslogic-2.0.9-1-x86_64.mind",
-   "sha256": "56fd828201850f4c4760a5e7627cfeabfb38f813223326b2d48ce8e9d4a7843a",
-   "size": 8149,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-settingslogic-2.0.9-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby:any | ruby-interpreter"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-settingslogic-2.0.9-4-1-x86_64.mind",
+   "sha256": "2d0eda3beba56daef922cc2e6171e0f408191da91d1249884687b6140a2732aa",
+   "size": 8176,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-settingslogic-2.0.9-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-settingslogic-doc",
@@ -1472641,17 +1473445,22 @@
   },
   {
    "name": "ruby-shellany",
-   "version": "0.0.1",
+   "version": "0.0.1-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "MRI+JRuby compatible command output capturing",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "ruby-shellany-0.0.1-1-x86_64.mind",
-   "sha256": "b1965e41efc7a26bc0ee87482b38b518b001d3f47277183ae1858bf34e21b66e",
-   "size": 5473,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-19/ruby-shellany-0.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-19"
+   "dependencies": [
+    "ruby:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "ruby-shellany-0.0.1-5-1-x86_64.mind",
+   "sha256": "d4037add50e0a2d6445132d91d71670e919be2168c3a52f4ccf5ed6bab23d10a",
+   "size": 5475,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-99/ruby-shellany-0.0.1-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-99"
   },
   {
    "name": "ruby-shindo",
