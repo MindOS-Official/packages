@@ -341653,17 +341653,27 @@
   },
   {
    "name": "icingaweb2-module-generictts",
-   "version": "2.1.0",
+   "version": "2.1.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "simple and responsive web interface for Icinga - generictts module",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "icingaweb2-module-generictts-2.1.0-1-x86_64.mind",
-   "sha256": "dc289d1e24bb3c7f4341db8c28ad442176ab22d78c56f898a7cfceae546ca2da",
-   "size": 7591,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/icingaweb2-module-generictts-2.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "icingaweb2",
+    "icingaweb2-module-monitoring",
+    "debconf (>= 0.5) | debconf-2.0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "postrm"
+   ],
+   "filename": "icingaweb2-module-generictts-2.1.0-4-1-x86_64.mind",
+   "sha256": "6a15158e162a932b65be9411e212712a0d0635f9be4a7ccc7a65f479fc0119dd",
+   "size": 9797,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/icingaweb2-module-generictts-2.1.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "icingaweb2-module-graphite",
@@ -408096,17 +408106,28 @@
   },
   {
    "name": "libapache2-authcassimple-perl",
-   "version": "0.10",
+   "version": "0.10-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Apache2 module to authenticate trough a CAS server",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libapache2-authcassimple-perl-0.10-1-x86_64.mind",
-   "sha256": "d0e19e1b8b4cc7876a599a1497cc292459fc8e5f3184543d8e0a6544cd5c822c",
-   "size": 12072,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/libapache2-authcassimple-perl-0.10-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "perl:any",
+    "libapache-session-wrapper-perl",
+    "libapache2-mod-perl2",
+    "libauthen-cas-client-perl",
+    "libapache2-request-perl",
+    "libcrypt-ssleay-perl",
+    "liburi-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libapache2-authcassimple-perl-0.10-4-1-x86_64.mind",
+   "sha256": "1d0d494c3a0d94a713ec3741d03613370ec4ee94ba417b4fd696630bd6dd6b39",
+   "size": 13101,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libapache2-authcassimple-perl-0.10-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libapache2-authcookie-perl",
@@ -448318,17 +448339,23 @@
   },
   {
    "name": "libcgi-application-plugin-formstate-perl",
-   "version": "0.12",
+   "version": "0.12-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "plugin to store form state without hidden fields",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libcgi-application-plugin-formstate-perl-0.12-1-x86_64.mind",
-   "sha256": "0fe2cdf3d79187e2c26a197de3ef8d65e7e14f7aefeee455f54c4619dec5ad16",
-   "size": 17027,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/libcgi-application-plugin-formstate-perl-0.12-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "perl:any",
+    "libcgi-application-plugin-session-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libcgi-application-plugin-formstate-perl-0.12-3-1-x86_64.mind",
+   "sha256": "9bd78975762c3ddd59d3714c174962e8d6dfac769a556ee18262376932bb2f8f",
+   "size": 17615,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libcgi-application-plugin-formstate-perl-0.12-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libcgi-application-plugin-forward-perl",
@@ -708725,23 +708752,23 @@
   },
   {
    "name": "libldm-common-dev",
-   "version": "0.2.1-3",
+   "version": "0.2.1-3+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Lomiri Upload/Download Manager - development files (Qt5)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "libldm-common0t64 (= 0.2.1-3)",
+    "libldm-common0t64 (= 0.2.1-3+deb13u1)",
     "qtbase5-dev"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libldm-common-dev-0.2.1-3-1-x86_64.mind",
-   "sha256": "f3b71606b8238d4cb7225f03726f6b7f307215fbf89681b05261357b2884c9b2",
-   "size": 13866,
-   "chunk_tag": "v1.0-chunk-80",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-80/libldm-common-dev-0.2.1-3-1-x86_64.mind"
+   "filename": "libldm-common-dev-0.2.1-3+deb13u1-1-x86_64.mind",
+   "sha256": "c83775a95263eb33a2a289183fce943ccfd68108062b2a6596ebfe1a13ca06c2",
+   "size": 13702,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libldm-common-dev-0.2.1-3%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libldm-common-qt6-0",
@@ -716250,23 +716277,23 @@
   },
   {
    "name": "liblomiri-download-manager-common-dev",
-   "version": "0.2.1-3",
+   "version": "0.2.1-3+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Qt5 library for Lomiri Download Manager - common development files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "libldm-common-dev (= 0.2.1-3)",
-    "liblomiri-download-manager-common0t64 (= 0.2.1-3)"
+    "libldm-common-dev (= 0.2.1-3+deb13u1)",
+    "liblomiri-download-manager-common0t64 (= 0.2.1-3+deb13u1)"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "liblomiri-download-manager-common-dev-0.2.1-3-1-x86_64.mind",
-   "sha256": "b21732307c643c320381ef2675fd15eb8810c801b2e2bbb16bd085923a62192c",
-   "size": 13992,
-   "chunk_tag": "v1.0-chunk-80",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-80/liblomiri-download-manager-common-dev-0.2.1-3-1-x86_64.mind"
+   "filename": "liblomiri-download-manager-common-dev-0.2.1-3+deb13u1-1-x86_64.mind",
+   "sha256": "0c13e23f7da902d510253f9dea312abba29426d11ccd9254812e4ba0981420d2",
+   "size": 13767,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/liblomiri-download-manager-common-dev-0.2.1-3%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "liblomiri-download-manager-common-qt6-0",
@@ -719294,17 +719321,28 @@
   },
   {
    "name": "libluv-ocaml",
-   "version": "0.5.12",
+   "version": "0.5.14-2+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OCaml binding to libuv (Runtime library)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libluv-ocaml-0.5.12-1-x86_64.mind",
-   "sha256": "6b189d78965843f535c58b726c5051f297d4449546b9c76ad9d1819608efad78",
-   "size": 1284598,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libluv-ocaml-0.5.12-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libbigarray-compat-ocaml-hryr0",
+    "libctypes-ocaml-3uda3",
+    "libintegers-ocaml-vio08",
+    "libstdlib-ocaml-m4xw9",
+    "ocaml-base-5.3.0",
+    "libc6 (>= 2.14)",
+    "libuv1t64 (>= 1.49.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libluv-ocaml-0.5.14-2+b1-1-x86_64.mind",
+   "sha256": "1221c2095203d2b0b447d9465d4e39521bc36d7109fcfc6a4bc2517d537e8b9f",
+   "size": 1154842,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libluv-ocaml-0.5.14-2%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libluv-ocaml-dev",
@@ -721383,27 +721421,27 @@
   },
   {
    "name": "libmagick++-7.q16hdri-dev",
-   "version": "8:7.1.1.43+dfsg1-1+deb13u12",
+   "version": "8:7.1.1.43+dfsg1-1+deb13u14",
    "release": "1",
    "architecture": "x86_64",
    "description": "C++ interface to ImageMagick - development files (Q16HDRI)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
     "dpkg (>= 1.17.11)",
-    "libmagick++-7-headers (= 8:7.1.1.43+dfsg1-1+deb13u12)",
-    "libmagick++-7.q16hdri-5 (= 8:7.1.1.43+dfsg1-1+deb13u12)",
-    "libmagickcore-7.q16hdri-dev (= 8:7.1.1.43+dfsg1-1+deb13u12)",
-    "libmagickwand-7.q16hdri-dev (= 8:7.1.1.43+dfsg1-1+deb13u12)",
+    "libmagick++-7-headers (= 8:7.1.1.43+dfsg1-1+deb13u14)",
+    "libmagick++-7.q16hdri-5 (= 8:7.1.1.43+dfsg1-1+deb13u14)",
+    "libmagickcore-7.q16hdri-dev (= 8:7.1.1.43+dfsg1-1+deb13u14)",
+    "libmagickwand-7.q16hdri-dev (= 8:7.1.1.43+dfsg1-1+deb13u14)",
     "pkgconf"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libmagick++-7.q16hdri-dev-8.7.1.1.43+dfsg1-1+deb13u12-1-x86_64.mind",
-   "sha256": "6e8e018d04fc89bd496ff6f2e620a8da1d9bb9824bdd4b6f231b2521ef86d0ed",
-   "size": 262164,
-   "chunk_tag": "v1.0-chunk-77",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-77/libmagick++-7.q16hdri-dev-8.7.1.1.43+dfsg1-1+deb13u12-1-x86_64.mind"
+   "filename": "libmagick++-7.q16hdri-dev-8:7.1.1.43+dfsg1-1+deb13u14-1-x86_64.mind",
+   "sha256": "be3d5c559461e212768ead080935868ba3ad3c077971047543fd9dc81c9ee8d4",
+   "size": 248007,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libmagick%2B%2B-7.q16hdri-dev-8.7.1.1.43%2Bdfsg1-1%2Bdeb13u14-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libmagick++-dev",
@@ -730210,17 +730248,25 @@
   },
   {
    "name": "libmedia-scan-perl",
-   "version": "0~20220401.git.34fc2d",
+   "version": "0~20220401.git.34fc2d-7",
    "release": "1",
    "architecture": "x86_64",
    "description": "module for reading metadata from multi-media files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libmedia-scan-perl-0~20220401.git.34fc2d-1-x86_64.mind",
-   "sha256": "a29b1bd9065d8ff145d30cbb1e6f149c0356996fc324c252a487add2752f88e4",
-   "size": 32108,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libmedia-scan-perl-0.20220401.git.34fc2d-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libc6 (>= 2.4)",
+    "libmediascan0t64 (>= 0~20220401.git.34fc2d)",
+    "perl (>= 5.40.1-2)",
+    "perlapi-5.40.1"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libmedia-scan-perl-0~20220401.git.34fc2d-7-1-x86_64.mind",
+   "sha256": "d72d2e7426b007c795dbd1bf381ca7b4c9f3bea1f0e79baab0c38765fdf8028e",
+   "size": 33083,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libmedia-scan-perl-0.20220401.git.34fc2d-7-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libmediaart-2.0-0",
@@ -746021,17 +746067,24 @@
   },
   {
    "name": "libmoox-shorthas-perl",
-   "version": "1.202040",
+   "version": "1.202040-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Shortcuts for common Moo has attribute configurations",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libmoox-shorthas-perl-1.202040-1-x86_64.mind",
-   "sha256": "cb64ebebe92b8d865ceeecc7faa714185ea18ecaa1a1261a8206ed12a344c90c",
-   "size": 6966,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libmoox-shorthas-perl-1.202040-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "perl:any",
+    "libmoo-perl (>= 2.003006)",
+    "libstrictures-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libmoox-shorthas-perl-1.202040-2-1-x86_64.mind",
+   "sha256": "936938295682f2079175fa7b19c2c77d640e5f92bbd597fdce12b71dc1e3d21a",
+   "size": 7497,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libmoox-shorthas-perl-1.202040-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libmoox-singleton-perl",
@@ -748282,17 +748335,24 @@
   },
   {
    "name": "libmrcal4",
-   "version": "2.4.1",
+   "version": "2.4.1-4+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Calibration and SFM library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libmrcal4-2.4.1-1-x86_64.mind",
-   "sha256": "5c5ac3f702a6ac6d0a9a4fae92d46c99c5d8b74207d8a246ad30197d8097dfa4",
-   "size": 132578,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libmrcal4-2.4.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libc6 (>= 2.33)",
+    "libdogleg2 (>= 0.15.3)",
+    "libfreeimage3 (>= 3.18.0+ds2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libmrcal4-2.4.1-4+b2-1-x86_64.mind",
+   "sha256": "1fd4ba019a5f8435781742ff81245f86a52616747aeb8bbdc1f0157c53b31a30",
+   "size": 131402,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libmrcal4-2.4.1-4%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libmrgingham-dev",
@@ -811069,17 +811129,23 @@
   },
   {
    "name": "libpod-index-perl",
-   "version": "0.14",
+   "version": "0.14-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "index and search PODs using X<> entries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libpod-index-perl-0.14-1-x86_64.mind",
-   "sha256": "3df668ef1d073a5e4cfe5af871618ee83c6beb18f04660166ab8d0187613b95d",
-   "size": 26352,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libpod-index-perl-0.14-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "perl:any",
+    "libpod-parser-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libpod-index-perl-0.14-4-1-x86_64.mind",
+   "sha256": "a6f76fca25346cc868eae3462c11b3a4749fc895012b57ae23e09633062d62da",
+   "size": 27105,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libpod-index-perl-0.14-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libpod-latex-perl",
@@ -818377,17 +818443,22 @@
   },
   {
    "name": "libprotocol-osc-perl",
-   "version": "0.09",
+   "version": "0.09-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "module to implement (de)coding and processing of OSC packets",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libprotocol-osc-perl-0.09-1-x86_64.mind",
-   "sha256": "fed788322a74ec329229026aa4fda93aab64b73d45598ba1da16a4f47d3ca95d",
-   "size": 10941,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libprotocol-osc-perl-0.09-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libprotocol-osc-perl-0.09-1-1-x86_64.mind",
+   "sha256": "dbb413c701a663811fb4e03cb4ece876f2f125783d69d837eedc32e2d3819f2b",
+   "size": 11357,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libprotocol-osc-perl-0.09-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libprotocol-websocket-perl",
@@ -825381,17 +825452,28 @@
   },
   {
    "name": "libqt5feedback5-hfd",
-   "version": "0.2.2",
+   "version": "0.2.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Qt feedback library extension for accessing the HFD service",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libqt5feedback5-hfd-0.2.2-1-x86_64.mind",
-   "sha256": "e857c83b6b1770668a8f3c556cfeb41a4eca1034003c3a8fe393d458a2ab7ff3",
-   "size": 21508,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libqt5feedback5-hfd-0.2.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "libc6 (>= 2.32)",
+    "libgcc-s1 (>= 3.0)",
+    "libqt5core5t64 (>= 5.15.1)",
+    "libqt5dbus5t64 (>= 5.0.2)",
+    "libqt5feedback5 (>= 5.0~git20180329.a14bd0bb)",
+    "libstdc++6 (>= 14)",
+    "hfd-service"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libqt5feedback5-hfd-0.2.3-1-1-x86_64.mind",
+   "sha256": "2fb4977397fed0075b57e1e2b7591bbc500991184b49ba44f958c3f9e05f9e24",
+   "size": 26318,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libqt5feedback5-hfd-0.2.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libqt5gamepad5",
@@ -846316,17 +846398,30 @@
   },
   {
    "name": "librnd4-hid-lesstif",
-   "version": "4.2.0",
+   "version": "4.3.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GUI: motif/lesstif, software render",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "librnd4-hid-lesstif-4.2.0-1-x86_64.mind",
-   "sha256": "010975db47d1defd96f1be850c053e7115913bc694a0b057c35578573fb25877",
-   "size": 96970,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/librnd4-hid-lesstif-4.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "libc6 (>= 2.14)",
+    "libfungw1",
+    "libx11-6",
+    "libxinerama1 (>= 2:1.1.4)",
+    "libxm4 (>= 2.3.4)",
+    "libxrender1",
+    "libxt6t64",
+    "librnd4t64 (= 4.3.2-1)",
+    "librnd4-lib-gui (= 4.3.2-1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "librnd4-hid-lesstif-4.3.2-1-1-x86_64.mind",
+   "sha256": "28d02b0ff8fa5f13e410da54f0f3caeb12be9fa4da88f30c42dbc7a38bd7d71f",
+   "size": 117052,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/librnd4-hid-lesstif-4.3.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "librnd4-lib-gl",
@@ -936070,17 +936165,22 @@
   },
   {
    "name": "libs2-geometry-library-java",
-   "version": "1.0.1",
+   "version": "1.0.1-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Java library for spherical math",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libs2-geometry-library-java-1.0.1-1-x86_64.mind",
-   "sha256": "4a7caecfaa88605a3dae1773a1f932cd9894c534cdb196ebb8337a6d5c8e4d93",
-   "size": 116132,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libs2-geometry-library-java-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "libguava-java"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libs2-geometry-library-java-1.0.1-3-1-x86_64.mind",
+   "sha256": "be61e8b622fdf826b83aaa648be120124f5c103ab7d05f692b5df6ce80aa4ed7",
+   "size": 116088,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libs2-geometry-library-java-1.0.1-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libs3-2",
@@ -962201,17 +962301,25 @@
   },
   {
    "name": "libstdgpu-cuda0d",
-   "version": "1.3.0",
+   "version": "1.3.0+git20220507.32e0517-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Efficient STL-like Data Structures on the GPU (CUDA backend)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libstdgpu-cuda0d-1.3.0-1-x86_64.mind",
-   "sha256": "583b783746520b4684d106d4891599bfcbcf2ac131a036beb9a699a3c14ab546",
-   "size": 214441,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libstdgpu-cuda0d-1.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "libc6 (>= 2.4)",
+    "libcudart12",
+    "libgcc-s1 (>= 3.0)",
+    "libstdc++6 (>= 13.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libstdgpu-cuda0d-1.3.0+git20220507.32e0517-3-1-x86_64.mind",
+   "sha256": "f48071e3558e3c400d41ccfbcca7bd5fface781ef3da22756c5d3ae6728c4c61",
+   "size": 26783,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libstdgpu-cuda0d-1.3.0%2Bgit20220507.32e0517-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libstdgpu-hip-dev",
@@ -963888,17 +963996,22 @@
   },
   {
    "name": "libstring-parity-perl",
-   "version": "1.34",
+   "version": "1.34-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl library for parity functions",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libstring-parity-perl-1.34-1-x86_64.mind",
-   "sha256": "33255e2d0fe45e13e55ec90b255420c60170c98d8a055d8bc1a1eff2f44b21f5",
-   "size": 6134,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libstring-parity-perl-1.34-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libstring-parity-perl-1.34-3-1-x86_64.mind",
+   "sha256": "afbd377ccba5cd9e491b396e0e421b9e06d34253fb44f39d33d1dfcea5ff5c49",
+   "size": 6796,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libstring-parity-perl-1.34-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libstring-print-perl",
@@ -966646,17 +966759,28 @@
   },
   {
    "name": "libsvn-hooks-perl",
-   "version": "1.36",
+   "version": "1.36-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "framework for implementing Subversion hooks",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libsvn-hooks-perl-1.36-1-x86_64.mind",
-   "sha256": "58e47733dd34919dde55d577c0c6c930b5f533808b99e475b6b4e2ddd6351898",
-   "size": 72667,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/libsvn-hooks-perl-1.36-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "perl:any",
+    "libdata-util-perl",
+    "libjira-rest-perl",
+    "libsvn-look-perl",
+    "libsvn-notify-perl",
+    "libxmlrpc-lite-perl",
+    "subversion"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libsvn-hooks-perl-1.36-1-1-x86_64.mind",
+   "sha256": "b24533be5a25ef390014bb0b8fb48bb8ee591d6ca518e3e0897169ee33744b5d",
+   "size": 82058,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libsvn-hooks-perl-1.36-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libsvn-java",
@@ -975367,17 +975491,24 @@
   },
   {
    "name": "libtest-effects-perl",
-   "version": "0.002000",
+   "version": "0.002000-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl module to test various effects at once",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libtest-effects-perl-0.002000-1-x86_64.mind",
-   "sha256": "ebbae72f3a73920e7f7f28c0b42b62ba57e84a0528d673d866b91822a6ac758a",
-   "size": 30881,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/libtest-effects-perl-0.002000-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "perl:any",
+    "libmatch-simple-perl",
+    "libtest-trap-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libtest-effects-perl-0.002000-1-1-x86_64.mind",
+   "sha256": "a14580eb752770570a4e9a53787889d6851ddf776c8cb82008ffcc9841bf16e5",
+   "size": 31434,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libtest-effects-perl-0.002000-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libtest-email-perl",
@@ -978368,17 +978499,24 @@
   },
   {
    "name": "libtest-www-declare-perl",
-   "version": "0.02",
+   "version": "0.02-7",
    "release": "1",
    "architecture": "x86_64",
    "description": "declarative testing module for web apps",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libtest-www-declare-perl-0.02-1-x86_64.mind",
-   "sha256": "8450ae5eb84d1e6c0d0243514d6157bbe86f7384cb19f385f3532b40430ce0e9",
-   "size": 11741,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libtest-www-declare-perl-0.02-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "perl:any",
+    "libhttp-server-simple-perl",
+    "libtest-www-mechanize-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libtest-www-declare-perl-0.02-7-1-x86_64.mind",
+   "sha256": "08c00fc8c838568b98dd927b3820bff06346f0d181f5caf668e8de3423699508",
+   "size": 12001,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libtest-www-declare-perl-0.02-7-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libtest-www-mechanize-catalyst-perl",
@@ -978625,17 +978763,37 @@
   },
   {
    "name": "libtest2-harness-perl",
-   "version": "1.000155",
+   "version": "1.000158-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "new and improved test harness with better Test2 integration",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libtest2-harness-perl-1.000155-1-x86_64.mind",
-   "sha256": "01c714e37f2bf7c781f6a14249393e1304ad808d01390e44f6a397eef9d2bbcf",
-   "size": 612352,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/libtest2-harness-perl-1.000155-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "perl:any",
+    "libdata-uuid-perl",
+    "libfilter-perl",
+    "libgoto-file-perl",
+    "libimporter-perl",
+    "libio-compress-perl",
+    "libjson-pp-perl",
+    "liblong-jump-perl",
+    "libscalar-list-utils-perl",
+    "libscope-guard-perl",
+    "libterm-table-perl",
+    "libtest-simple-perl",
+    "libtest2-plugin-memusage-perl",
+    "libtest2-plugin-uuid-perl",
+    "libtest2-suite-perl",
+    "libyaml-tiny-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libtest2-harness-perl-1.000158-1-1-x86_64.mind",
+   "sha256": "34831c0f9cf5dae33b4d1c01f4f8b7586156b9fc86ec5689088665c385474ef5",
+   "size": 597398,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libtest2-harness-perl-1.000158-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libtest2-plugin-ioevents-perl",
@@ -985608,7 +985766,7 @@
   },
   {
    "name": "libtomcat10-embed-java",
-   "version": "10.1.55-1~deb13u1",
+   "version": "10.1.60-1~deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Apache Tomcat 10 - Servlet and JSP engine -- embed libraries",
@@ -985619,11 +985777,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libtomcat10-embed-java-10.1.55-1.deb13u1-1-x86_64.mind",
-   "sha256": "fd904e9eec887fff6f67aa015b583effe3c682c95be4ed770ff972e786dbc2fb",
-   "size": 4593072,
-   "chunk_tag": "v1.0-chunk-78",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-78/libtomcat10-embed-java-10.1.55-1.deb13u1-1-x86_64.mind"
+   "filename": "libtomcat10-embed-java-10.1.60-1~deb13u1-1-x86_64.mind",
+   "sha256": "9788de65d9064725b6a32e60df207a5b969c53c735bdf7e6a4f1941fb85527df",
+   "size": 4606909,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libtomcat10-embed-java-10.1.60-1.deb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libtomcat10-java",
@@ -1008929,17 +1009087,26 @@
   },
   {
    "name": "libvuser-google-api-perl",
-   "version": "1.0.1",
+   "version": "1.0.1-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl module that implements the Google Apps Provisioning API",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libvuser-google-api-perl-1.0.1-1-x86_64.mind",
-   "sha256": "e3d8ae65299d11c2284275a1d1762aab01b63abc92f11cbe0da23a8080acfb36",
-   "size": 66770,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libvuser-google-api-perl-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "perl:any",
+    "libhttp-message-perl",
+    "libmoose-perl",
+    "libwww-perl",
+    "libxml-simple-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libvuser-google-api-perl-1.0.1-1.1-1-x86_64.mind",
+   "sha256": "61b9ab30e53fa816fe400a577a06fed3698ebe4507c0e4dd630e4aadd68ddbb3",
+   "size": 68968,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libvuser-google-api-perl-1.0.1-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libwacom-bin",
@@ -1014703,17 +1014870,26 @@
   },
   {
    "name": "libwww-google-calculator-perl",
-   "version": "0.07",
+   "version": "0.07-2.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl interface for Google calculator",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libwww-google-calculator-perl-0.07-1-x86_64.mind",
-   "sha256": "3df7932ab2d4aa4ad15b27556298c1197a4dae2780f23a906a30c87bdc4712de",
-   "size": 6686,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/libwww-google-calculator-perl-0.07-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "perl:any",
+    "libclass-accessor-perl",
+    "libhtml-parser-perl",
+    "liburi-perl",
+    "libwww-mechanize-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libwww-google-calculator-perl-0.07-2.1-1-x86_64.mind",
+   "sha256": "667709f496ca9ed672f13a45d4c69e74e8e2191c6b4902519c5039307ce047f3",
+   "size": 7360,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/libwww-google-calculator-perl-0.07-2.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "libwww-indexparser-perl",
@@ -1044535,23 +1044711,23 @@
   },
   {
    "name": "llvm-22-examples",
-   "version": "1:22.1.8-1~deb13u4",
+   "version": "1:22.1.8-1~deb13u5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Modular compiler and toolchain technologies, examples",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "llvm-22-dev (>= 1:22.1.8-1~deb13u4)",
-    "llvm-22-dev (<< 1:22.1.8-1~deb13u4+c~)"
+    "llvm-22-dev (>= 1:22.1.8-1~deb13u5)",
+    "llvm-22-dev (<< 1:22.1.8-1~deb13u5+c~)"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "llvm-22-examples-1.22.1.8-1.deb13u4-1-x86_64.mind",
-   "sha256": "155efa9c2fd0171e44bd97605c66397a38dae0ea4858742f56c27a4ca2b772c7",
-   "size": 302785,
-   "chunk_tag": "v1.0-chunk-77",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-77/llvm-22-examples-1.22.1.8-1.deb13u4-1-x86_64.mind"
+   "filename": "llvm-22-examples-1:22.1.8-1~deb13u5-1-x86_64.mind",
+   "sha256": "e9f9d8b42bcbd5634f50edd23f3ac5d0722bb8018f854b42879aa8635d99f789",
+   "size": 298988,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/llvm-22-examples-1.22.1.8-1.deb13u5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "llvm-22-linker-tools",
@@ -1049830,17 +1050006,24 @@
   },
   {
    "name": "lomiri-url-dispatcher-tools-gui",
-   "version": "0.1.3",
+   "version": "0.1.4-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GUI tools for working with the Lomiri URL Dispatcher",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lomiri-url-dispatcher-tools-gui-0.1.3-1-x86_64.mind",
-   "sha256": "03c0c3f21465e56766d970a493c536d13d1a28b241bf2417ebd47165b5fb4bca",
-   "size": 8622,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-07/lomiri-url-dispatcher-tools-gui-0.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-07"
+   "dependencies": [
+    "lomiri-url-dispatcher (= 0.1.4-1)",
+    "qtchooser",
+    "qml-module-lomiri-components-labs"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lomiri-url-dispatcher-tools-gui-0.1.4-1-1-x86_64.mind",
+   "sha256": "dabfef0f546e3e978fd985ef1e5dc399c69f1df906195535dae4b0d011fce451",
+   "size": 35567,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/lomiri-url-dispatcher-tools-gui-0.1.4-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "lomiri-wallpapers",
@@ -1060827,11 +1061010,14 @@
    "description": "Debian New Maintainers' Guide (Russian)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
    "filename": "maint-guide-ru-1.2.53-1-x86_64.mind",
-   "sha256": "ce4aa24103170628d9684d213474e16e9f96b6236e80f5f0dc1b2c951370bf43",
-   "size": 655850,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/maint-guide-ru-1.2.53-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "sha256": "9f201cb034f3fccf50cf1b61a1eb9bb944ec66df54e288b59de8dff89e51e476",
+   "size": 666530,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/maint-guide-ru-1.2.53-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "maint-guide-vi",
@@ -1062351,17 +1062537,20 @@
   },
   {
    "name": "manpages-el",
-   "version": "4.21.0",
+   "version": "4.27.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Greek man pages",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "manpages-el-4.21.0-1-x86_64.mind",
-   "sha256": "6aea8b47963f275822de09b73e2f6aa44966185719b922ad74b3ad5258e7b895",
-   "size": 93734,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/manpages-el-4.21.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "manpages-el-4.27.0-1-1-x86_64.mind",
+   "sha256": "1b80536b17899eec64c315e82fff3e235a505882f0a1351f45b61810b6f9231b",
+   "size": 116503,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/manpages-el-4.27.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "manpages-es",
@@ -1062597,17 +1062786,20 @@
   },
   {
    "name": "manpages-nb",
-   "version": "4.21.0",
+   "version": "4.27.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Norwegian man pages",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "manpages-nb-4.21.0-1-x86_64.mind",
-   "sha256": "dd4eee649cfe1780355ef9c9e76a2ba5c95d2d81482ac4b4309f198397ee1880",
-   "size": 279463,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/manpages-nb-4.21.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "manpages-nb-4.27.0-1-1-x86_64.mind",
+   "sha256": "c09b41cadf2816130a6b631d10e79ac2840a3053f7353e077637aabc9551031e",
+   "size": 301286,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/manpages-nb-4.27.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "manpages-nl",
@@ -1075359,17 +1075551,20 @@
   },
   {
    "name": "metastudent-data-2",
-   "version": "1.0.0",
+   "version": "1.0.0-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "predictor of Gene Ontology terms from protein sequence - data #2",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "metastudent-data-2-1.0.0-1-x86_64.mind",
-   "sha256": "b72b3f0c2bbf97dec189c0835ae406e95248f8e6a45523ff2df83888b95aedfc",
-   "size": 312298,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/metastudent-data-2-1.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "metastudent-data-2-1.0.0-6-1-x86_64.mind",
+   "sha256": "102d152d8beffdff6816bcbc9d6f749208adf98f93ed0f7a987129774e308c4f",
+   "size": 311798,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/metastudent-data-2-1.0.0-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "meteo-qt",
@@ -1081803,7 +1081998,7 @@
   },
   {
    "name": "mlir-22-tools",
-   "version": "1:22.1.8-1~deb13u4",
+   "version": "1:22.1.8-1~deb13u5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Multi-Level Intermediate Representation tools",
@@ -1081821,11 +1082016,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "mlir-22-tools-1.22.1.8-1.deb13u4-1-x86_64.mind",
-   "sha256": "49cece2547fa68813a23dd0e7e985320a4ec76556c8bbd167335280ace22f638",
-   "size": 45555139,
-   "chunk_tag": "v1.0-chunk-75",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-75/mlir-22-tools-1.22.1.8-1.deb13u4-1-x86_64.mind"
+   "filename": "mlir-22-tools-1:22.1.8-1~deb13u5-1-x86_64.mind",
+   "sha256": "857195a65ba1c7436f4ab56f9c6228e084e8886ecd8e7e9b6f11ed50cd6475a1",
+   "size": 40252590,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/mlir-22-tools-1.22.1.8-1.deb13u5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "mlmmj",
@@ -1095352,17 +1095547,23 @@
   },
   {
    "name": "nanomsg-utils",
-   "version": "1.1.5",
+   "version": "1.1.5+dfsg-1.1+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "nanomsg utilities",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "nanomsg-utils-1.1.5-1-x86_64.mind",
-   "sha256": "5384a537175acb2873ca4a53fc0f01030487a1a51d3c0f6d6458ffc59714af2d",
-   "size": 20324,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-07/nanomsg-utils-1.1.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-07"
+   "dependencies": [
+    "libnanomsg5 (= 1.1.5+dfsg-1.1+b1)",
+    "libc6 (>= 2.34)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "nanomsg-utils-1.1.5+dfsg-1.1+b1-1-x86_64.mind",
+   "sha256": "532ef7cb1447d0fe6416b8c6fc2e35ec65e866290e0a4ac5e865769460e70437",
+   "size": 21364,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/nanomsg-utils-1.1.5%2Bdfsg-1.1%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "nanopb",
@@ -1096538,17 +1096739,24 @@
   },
   {
    "name": "nbdkit-plugin-lua",
-   "version": "1.36.3",
+   "version": "1.42.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Lua plugin for nbdkit",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "nbdkit-plugin-lua-1.36.3-1-x86_64.mind",
-   "sha256": "d178d4b594c4521d8de8507a8daad274f8edf8f749eab6078aee3a1f6dc1ab4e",
-   "size": 12638,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/nbdkit-plugin-lua-1.36.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "libc6 (>= 2.14)",
+    "liblua5.3-0",
+    "nbdkit"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "nbdkit-plugin-lua-1.42.3-1-1-x86_64.mind",
+   "sha256": "e15b071e4f76fbd13e4c7d3f9d7c0d06975fc0003e7025dcad14e4d65a200388",
+   "size": 16526,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/nbdkit-plugin-lua-1.42.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "nbdkit-plugin-perl",
@@ -1106096,17 +1106304,20 @@
   },
   {
    "name": "node-ansi-up",
-   "version": "5.1.0",
+   "version": "5.1.0+dfsg-2",
    "release": "1",
    "architecture": "x86_64",
-   "description": "convert text containing ANSI color escape codes into HTML",
+   "description": "convert text containing ANSI color escape codes into HTML ",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "node-ansi-up-5.1.0-1-x86_64.mind",
-   "sha256": "3eb8e6d7c4aaeb68d2f451fe65ec55e687d5cec364b02893755c2857ad747b2c",
-   "size": 16124,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/node-ansi-up-5.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-ansi-up-5.1.0+dfsg-2-1-x86_64.mind",
+   "sha256": "9dc4a166a81d27fac8d5d161330793cfb61cd5f220df97143589c503b169d2f9",
+   "size": 16093,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-ansi-up-5.1.0%2Bdfsg-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-ansistyles",
@@ -1106678,17 +1106889,22 @@
   },
   {
    "name": "node-assertive",
-   "version": "5.0.5",
+   "version": "5.0.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "assertion library, designed for coffee-script",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-assertive-5.0.5-1-x86_64.mind",
-   "sha256": "115de13c2aa4504e04325da9e2a83f53a2c180d857e4494691d83ad1c59d223d",
-   "size": 13151,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-assertive-5.0.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-lodash-packages"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-assertive-5.0.5-1-1-x86_64.mind",
+   "sha256": "981746b121af5a7ed4fc0b27f1d332a45c6db843746f0c365b1e76d806f0117e",
+   "size": 16471,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-assertive-5.0.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-assume",
@@ -1111525,17 +1111741,26 @@
   },
   {
    "name": "node-core-js-builder",
-   "version": "3.33.2",
+   "version": "3.33.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Node.js module to build a custom core-js",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-core-js-builder-3.33.2-1-x86_64.mind",
-   "sha256": "70fb3d5b2597bc3c79a2206c6af827a789cf2ee411a2fe59e06d3984b854f542",
-   "size": 5826,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-core-js-builder-3.33.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-browserslist",
+    "node-core-js",
+    "node-mkdirp",
+    "node-semver",
+    "webpack"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-core-js-builder-3.33.2-1-1-x86_64.mind",
+   "sha256": "9db34749ef0519c6daccf4909034632999804d6040f7738c7199faf0c913e419",
+   "size": 48578,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-core-js-builder-3.33.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-core-js-bundle",
@@ -1118293,31 +1118518,50 @@
   },
   {
    "name": "node-gulp-changed",
-   "version": "4.0.3",
+   "version": "4.0.3-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "gulp plugin to only pass through changed files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-gulp-changed-4.0.3-1-x86_64.mind",
-   "sha256": "037606f97e516ecdcd80a36cdaa54ab6c139fb026d571a88d791804c658e2038",
-   "size": 5981,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-gulp-changed-4.0.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-make-dir",
+    "node-plugin-error",
+    "node-replace-ext",
+    "node-through2"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-gulp-changed-4.0.3-3-1-x86_64.mind",
+   "sha256": "866a1e7cbecd6a8787d17d55acc885756ca798f38cfda6fd8a06534888052f3c",
+   "size": 6036,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-gulp-changed-4.0.3-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-gulp-coffee",
-   "version": "3.0.2",
+   "version": "3.0.2-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Compile CoffeeScript files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-gulp-coffee-3.0.2-1-x86_64.mind",
-   "sha256": "5f8a261c00ff672ea1d6a6eb1b435bf93879c5e1a466c76bb62c47efd1c1fa23",
-   "size": 4490,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/node-gulp-coffee-3.0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "coffeescript",
+    "node-merge",
+    "node-plugin-error",
+    "node-replace-ext",
+    "node-through2",
+    "node-vinyl-sourcemaps-apply",
+    "nodejs"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-gulp-coffee-3.0.2-2-1-x86_64.mind",
+   "sha256": "21917e6b8c13afd24db7b613472405c604b9b7502fbd5ec69a5da42d5ddebf25",
+   "size": 4534,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-gulp-coffee-3.0.2-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-gulp-concat",
@@ -1127674,17 +1127918,20 @@
   },
   {
    "name": "node-pikaday",
-   "version": "1.8.2",
+   "version": "1.8.2+~1.7.6-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Lightweight JavaScript datepicker",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "node-pikaday-1.8.2-1-x86_64.mind",
-   "sha256": "cee73fdb393c4d96b3157f5187522710a38961d9ad5d4c61001ee49046d74e97",
-   "size": 39224,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-pikaday-1.8.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-pikaday-1.8.2+~1.7.6-2-1-x86_64.mind",
+   "sha256": "63225f96d66ddd4105a0811119bdcd1d47f6d2bf87ef95226d8b6c86b9c6cc76",
+   "size": 41604,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-pikaday-1.8.2%2B.1.7.6-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-pinkie",
@@ -1129269,17 +1129516,25 @@
   },
   {
    "name": "node-quote-stream",
-   "version": "1.0.2",
+   "version": "1.0.2-9",
    "release": "1",
    "architecture": "x86_64",
    "description": "transform a stream into a quoted string",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-quote-stream-1.0.2-1-x86_64.mind",
-   "sha256": "498d73b57e27de1d59c4770728b63ce0620f1c6adddc2e220d78e2afb76aaded",
-   "size": 4718,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-quote-stream-1.0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-buffer-equal",
+    "node-minimist",
+    "node-through2",
+    "nodejs:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-quote-stream-1.0.2-9-1-x86_64.mind",
+   "sha256": "db07bee37f450203e4f1300d6bd8c715c8a32b7d018fb55e68307aef5bd89765",
+   "size": 4781,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-quote-stream-1.0.2-9-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-qw",
@@ -1130361,31 +1130616,47 @@
   },
   {
    "name": "node-regenerator",
-   "version": "0.15.2",
+   "version": "0.15.2+~0.10.8-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Functional JavaScript transformator",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-regenerator-0.15.2-1-x86_64.mind",
-   "sha256": "135b4c6aec0b13dda78af4baff981e5d2b69ad29ab5e8ede7f418c2042afa139",
-   "size": 8332,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-regenerator-0.15.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-babel7",
+    "node-commoner",
+    "node-regenerator-runtime",
+    "node-regenerator-transform",
+    "node-through",
+    "nodejs:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-regenerator-0.15.2+~0.10.8-1-1-x86_64.mind",
+   "sha256": "723b2789b9a886703b1f40bfa7b4e6bf8e94fd3ea9a8ef08f261b00b3c1b6922",
+   "size": 9832,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-regenerator-0.15.2%2B.0.10.8-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-regenerator-preset",
-   "version": "0.15.2",
+   "version": "0.15.2+~0.10.8-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Babel preset for easy use of node-regenerator",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-regenerator-preset-0.15.2-1-x86_64.mind",
-   "sha256": "a45d0688a34bf6adc5c95af51667ee33af83b02330ee216f46a61d2d12100476",
-   "size": 2569,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-regenerator-preset-0.15.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-babel7",
+    "node-regenerator-transform"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-regenerator-preset-0.15.2+~0.10.8-1-1-x86_64.mind",
+   "sha256": "fe6bf39b00b029659f8f71ff5b2921c4c9f142a3cb8ac20d2b1c05ab09688fcd",
+   "size": 4064,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-regenerator-preset-0.15.2%2B.0.10.8-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-regenerator-runtime",
@@ -1130639,17 +1130910,20 @@
   },
   {
    "name": "node-remark-slide",
-   "version": "0.15.0",
+   "version": "0.15.0+ds-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "simple, in-browser, markdown-driven slideshow tool (node module)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "node-remark-slide-0.15.0-1-x86_64.mind",
-   "sha256": "8012c5d219a381512d0b93c7a4a9fef65cdbf4b42248ec41b6bc0ab39fcb53bc",
-   "size": 1521158,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-remark-slide-0.15.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-remark-slide-0.15.0+ds-2-1-x86_64.mind",
+   "sha256": "845ed1a5bd4657b5d7a0ada4c07169e9ed1676aedbdd5805763f3d592d028566",
+   "size": 1680776,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-remark-slide-0.15.0%2Bds-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-remove-trailing-separator",
@@ -1132581,17 +1132855,22 @@
   },
   {
    "name": "node-single-line-log",
-   "version": "1.1.2",
+   "version": "1.1.2+~1.1.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Keep writing to the same line in the terminal",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-single-line-log-1.1.2-1-x86_64.mind",
-   "sha256": "74a451b4334fd4a9de330b608281c97cb81013f3c544b17a52d3bd2684222925",
-   "size": 4250,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-single-line-log-1.1.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-string-width"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-single-line-log-1.1.2+~1.1.0-1-1-x86_64.mind",
+   "sha256": "b4a482dcb97b308d30907c700621b79e5bd12740c9bb77f3e3b039be245b08e8",
+   "size": 4276,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-single-line-log-1.1.2%2B.1.1.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-sink-test",
@@ -1135623,17 +1135902,24 @@
   },
   {
    "name": "node-trust-keyto",
-   "version": "2.0.0~alpha1",
+   "version": "2.0.0~alpha1-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "utility for translating cryptographic keys between representations",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-trust-keyto-2.0.0~alpha1-1-x86_64.mind",
-   "sha256": "f737d4ad3574ce3e4e066ac240855f1a501850573399624c619770c669fcf648",
-   "size": 15963,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-trust-keyto-2.0.0.alpha1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-asn1.js",
+    "node-base64url",
+    "node-elliptic"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-trust-keyto-2.0.0~alpha1-3-1-x86_64.mind",
+   "sha256": "1a2efcb04ddeb3300f8d3053e252e776b8f80409aca904552f5bebf904248c11",
+   "size": 16032,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-trust-keyto-2.0.0.alpha1-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-trysound-sax",
@@ -1136006,17 +1136292,20 @@
   },
   {
    "name": "node-uglify-save-license",
-   "version": "0.4.1",
+   "version": "0.4.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "License detector for UglifyJS",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "node-uglify-save-license-0.4.1-1-x86_64.mind",
-   "sha256": "93bde6cf6dffb0b72775049f72fa657a08eaca824679711eb2875485372dc50e",
-   "size": 5383,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/node-uglify-save-license-0.4.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-uglify-save-license-0.4.1-2-1-x86_64.mind",
+   "sha256": "cd274695478a83bffb44081157041882b13d85a14da1e23ef013cf9da016da9e",
+   "size": 5389,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-uglify-save-license-0.4.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-uid-number",
@@ -1138502,17 +1138791,26 @@
   },
   {
    "name": "node-y-websocket",
-   "version": "1.4.5",
+   "version": "1.4.5-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Websockets provider for Yjs",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "node-y-websocket-1.4.5-1-x86_64.mind",
-   "sha256": "a969d52564b7ddbb61fcc2aafd8174630748fa3eefd7e60b994a107a544812bd",
-   "size": 22311,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/node-y-websocket-1.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "node-lib0",
+    "node-lodash-packages",
+    "node-y-protocols",
+    "node-yjs",
+    "nodejs:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "node-y-websocket-1.4.5-5-1-x86_64.mind",
+   "sha256": "36c15c7b7afb585c5a0d4b3dd3e723ba05c50aae0f6f5dac5cfa014f8ae6a872",
+   "size": 22232,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/node-y-websocket-1.4.5-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "node-y18n",
@@ -1146855,7 +1147153,7 @@
   },
   {
    "name": "oar-doc",
-   "version": "2.6.1-1",
+   "version": "2.6.1-1+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OAR batch scheduler documentation package",
@@ -1146870,11 +1147168,11 @@
    "maintscripts": [
     "postinst"
    ],
-   "filename": "oar-doc-2.6.1-1-1-x86_64.mind",
-   "sha256": "68cfad0a8a4705c29b7c28f5fef13e29fb32c9a939e2f5c3d465bad708b56ec3",
-   "size": 5410859,
-   "chunk_tag": "v1.0-chunk-75",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-75/oar-doc-2.6.1-1-1-x86_64.mind"
+   "filename": "oar-doc-2.6.1-1+deb13u1-1-x86_64.mind",
+   "sha256": "14500188bf5bca8d8cf57241d974bff989816617a4ccb9234acb5f4b4cb031c8",
+   "size": 5279690,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/oar-doc-2.6.1-1%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "oar-node",
@@ -1163213,17 +1163511,20 @@
   },
   {
    "name": "openwince-include",
-   "version": "0.3.2",
+   "version": "0.3.2-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "Common include files for the open wince project",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "openwince-include-0.3.2-1-x86_64.mind",
-   "sha256": "aa9f4e648b9e0c90a86b098c254929968d4fa7b5e009095a2f421040b6e58a3f",
-   "size": 40472,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/openwince-include-0.3.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "openwince-include-0.3.2-6-1-x86_64.mind",
+   "sha256": "e14ecf2b27aa647879a0804981cc0b741745535805c289e4f5bfa463c60498e4",
+   "size": 43754,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/openwince-include-0.3.2-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "openwince-jtag",
@@ -1169435,12 +1169736,21 @@
    "architecture": "x86_64",
    "description": "powder diffraction",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
+   "dependencies": [
+    "pan-config (= 0.4)",
+    "pan-tasks (= 0.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
    "filename": "pan-powder-0.4-1-x86_64.mind",
-   "sha256": "9abcca8b7f83138e94c074d9cf4ad6962d082863383455e8387e413590724211",
-   "size": 1583,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/pan-powder-0.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "sha256": "24947c3533aef73afa6af1798612826e71d73371c6bd1d99ef039e6271998da7",
+   "size": 6928,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/pan-powder-0.4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "pan-small-angle-scattering",
@@ -1182053,17 +1182363,27 @@
   },
   {
    "name": "php-codeigniter-framework",
-   "version": "3.1.13",
+   "version": "3.1.13+dfsg1-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "The CodeIgniter framework",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-codeigniter-framework-3.1.13-1-x86_64.mind",
-   "sha256": "61f4ed73b45578ca4376f6ea2b176eb20b001b3d75b46a41023f7adcfb83e2fd",
-   "size": 308716,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-codeigniter-framework-3.1.13-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "libapache2-mod-php",
+    "php-common"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "php-codeigniter-framework-3.1.13+dfsg1-6-1-x86_64.mind",
+   "sha256": "3a4abe2247175f11c8800a3a22a60648d6290a1e0fe491db081b29374c58a89c",
+   "size": 311346,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-codeigniter-framework-3.1.13%2Bdfsg1-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-codeigniter-framework-doc",
@@ -1183511,17 +1183831,27 @@
   },
   {
    "name": "php-giggsey-libphonenumber",
-   "version": "8.13.26",
+   "version": "9.0.4-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "PHP Port of Google's libphonenumber",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-giggsey-libphonenumber-8.13.26-1-x86_64.mind",
-   "sha256": "8262e37a89b4463499bd756160f73396ab3061561fc3bad1a5c5e71ccb75dfa0",
-   "size": 2213220,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-giggsey-libphonenumber-8.13.26-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-giggsey-locale (>= 2.7)",
+    "php-giggsey-locale (<< 3~~)",
+    "php-mbstring"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postrm"
+   ],
+   "filename": "php-giggsey-libphonenumber-9.0.4-1-1-x86_64.mind",
+   "sha256": "9aac382222ac2afc5a65d2a08726a84208d2ef98be76f8634cc70564baf3ef92",
+   "size": 2306798,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-giggsey-libphonenumber-9.0.4-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-giggsey-locale",
@@ -1183648,17 +1183978,20 @@
   },
   {
    "name": "php-google-protobuf",
-   "version": "3.21.12",
+   "version": "3.21.12-11+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "PHP bindings for protocol buffers",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "php-google-protobuf-3.21.12-1-x86_64.mind",
-   "sha256": "1a320be927bb89466d9dc89262992e01086f11234b4f8d68c2afd913547d3cc0",
-   "size": 91342,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-google-protobuf-3.21.12-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-google-protobuf-3.21.12-11+deb13u1-1-x86_64.mind",
+   "sha256": "1ef50dc6df721ee4de1b8971d1a9bbf10c80e426da2046efb5b7672643338300",
+   "size": 145846,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-google-protobuf-3.21.12-11%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-google-recaptcha",
@@ -1183952,31 +1184285,42 @@
   },
   {
    "name": "php-http-message-factory",
-   "version": "1.1.0",
+   "version": "1.1.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Factory interfaces for PSR-7 HTTP Message",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-http-message-factory-1.1.0-1-x86_64.mind",
-   "sha256": "86cc9da2bdbfd1defb98f5dfad9b561249be6cd301ffa8d628f1f2974155c863",
-   "size": 3808,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-http-message-factory-1.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-psr-http-message"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-http-message-factory-1.1.0-3-1-x86_64.mind",
+   "sha256": "eb23c18b84b3388bc947f684152a1b6c7a7f42bf0cd16617f6b5e18bedaff696",
+   "size": 4554,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-http-message-factory-1.1.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-http-promise",
-   "version": "1.3.0",
+   "version": "1.3.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Promise used for asynchronous HTTP requests",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-http-promise-1.3.0-1-x86_64.mind",
-   "sha256": "dda850e30160134b41b80d47e556943059dded18955caf60727a3a1e7aeae351",
-   "size": 4404,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-http-promise-1.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-http-promise-1.3.1-2-1-x86_64.mind",
+   "sha256": "254a14770c0a589e36b4e3754a3df6b22af9f98b6c5278b75e94c2489c5c6602",
+   "size": 5107,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-http-promise-1.3.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-http-psr7-integration-tests",
@@ -1186616,17 +1186960,25 @@
   },
   {
    "name": "php-mock-phpunit",
-   "version": "2.6.0",
+   "version": "2.10.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "mock built-in PHP functions with PHPUnit",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-mock-phpunit-2.6.0-1-x86_64.mind",
-   "sha256": "26ee2ee016efb04f53a7c7fd4b34b657137ae91d72d592d92f1c7b354bb5fdcb",
-   "size": 8186,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-mock-phpunit-2.6.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "phpunit",
+    "php-mock-integration (>= 2.3)",
+    "php-mock-integration (<< 3~~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-mock-phpunit-2.10.0-3-1-x86_64.mind",
+   "sha256": "ff17c7e0d2ab249c99bd19116b1bd382502ae4a3e02747a4d51249589ed91065",
+   "size": 10923,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-mock-phpunit-2.10.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-mockery",
@@ -1188609,17 +1188961,22 @@
   },
   {
    "name": "php-shellcommand",
-   "version": "1.7.0",
+   "version": "1.7.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "An object oriented interface to shell commands",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-shellcommand-1.7.0-1-x86_64.mind",
-   "sha256": "1435dc86ed4da9690fbccb928cadf88fd1634d44042b13e4d53b45951a04d47f",
-   "size": 12007,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-shellcommand-1.7.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-shellcommand-1.7.0-2-1-x86_64.mind",
+   "sha256": "2e6f114655514ccd21de3a7e5ae94b0e15b76c78505ff70018307acfc6f7d755",
+   "size": 13150,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-shellcommand-1.7.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-slim",
@@ -1189557,17 +1189914,25 @@
   },
   {
    "name": "php-symfony-crowdin-translation-provider",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Crowdin Translation Provider Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-crowdin-translation-provider-6.4.5-1-x86_64.mind",
-   "sha256": "bd50d50073a92edd96dbffe5ab373f27addb0353b9b18306cad8b5d320deb7e6",
-   "size": 15534,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-crowdin-translation-provider-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-config",
+    "php-symfony-http-client",
+    "php-symfony-translation"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-crowdin-translation-provider-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "949f22ba440e09258f139891c894ad42e05744070138d57c93a52c6d6cb459b6",
+   "size": 28453,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-crowdin-translation-provider-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-css-selector",
@@ -1189801,17 +1190166,24 @@
   },
   {
    "name": "php-symfony-esendex-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Esendex Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-esendex-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "f88ae2521540fbd5bfcf4d19a605aa37800c2a1064bab1d7f61a106f07f75bcc",
-   "size": 13923,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-esendex-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-esendex-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "ad31f4483c37e6aa01cb655883acdd3ca70054bcfa52467c23d820a41a16a7e8",
+   "size": 26729,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-esendex-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-event-dispatcher",
@@ -1189856,17 +1190228,24 @@
   },
   {
    "name": "php-symfony-expo-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Expo Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-expo-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "9b83152befa2cc71db8e27d2b34eec4c4b0beb6c5a36eee35555927a9c2e3034",
-   "size": 14103,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-expo-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-expo-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "14658e31d6f95fbf4179adb8e40364e926169c24c913d547996dbd8fca99965d",
+   "size": 26730,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-expo-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-expression-language",
@@ -1189892,31 +1190271,45 @@
   },
   {
    "name": "php-symfony-fake-chat-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Fake Chat (as email or log during development) Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-fake-chat-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "afb30faa5ea62b7d240259f1c38a35521cc8d0bc7ed5d212655f8e7edd74bf37",
-   "size": 13828,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-fake-chat-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-fake-chat-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "04125a4eaa66b51c7b16221b64ef425d3d146eca12c047884cd78d3391f2d779",
+   "size": 26367,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-fake-chat-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-fake-sms-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Fake SMS (as email or log during development) Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-fake-sms-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "6dba3b5ba0a8bd4e3b9572ac9e8f4b9fb981de44d3318fb424c316a84dab80a1",
-   "size": 13825,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-fake-sms-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-fake-sms-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "f4d34e69c47b2c148fc8a4fa2922bc7a15a203a1af853e9534088a0440e320a4",
+   "size": 26565,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-fake-sms-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-filesystem",
@@ -1189959,17 +1190352,24 @@
   },
   {
    "name": "php-symfony-firebase-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Firebase Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-firebase-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "8a7ff91faadb63e345a1e1a0d927e23cc58a31c0c9496ee278a0deb89772dd22",
-   "size": 14521,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-firebase-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-firebase-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "dbdc96b587a9f0ee81f1194180da18bdf147b96a9443e1891766ef4744fc235b",
+   "size": 27124,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-firebase-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-form",
@@ -1190046,45 +1190446,66 @@
   },
   {
    "name": "php-symfony-free-mobile-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Free Mobile Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-free-mobile-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "4bf036c01cab1ce4dd9b61e4fd4e8dd820f5d85cf9dcc071fb0cdfe254f78fbd",
-   "size": 13584,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-free-mobile-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-free-mobile-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "3e20521f5ddbddf196416eea23dca823acc909af55260b579718eb1f62c75c98",
+   "size": 26231,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-free-mobile-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-gateway-api-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony GatewayApi Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-gateway-api-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "b2406ffe35679ed4164e435772bd5db266c0872af1c44d188bde550136b0ee3a",
-   "size": 13751,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-gateway-api-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-gateway-api-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "1b0b7e87c710144f81ab7def1e88d20240e35633629de5d2fb34a35ca04eea72",
+   "size": 26332,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-gateway-api-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-gitter-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Gitter Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-gitter-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "0d0966ce1be6bf9cb64fc0ab5f392a4f0d63c8a234afa801d8a2f413a2e66e86",
-   "size": 13370,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-gitter-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-gitter-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "20daf7c251b758fdcef84cf93680881c1284410e8f190e09b6b9508602b74aaf",
+   "size": 25920,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-gitter-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-go-ip-notifier",
@@ -1190102,17 +1190523,25 @@
   },
   {
    "name": "php-symfony-google-chat-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Google Chat Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-google-chat-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "d79c3562c16fce528206a6adbabec7927ccf49e52d5988062d22276a6e259d3b",
-   "size": 14694,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-google-chat-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-deprecation-contracts",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-google-chat-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "a4fcecae1bd015bd6c07c7bc35de0fe5c46636740a6be8bf1d012c1eb604a29a",
+   "size": 27682,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-google-chat-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-google-mailer",
@@ -1190260,17 +1190689,24 @@
   },
   {
    "name": "php-symfony-infobip-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Infobip Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-infobip-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "86df45ea9fafa34bb543931caa4fcc242b924206f5cc36c1d1f33659a2c2fe63",
-   "size": 13452,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/php-symfony-infobip-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-infobip-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "9ab71579e399831278874587a34d3055cd6839138f1ef89670974c25fc366bd1",
+   "size": 26099,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-infobip-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-intl",
@@ -1190293,17 +1190729,24 @@
   },
   {
    "name": "php-symfony-iqsms-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Iqsms Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-iqsms-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "159e4a9dfb0e20f0f1c833b0400f5651d8ecd5ca89b33e6682998566c1370187",
-   "size": 13419,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-iqsms-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-iqsms-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "61358cb8ad07dae08fa95ee9d00e06fb6c793a1b7d9c4db0c6bb8fbe92c3b4ac",
+   "size": 26017,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-iqsms-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-isendpro-notifier",
@@ -1190357,17 +1190800,24 @@
   },
   {
    "name": "php-symfony-light-sms-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony LightSms Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-light-sms-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "923dd208c850983fb101f5502726590fc5e998ff238e0cf3b5fe623129b930c8",
-   "size": 14195,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-light-sms-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-light-sms-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "5aa0e5a46bc0a290b1c0a82c4a1b816875680b87619e956a1306b3153c2eaa66",
+   "size": 26736,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-light-sms-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-line-notify-notifier",
@@ -1190385,17 +1190835,24 @@
   },
   {
    "name": "php-symfony-linked-in-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony LinkedIn Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-linked-in-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "96db3c6e37ea9695a4238a442353f445e98171a3d810a3cf5663299211ed0b3a",
-   "size": 16169,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-linked-in-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-linked-in-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "c985918058306c7b7338a4b38133814c803d6d042ead5b8b9c2567a294639b87",
+   "size": 28874,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-linked-in-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-lock",
@@ -1190420,31 +1190877,47 @@
   },
   {
    "name": "php-symfony-loco-translation-provider",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Loco Translation Provider Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-loco-translation-provider-6.4.5-1-x86_64.mind",
-   "sha256": "7a3768627edd20899a863b118ff3e831af70a23ed818b78c93ec6413fd06eefe",
-   "size": 15810,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-loco-translation-provider-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-config",
+    "php-symfony-translation"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-loco-translation-provider-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "4bf2aa54c491797a91861165081fbf0174866cec953d172a9757e76ed084af88",
+   "size": 28763,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-loco-translation-provider-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-lokalise-translation-provider",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Lokalise Translation Provider Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-lokalise-translation-provider-6.4.5-1-x86_64.mind",
-   "sha256": "6dcc5b51e35b72226eb77ad575571aec74dc3d05f0fd68940d58031364f94172",
-   "size": 15813,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-lokalise-translation-provider-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-config",
+    "php-symfony-http-client",
+    "php-symfony-translation"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-lokalise-translation-provider-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "7563fe99d58600e4c28e0bb7753968bd4aa66341b0f4c862f367162fdf8edaf7",
+   "size": 29572,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-lokalise-translation-provider-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-mail-pace-mailer",
@@ -1190542,31 +1191015,44 @@
   },
   {
    "name": "php-symfony-mailjet-mailer",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Mailjet Mailer Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-mailjet-mailer-6.4.5-1-x86_64.mind",
-   "sha256": "8d2480d316b5fa2cce15de64a9af63bc58194117a9ba16f3d44ea09f2d2f733f",
-   "size": 16345,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-mailjet-mailer-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-mailer"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-mailjet-mailer-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "fd2a4bea9df15cedcee5956227dd94612928e41c85a7ee4f71e61c3bf9688513",
+   "size": 29189,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-mailjet-mailer-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-mailjet-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Mailjet Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-mailjet-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "3c4c7b338f51f2db550689e202ff94af33475aed71ecfca60dabc0346c8f22bd",
-   "size": 13367,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-mailjet-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-mailjet-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "044f8d3940e3d6f67106840f697e0a16652a20953b017785fafc4ab1757f7f80",
+   "size": 25920,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-mailjet-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-mastodon-notifier",
@@ -1190584,31 +1191070,47 @@
   },
   {
    "name": "php-symfony-mattermost-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Mattermost Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-mattermost-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "a3da443a1fda9d2f3d11f972c09ba532339e1cc0cbcd5a423088a1c7dea7d310",
-   "size": 13743,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-mattermost-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-mattermost-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "d91b06f947d15a1b185e03a7a2e1046074eac97792a35b81ffb83a847c548b98",
+   "size": 26527,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-mattermost-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-mercure",
-   "version": "0.6.4",
+   "version": "0.6.5-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "publisher part of the Mercure Protocol",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-mercure-0.6.4-1-x86_64.mind",
-   "sha256": "a3d094ab072caea618b04ebeed0047563d15940d49cb77c9d790d04a7b943c10",
-   "size": 13410,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-mercure-0.6.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-http-foundation",
+    "php-symfony-web-link",
+    "php-symfony-deprecation-contracts"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-mercure-0.6.5-3-1-x86_64.mind",
+   "sha256": "9e23132892ffb775ef8a945817390a5140ad51ee027f132c498bad673cf4d1fd",
+   "size": 15142,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-mercure-0.6.5-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-mercure-bundle",
@@ -1190626,45 +1191128,67 @@
   },
   {
    "name": "php-symfony-mercure-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Mercure Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-mercure-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "90db7d41ee86885fac545a725b06658a1b18e968418d2323fe10304303df1acb",
-   "size": 14029,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-mercure-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-mercure",
+    "php-symfony-notifier",
+    "php-symfony-service-contracts"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-mercure-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "ad426a1ee3322dea46c50b5d079a245abaad88265bf2f37256c9f23bc4411c0d",
+   "size": 26535,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-mercure-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-message-bird-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony MessageBird Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-message-bird-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "2e7acc9eb362e6c950c8e88a663496ac198f7f7be3b1968f923617b8f4ffa27c",
-   "size": 13932,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-08/php-symfony-message-bird-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-08"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-message-bird-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "44b347000ac1a235f8e7661f6d5ca7b2763142378948ca25aa218f0bc29425c0",
+   "size": 26535,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-message-bird-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-message-media-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony MessageMedia Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-message-media-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "79cec0964a5f4fb569c6582aa6bcd98464c1c69572ae6f55bb5c8e04bbb245ac",
-   "size": 14008,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-message-media-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-message-media-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "03ca872d92241c0217b818c7b2168421b9e519e9fe5d7e54e130f0a16d577b23",
+   "size": 26619,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-message-media-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-messenger",
@@ -1190733,17 +1191257,24 @@
   },
   {
    "name": "php-symfony-mobyt-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Mobyt Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-mobyt-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "adf96ff66a0e403818a4983b766ccdd645d3626daa58043bd10cffecc62bbebe",
-   "size": 14208,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-mobyt-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-mobyt-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "3273db25dd89c962425d5994c40415ca214c6ff78bdcf9d434218252ca22e682",
+   "size": 26832,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-mobyt-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-monolog-bridge",
@@ -1190818,17 +1191349,24 @@
   },
   {
    "name": "php-symfony-octopush-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Octopush Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-octopush-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "a6e3722ab57e7d590b43764bfecf7b2c864f285a4e7e7e0a473112ead32e5186",
-   "size": 13504,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-octopush-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-octopush-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "dc7844077c705e6dc38d962cbbef98d0c5f19522f9b760cbf73491f8083d071a",
+   "size": 26018,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-octopush-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-oh-my-smtp-mailer",
@@ -1190846,17 +1191384,24 @@
   },
   {
    "name": "php-symfony-one-signal-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony OneSignal Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-one-signal-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "708bc34e1724870817c2eacad323e8f4f890921ceb308dab6af5b923b7012803",
-   "size": 14145,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-one-signal-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-one-signal-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "67b7aa4f2c0d07606db6a294cd4c76fc12ec905246f62067fe559e282c8f44f6",
+   "size": 26739,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-one-signal-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-options-resolver",
@@ -1190894,17 +1191439,24 @@
   },
   {
    "name": "php-symfony-ovh-cloud-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony OvhCloud Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-ovh-cloud-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "a7e9819eb4aaf8f39acfc398003d4720719a279cf0002230542b899f970f0bd6",
-   "size": 14112,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-ovh-cloud-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-ovh-cloud-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "e739f1d3eefdab54236f1224bff48a030161a02f931788fa993fed22423fa224",
+   "size": 26842,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-ovh-cloud-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-pager-duty-notifier",
@@ -1191492,17 +1192044,24 @@
   },
   {
    "name": "php-symfony-rocket-chat-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony RocketChat Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-rocket-chat-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "0f7b6eac437512d43720492ea03c882b96dbe381baff934f2446cdef5f0f8168",
-   "size": 13899,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-rocket-chat-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-rocket-chat-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "e251a6f34978d013965e2ec6e5dc852edcc2d8d0e67aad23c60733a90bbe0a10",
+   "size": 26532,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-rocket-chat-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-routing",
@@ -1191755,31 +1192314,46 @@
   },
   {
    "name": "php-symfony-sendinblue-mailer",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Sendinblue Mailer Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-sendinblue-mailer-6.4.5-1-x86_64.mind",
-   "sha256": "ff525fc109c7c9d7b20f1faef7ea54c1dd97ae452b48fbd3a074a8f2fe619324",
-   "size": 14598,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-sendinblue-mailer-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-deprecation-contracts",
+    "php-symfony-mailer"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-sendinblue-mailer-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "5692ffbb2f08ffcdf98666bc4862fb6b15702f7f83f8f37610602138ee11d4e2",
+   "size": 27134,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-sendinblue-mailer-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-sendinblue-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Sendinblue Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-sendinblue-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "d263da49fddbcf155245245c222c5467e1d789ec07eefa33e061fd7717205e10",
-   "size": 13476,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-sendinblue-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-deprecation-contracts",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-sendinblue-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "02aa0e822fd0996526892c740b9b0af0119191924ac1b307c38b14ce13cd1b84",
+   "size": 26147,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-sendinblue-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-serializer",
@@ -1191838,45 +1192412,66 @@
   },
   {
    "name": "php-symfony-sinch-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Sinch Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-sinch-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "29f08f3c3d75429c5fba25288be1a02c98f55b7ae2145ba3995f69af193a5422",
-   "size": 13447,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-sinch-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-sinch-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "cff0e13b0b32ecd74481d55edf99f257b0b5a96fb32d4f96e0b4d168e9f36ab3",
+   "size": 26016,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-sinch-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-slack-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Slack Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-slack-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "06cac6549b13477e0c8505294cfaffdac4c95fe6c2b29f1cdea9134401e5733c",
-   "size": 16348,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-slack-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-slack-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "e2e17d887d6987c515f8aa6d02bde773e592f093371a40c47309006e5cee27d5",
+   "size": 29315,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-slack-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-sms-biuras-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony SmsBiuras Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-sms-biuras-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "e4a05a46c32d1b0af20469bc7ea6ccc07287e90dda5d2f2222d29793690416b3",
-   "size": 14035,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-sms-biuras-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-sms-biuras-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "a7cfbb4f719fc995f42126e83a61b487ea9877da7c38b20fcf3208ddfccc0b82",
+   "size": 26614,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-sms-biuras-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-sms-factor-notifier",
@@ -1191908,31 +1192503,45 @@
   },
   {
    "name": "php-symfony-smsapi-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Smsapi Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-smsapi-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "4bfb4e945255726042e05072e3b0e756489c41fbc2bbed10e1999606b833d739",
-   "size": 13742,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-smsapi-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-smsapi-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "654c40993acb2704223680fa4e36c5f2ccbcf787a6dcd2d39de4a0e08bf3e310",
+   "size": 26424,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-smsapi-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-smsc-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony SMSC Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-smsc-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "a6e476dfcc210037b44c7c1c06917e1f527ff7d3a87553c021b80fe116d1de6f",
-   "size": 13552,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-smsc-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-smsc-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "4806058cb1c2583317472f99410e1d2ee70d222df921af8e3e100b917aa62f05",
+   "size": 26097,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-smsc-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-smsmode-notifier",
@@ -1191950,17 +1192559,24 @@
   },
   {
    "name": "php-symfony-spot-hit-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Spot-Hit Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-spot-hit-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "772156d2ad87b509e9c4a5bde6d42a4a3ed727464f871eaafe1a63f957b4663a",
-   "size": 13766,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-spot-hit-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-spot-hit-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "d292deb7829278aeb949a53b34207929d63f3b1b2b704730996309119fd73e92",
+   "size": 26429,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-spot-hit-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-stopwatch",
@@ -1192027,17 +1192643,24 @@
   },
   {
    "name": "php-symfony-telnyx-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Telnyx Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-telnyx-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "3509fa0553eea0ba32192cbc8bca5094c3fb271dbfe1f17a7ee44d4d083a2415",
-   "size": 13741,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-telnyx-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-telnyx-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "03392bcde55d5f9c5eb0e6a435e96619d517a63e401c1e280240891b94ca0d74",
+   "size": 26222,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-telnyx-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-templating",
@@ -1192116,17 +1192739,25 @@
   },
   {
    "name": "php-symfony-turbo-sms-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony TurboSms Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-turbo-sms-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "17c546ac98415a75b2044397d719c9ce9e63b975d3efea048746ff9da7c3b2f3",
-   "size": 13790,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-turbo-sms-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier",
+    "php-mbstring"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-turbo-sms-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "c1d3835e1fe86c48b69405d95f392c04eae21b0597b4d1e631468c45d98868f7",
+   "size": 26443,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-turbo-sms-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-twig-bridge",
@@ -1192179,17 +1192810,24 @@
   },
   {
    "name": "php-symfony-twilio-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Twilio Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-twilio-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "9bc30bb4a0e828dce805b57cb065d0b6200e9ec9be237585070b22651decea83",
-   "size": 14429,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-twilio-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-twilio-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "512476bb9bfde54b5b1cfa363d449e480557e54f41dd6549087e1e45df6dca3c",
+   "size": 27650,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-twilio-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-twitter-notifier",
@@ -1192291,17 +1192929,24 @@
   },
   {
    "name": "php-symfony-vonage-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Vonage Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-vonage-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "d4de5351b6b5748f5b4fc7f8eec3165fb6a2e0d0573a1f16c0c99a86db584324",
-   "size": 14428,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-vonage-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-vonage-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "0ff22ed88807598bcdc3359ecc3c32fa953cc2210f04963d3bc55f555039bd68",
+   "size": 27037,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-vonage-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-web-link",
@@ -1192415,17 +1193060,24 @@
   },
   {
    "name": "php-symfony-yunpian-notifier",
-   "version": "6.4.5",
+   "version": "6.4.51+dfsg-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symfony Yunpian Notifier Bridge",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "php-symfony-yunpian-notifier-6.4.5-1-x86_64.mind",
-   "sha256": "aee735e5073fcfba7249c2eaa2cab6da324f34597d1cb928a9ac9b330afc6a27",
-   "size": 13320,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-23/php-symfony-yunpian-notifier-6.4.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-23"
+   "dependencies": [
+    "php-common",
+    "php-symfony-http-client",
+    "php-symfony-notifier"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "php-symfony-yunpian-notifier-6.4.51+dfsg-0+deb13u1-1-x86_64.mind",
+   "sha256": "fa071404bcfed0a70f899c3a8a238bc62531e08cf5a6656af675903d0e9777d7",
+   "size": 25922,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/php-symfony-yunpian-notifier-6.4.51%2Bdfsg-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "php-symfony-zendesk-notifier",
@@ -1270931,17 +1271583,26 @@
   },
   {
    "name": "python3-django-adminplus",
-   "version": "0.6",
+   "version": "0.6-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Easily add custom views to the Django admin (Python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-django-adminplus-0.6-1-x86_64.mind",
-   "sha256": "b75ef8aec00e2913c77d6b8e16d4cd443d60e3980ba23ab8be7157f4bacbe880",
-   "size": 10093,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-django-adminplus-0.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-django",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-django-adminplus-0.6-2-1-x86_64.mind",
+   "sha256": "fb3fcc54d4fe92b40b757ec1f244e0d6506fa4f6972ccda5f9a25340819db8a2",
+   "size": 11744,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/python3-django-adminplus-0.6-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "python3-django-adminsortable",
@@ -1271551,17 +1272212,28 @@
   },
   {
    "name": "python3-django-celery-email",
-   "version": "3.0.0",
+   "version": "3.0.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Django email backend that uses a celery task for sending",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-django-celery-email-3.0.0-1-x86_64.mind",
-   "sha256": "5417d55a420799ab906a8d665ba60b8b3c415e72b235784fc31fc311aa5f6626",
-   "size": 8393,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-django-celery-email-3.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-celery",
+    "python3-django (>= 2:2.2~)",
+    "python3-django-appconf",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-django-celery-email-3.0.0-3-1-x86_64.mind",
+   "sha256": "59f8a431edad2f41bcbcfa26fc9dae8d631d43216cb9e6835854481769d56525",
+   "size": 9786,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-100/python3-django-celery-email-3.0.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-100"
   },
   {
    "name": "python3-django-celery-results",
@@ -1616399,7 +1617071,7 @@
    "chunk_tag": "v1.0-chunk-94"
   }
  ],
- "total_chunks": 99,
+ "total_chunks": 100,
  "mindpkg": {
   "version": "1.7.0",
   "url": "https://raw.githubusercontent.com/MindOS-Official/packages/6984466ea9aa4157fb242c67f262aaa2e403eaa7/tools/mindpkg",
