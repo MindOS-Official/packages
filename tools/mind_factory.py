@@ -146,7 +146,7 @@ def deb_to_mind(deb, outdir, arch="x86_64"):
     meta = {"name": name, "version": version, "release": "1", "architecture": arch,
             "description": desc, "maintainer": MAINTAINER, "dependencies": deps, "origin": ORIGIN,
             "format": FORMAT}
-    filename = f"{name}-{version}-1-{arch}.mind"
+    filename = asset_name(f"{name}-{version}-1-{arch}.mind")
     with tempfile.TemporaryDirectory(dir=outdir) as tmp:
         tmp = Path(tmp)
         root = tmp / "root"
@@ -174,51 +174,60 @@ def deb_to_mind(deb, outdir, arch="x86_64"):
     return out, dict(meta, filename=filename, sha256=sha, size=out.stat().st_size)
 
 
+def _release_asset_count(tag):
+    r = gh("api", f"repos/{REPO}/releases/tags/{tag}", "--jq", ".id", check=False)
+    if r.returncode != 0 or not r.stdout.strip():
+        return None
+    rid = r.stdout.strip()
+    out = gh("api", f"repos/{REPO}/releases/{rid}/assets?per_page=100", "--paginate", "--jq", ".[].id", check=False).stdout
+    return len(out.split())
+
+
 def current_chunk(idx_path=None):
     """Yazılabilir son chunk: (etiket, asset sayısı)"""
-    # İndeksteki bilinen en yüksek chunk etiketinden başla; tüm releases geçmişini sayfalamak HTTP 504 verir
+    # İndeksteki bilinen en yüksek chunk ile GitHub son sürümlerini birleştir; kesintide geri düşmesin
     if idx_path is None:
         idx_path = STAGING if STAGING.exists() else INDEX
     known_chunks = []
     if idx_path.exists():
         try:
             raw = idx_path.read_text(encoding="utf-8")
-            known_chunks = re.findall(r"v1\.0-chunk-\d+", raw)
+            known_chunks.extend(re.findall(r"v1\.0-chunk-\d+", raw))
         except Exception:
             pass
+    try:
+        tags = [t for t in gh("api", f"repos/{REPO}/releases?per_page=30",
+                              "--jq", ".[].tag_name", check=False).stdout.split() if re.fullmatch(r"v1\.0-chunk-\d+", t)]
+        known_chunks.extend(tags)
+    except Exception:
+        pass
     if known_chunks:
         last = max(set(known_chunks), key=lambda t: int(t.rsplit("-", 1)[1]))
     else:
-        try:
-            tags = [t for t in gh("api", f"repos/{REPO}/releases?per_page=30",
-                                  "--jq", ".[].tag_name", check=False).stdout.split() if re.fullmatch(r"v1\.0-chunk-\d+", t)]
-        except Exception:
-            tags = []
-        if tags:
-            last = max(tags, key=lambda t: int(t.rsplit("-", 1)[1]))
-        else:
-            last = "v1.0-chunk-01"
-            gh("release", "create", last, "-R", REPO, "--title", "MindOS Packages Chunk 01",
-               "--notes", "MindOS .mind packages (part 1)", check=False)
-            return last, 0
-    try:
-        count = int(gh("api", f"repos/{REPO}/releases/tags/{last}", "--jq", ".assets | length").stdout.strip())
-        if count >= 100:  # .assets ilk 100'ü döndürür; gerçek sayı ayrı sayfalı uçtan alınır
-            rid = gh("api", f"repos/{REPO}/releases/tags/{last}", "--jq", ".id").stdout.strip()
-            count = len(gh("api", f"repos/{REPO}/releases/{rid}/assets?per_page=100", "--paginate",
-                           "--jq", ".[].id").stdout.split())
-    except Exception:
-        count = 0
+        last = "v1.0-chunk-01"
+    count = _release_asset_count(last)
+    if count is None:
+        gh("release", "create", last, "-R", REPO, "--title", f"MindOS Packages Chunk {last.rsplit('-', 1)[1]}",
+           "--notes", f"MindOS .mind packages (part {int(last.rsplit('-', 1)[1])})", check=False)
+        return last, 0
     return last, count
 
 
 def next_chunk(tag):
     n = int(tag.rsplit("-", 1)[1]) + 1
-    new = f"v1.0-chunk-{n:02d}"
-    gh("release", "create", new, "-R", REPO, "--title", f"MindOS Packages Chunk {n:02d}",
-       "--notes", f"MindOS .mind packages (part {n})")
-    log(f"  🏷️ Yeni chunk açıldı: {new}")
-    return new
+    while True:
+        new = f"v1.0-chunk-{n:02d}"
+        existing = _release_asset_count(new)
+        if existing is not None:
+            if existing < MAX_ASSETS:
+                log(f"  ♻️ Mevcut chunk yeniden kullanılıyor: {new} ({existing} dosya)")
+                return new, existing
+            n += 1
+            continue
+        gh("release", "create", new, "-R", REPO, "--title", f"MindOS Packages Chunk {n:02d}",
+           "--notes", f"MindOS .mind packages (part {n})")
+        log(f"  🏷️ Yeni chunk açıldı: {new}")
+        return new, 0
 
 
 def release_urls(tag):
@@ -353,7 +362,7 @@ def main():
             continue
         # chunk dolarsa yenisine geç
         if count + len(built) > MAX_ASSETS:
-            tag, count = next_chunk(tag), 0
+            tag, count = next_chunk(tag)
         gh("release", "upload", tag, "-R", REPO, "--clobber", *[str(p) for p, _, _ in built])
         count += len(built)
         urls = release_urls(tag)

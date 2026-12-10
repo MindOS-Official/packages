@@ -5,8 +5,8 @@ name: MindOS ARM64 Package Factory
 # Geliştiricinin tools/sign_index.py --repo MindOS-Official/packages-arm64 ile imzalaması gerekir.
 
 on:
-  schedule:
-    - cron: '47 */4 * * *'
+  # MindOS-Official/packages-arm64 deposu kendi zamanlayıcısıyla (.github/workflows/package-factory.yml)
+  # düzenli olarak güncelleniyor; eski schedule burada çakışmaya yol açtığı için yalnızca manuel tetikleme bırakıldı.
   workflow_dispatch:
     inputs:
       new:
