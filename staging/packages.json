@@ -183944,17 +183944,33 @@
   },
   {
    "name": "g++-13-powerpc-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU C++ compiler for powerpc-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "g++-13-powerpc-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "cdeffd550ee3f9eabb367584c3b01f830e2086a2223bbd58eb6103d128be1551",
-   "size": 14013752,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-03/g%2B%2B-13-powerpc-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-03"
+   "dependencies": [
+    "gcc-13-powerpc-linux-gnu-base (= 13.3.0-16cross1)",
+    "gcc-13-powerpc-linux-gnu (= 13.3.0-16cross1)",
+    "libstdc++-13-dev-powerpc-cross (>= 13)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst"
+   ],
+   "filename": "g++-13-powerpc-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "b811b4d61244c34e234f9e9c18da418e200b84484bac91adaac519c861748ab7",
+   "size": 13288205,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/g%2B%2B-13-powerpc-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "g++-13-powerpc64-linux-gnu",
@@ -207342,17 +207358,26 @@
   },
   {
    "name": "gccgo-13-multilib-i686-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler (multilib support) (cross compiler for i386 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-13-multilib-i686-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "07fd578dded9705ed792e4df22ca66fdb43158451b440a606f0bd78204b2384e",
-   "size": 739,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-13-multilib-i686-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-13-i686-linux-gnu-base (= 13.3.0-16cross1)",
+    "gccgo-13-i686-linux-gnu (= 13.3.0-16cross1)",
+    "gcc-13-multilib-i686-linux-gnu (= 13.3.0-16cross1)",
+    "lib64go-13-dev-i386-cross (>= 13.3.0-16cross1)",
+    "libx32go-13-dev-i386-cross (>= 13.3.0-16cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-13-multilib-i686-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "1af06f6e60bcc51953221199d0dc82d67f4bae1068ce61ba6dd1a9aa39999924",
+   "size": 827,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-13-multilib-i686-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-13-multilib-mips-linux-gnu",
@@ -207538,17 +207563,26 @@
   },
   {
    "name": "gccgo-13-multilib-x86-64-linux-gnux32",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler (multilib support) (cross compiler for x32 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-13-multilib-x86-64-linux-gnux32-13.3.0-1-x86_64.mind",
-   "sha256": "ae3562a97135adff8ce2013baaa3e41c38ee1eb62974c7e680be0e7ab5b7efa8",
-   "size": 749,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-13-multilib-x86-64-linux-gnux32-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-13-x86-64-linux-gnux32-base (= 13.3.0-16cross1)",
+    "gccgo-13-x86-64-linux-gnux32 (= 13.3.0-16cross1)",
+    "gcc-13-multilib-x86-64-linux-gnux32 (= 13.3.0-16cross1)",
+    "lib64go-13-dev-x32-cross (>= 13.3.0-16cross1)",
+    "lib32go-13-dev-x32-cross (>= 13.3.0-16cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-13-multilib-x86-64-linux-gnux32-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "1e33cd113dafafe9c7823c9128d02256788b5d7434ea370d43eff3df45f749f7",
+   "size": 834,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-13-multilib-x86-64-linux-gnux32-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-13-powerpc-linux-gnu",
@@ -207594,17 +207628,32 @@
   },
   {
    "name": "gccgo-13-riscv64-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler for the riscv64-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-13-riscv64-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "ee28828a0cad4d4f5eaeb09f3b09d789b6c859695cedbbbb057686fb2ebada2a",
-   "size": 12395628,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-13-riscv64-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-13-riscv64-linux-gnu-base (= 13.3.0-16cross1)",
+    "gcc-13-riscv64-linux-gnu (= 13.3.0-16cross1)",
+    "libgo-13-dev-riscv64-cross (>= 13)",
+    "libc6-dev-riscv64-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-13-riscv64-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "564455aecdc8b784457534afdad8587382ad4a8633af92f8be6a78eececd3ce2",
+   "size": 12119674,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-13-riscv64-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-13-s390x-linux-gnu",
@@ -207666,17 +207715,32 @@
   },
   {
    "name": "gccgo-13-x86-64-linux-gnux32",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler for the x86_64-linux-gnux32 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-13-x86-64-linux-gnux32-13.3.0-1-x86_64.mind",
-   "sha256": "e856c7cce81d3845a63f37f54cf694b1e43a48210821d7862ed42bf4ee5ec1e1",
-   "size": 14216086,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-13-x86-64-linux-gnux32-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-13-x86-64-linux-gnux32-base (= 13.3.0-16cross1)",
+    "gcc-13-x86-64-linux-gnux32 (= 13.3.0-16cross1)",
+    "libgo-13-dev-x32-cross (>= 13)",
+    "libc6-dev-x32-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-13-x86-64-linux-gnux32-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "b4200f7fafbd491ce94c26bc21629fee475cbb4f4358e0ba548cbbe54f91b181",
+   "size": 13966184,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-13-x86-64-linux-gnux32-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-14",
@@ -207744,17 +207808,32 @@
   },
   {
    "name": "gccgo-14-arm-linux-gnueabi",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler for the arm-linux-gnueabi architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-14-arm-linux-gnueabi-14.2.0-1-x86_64.mind",
-   "sha256": "b596a419ed1e0bdd68c7e5061921091a713cf2cf8c65df91916635151a35cfb4",
-   "size": 14351000,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-14-arm-linux-gnueabi-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-arm-linux-gnueabi-base (= 14.2.0-19cross1)",
+    "gcc-14-arm-linux-gnueabi (= 14.2.0-19cross1)",
+    "libgo-14-dev-armel-cross (>= 14)",
+    "libc6-dev-armel-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-14-arm-linux-gnueabi-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "9514867520ccbe66fd76aa340a638fb28b98777e77b3c9e09ba1f3d4dde33e32",
+   "size": 14077530,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-14-arm-linux-gnueabi-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-14-arm-linux-gnueabihf",
@@ -207835,17 +207914,32 @@
   },
   {
    "name": "gccgo-14-i686-linux-gnu",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler for the i686-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-14-i686-linux-gnu-14.2.0-1-x86_64.mind",
-   "sha256": "65376ff4edfc60d366a398717e93ce64d14fb55d74671d078132cb0a974791c9",
-   "size": 15901402,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-14-i686-linux-gnu-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-i686-linux-gnu-base (= 14.2.0-19cross1)",
+    "gcc-14-i686-linux-gnu (= 14.2.0-19cross1)",
+    "libgo-14-dev-i386-cross (>= 14)",
+    "libc6-dev-i386-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-14-i686-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "f7f85275e26c5b5366a392bb0db34aded282e48b7c74f0d0ffdd46da96900623",
+   "size": 15576638,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-14-i686-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-14-mips-linux-gnu",
@@ -207984,17 +208078,26 @@
   },
   {
    "name": "gccgo-14-multilib-i686-linux-gnu",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler (multilib support) (cross compiler for i386 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-14-multilib-i686-linux-gnu-14.2.0-1-x86_64.mind",
-   "sha256": "7bcd325a1c3863fdca55f5dc02fbf6f2763085ebd79b7f238c646aab0d4c30b7",
-   "size": 741,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-14-multilib-i686-linux-gnu-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-i686-linux-gnu-base (= 14.2.0-19cross1)",
+    "gccgo-14-i686-linux-gnu (= 14.2.0-19cross1)",
+    "gcc-14-multilib-i686-linux-gnu (= 14.2.0-19cross1)",
+    "lib64go-14-dev-i386-cross (>= 14.2.0-19cross1)",
+    "libx32go-14-dev-i386-cross (>= 14.2.0-19cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-14-multilib-i686-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "27f701ab1ad9463670b3defabce3eeecbdac835d583861cf08afe43bbb47041a",
+   "size": 817,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-14-multilib-i686-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-14-multilib-mips-linux-gnu",
@@ -208180,17 +208283,26 @@
   },
   {
    "name": "gccgo-14-multilib-x86-64-linux-gnux32",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler (multilib support) (cross compiler for x32 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-14-multilib-x86-64-linux-gnux32-14.2.0-1-x86_64.mind",
-   "sha256": "de62daa3638464ef4477ff1faa84f27ada204e4e3aea8f8f4943b641c3cac313",
-   "size": 749,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-14-multilib-x86-64-linux-gnux32-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-x86-64-linux-gnux32-base (= 14.2.0-19cross1)",
+    "gccgo-14-x86-64-linux-gnux32 (= 14.2.0-19cross1)",
+    "gcc-14-multilib-x86-64-linux-gnux32 (= 14.2.0-19cross1)",
+    "lib64go-14-dev-x32-cross (>= 14.2.0-19cross1)",
+    "lib32go-14-dev-x32-cross (>= 14.2.0-19cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-14-multilib-x86-64-linux-gnux32-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "ddf22b9905a09e61c988b086618ca6bfc93df77ec14fa2351f2208d7fb739c46",
+   "size": 837,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-14-multilib-x86-64-linux-gnux32-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-14-powerpc-linux-gnu",
@@ -208222,17 +208334,32 @@
   },
   {
    "name": "gccgo-14-powerpc64le-linux-gnu",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler for the powerpc64le-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-14-powerpc64le-linux-gnu-14.2.0-1-x86_64.mind",
-   "sha256": "e890ba62cc4a58f52312ce3c7b8c90b07cb7007e2ed4539be947f72302e90316",
-   "size": 14125813,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-14-powerpc64le-linux-gnu-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-powerpc64le-linux-gnu-base (= 14.2.0-19cross1)",
+    "gcc-14-powerpc64le-linux-gnu (= 14.2.0-19cross1)",
+    "libgo-14-dev-ppc64el-cross (>= 14)",
+    "libc6-dev-ppc64el-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-14-powerpc64le-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "6c89e49bc645a75dddd5d8389d4d4891322b33babd5620b71f52b97b55f7ee65",
+   "size": 13869099,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-14-powerpc64le-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-14-riscv64-linux-gnu",
@@ -208323,17 +208450,32 @@
   },
   {
    "name": "gccgo-14-x86-64-linux-gnux32",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Go compiler for the x86_64-linux-gnux32 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-14-x86-64-linux-gnux32-14.2.0-1-x86_64.mind",
-   "sha256": "52faaf6880925e0f659acb02f28483be9e84c4c56bd87342526f3b5dbaff0fae",
-   "size": 15901558,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-14-x86-64-linux-gnux32-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-x86-64-linux-gnux32-base (= 14.2.0-19cross1)",
+    "gcc-14-x86-64-linux-gnux32 (= 14.2.0-19cross1)",
+    "libgo-14-dev-x32-cross (>= 14)",
+    "libc6-dev-x32-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-14-x86-64-linux-gnux32-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "495344152c36c70ba65b7638f76b8268232f0d48fd91550efbbad2538adc0187",
+   "size": 15577802,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-14-x86-64-linux-gnux32-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-9",
@@ -208876,31 +209018,45 @@
   },
   {
    "name": "gccgo-alpha-linux-gnu",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the alpha architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-alpha-linux-gnu-4:13.2.1-1-x86_64.mind",
-   "sha256": "eae4bc83df7797efba9b5d31c8e363cd935db0d2a2f15a355676c944ff130405",
-   "size": 690,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-alpha-linux-gnu-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-alpha-linux-gnu (>= 4:14.2.0-1)",
+    "g++-alpha-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-alpha-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-alpha-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "cb4052326eab9b8aefed9b91da106f0811465d09ecb9f02395b0045314e49173",
+   "size": 773,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-alpha-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-arm-linux-gnueabi",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the armel architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-arm-linux-gnueabi-4:13.2.1-1-x86_64.mind",
-   "sha256": "1a7717b64f6f1bb55d8438013f8008f69b6bf6f355f70ab3e4561574ac3c1856",
-   "size": 693,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-arm-linux-gnueabi-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-arm-linux-gnueabi (>= 4:14.2.0-1)",
+    "g++-arm-linux-gnueabi (>= 4:14.2.0-1)",
+    "gccgo-14-arm-linux-gnueabi (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-arm-linux-gnueabi-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "39c6248b09e8a2c38e6b23f50699e755bbc5d7181a87130a652b57a6d4e05a84",
+   "size": 779,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-arm-linux-gnueabi-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-arm-linux-gnueabihf",
@@ -208958,17 +209114,27 @@
   },
   {
    "name": "gccgo-for-host",
-   "version": "4:13.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler, based on the GCC backend for the host architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-for-host-4:13.2.0-1-x86_64.mind",
-   "sha256": "0f0537e3dbf2129ca453dbb094a4d285f2cc8abe87cc4e81464ed9395f8dbaac",
-   "size": 577,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-for-host-4.13.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-x86-64-linux-gnu (= 4:14.2.0-1)",
+    "gcc-x86-64-linux-gnu (>= 4:14.2.0-1)",
+    "cpp-for-host (= 4:14.2.0-1)",
+    "gcc-for-host (= 4:14.2.0-1)",
+    "gccgo-14-for-host (>= 14.2.0-6~)",
+    "gccgo-x86-64-linux-gnu (= 4:14.2.0-1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-for-host-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "f459fbbef9c35f4ccbf8485f138f2fb955068f7f3b3dde736aa430d0cac8bace",
+   "size": 638,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-for-host-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-go",
@@ -209013,115 +209179,171 @@
   },
   {
    "name": "gccgo-mips-linux-gnu",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mips architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mips-linux-gnu-4:12.2.0-1-x86_64.mind",
-   "sha256": "2320194f0947ccedb6998a13332b71ef33dd3ea742deccb047bd324720edf2b8",
-   "size": 690,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mips-linux-gnu-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mips-linux-gnu (>= 4:14.2.0-1)",
+    "g++-mips-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-mips-linux-gnu (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mips-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "bde328183a70ea74c1bbac1be64c8caedc253635c58ccfa05f4b364e3c1f9345",
+   "size": 773,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mips-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mips64-linux-gnuabi64",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mips64 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mips64-linux-gnuabi64-4:12.2.0-1-x86_64.mind",
-   "sha256": "edc520f7adc75a2ffa9465cc4d54729ddaf907f650b639bce897ef68ec9d29de",
-   "size": 694,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mips64-linux-gnuabi64-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mips64-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "g++-mips64-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "gccgo-14-mips64-linux-gnuabi64 (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mips64-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "b24b5a8b831da11b1bbadd0c94f2d8cee7c01022a29d45d907be0160a3948f9f",
+   "size": 779,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mips64-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mips64el-linux-gnuabi64",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mips64el architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mips64el-linux-gnuabi64-4:12.2.0-1-x86_64.mind",
-   "sha256": "b3e0286ddf36127e388ad329ccbb424f46cc61ec3b1a678bade407d99660eec8",
-   "size": 700,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mips64el-linux-gnuabi64-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mips64el-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "g++-mips64el-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "gccgo-14-mips64el-linux-gnuabi64 (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mips64el-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "be6b17be585599e9ea1632326318bf2b05ecaf8d072cd11d53f10a91b39daca7",
+   "size": 787,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mips64el-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mipsel-linux-gnu",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mipsel architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mipsel-linux-gnu-4:12.2.0-1-x86_64.mind",
-   "sha256": "5e1d91afb22dc9074848ddbc2bb82202bc3338a63ce98155508e58e52cb61be0",
-   "size": 695,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mipsel-linux-gnu-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsel-linux-gnu (>= 4:14.2.0-1)",
+    "g++-mipsel-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-mipsel-linux-gnu (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mipsel-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "478d99a5d61afb44e77c0e1d473b61b2c97c1d099e5238a09b866c5df75f89d4",
+   "size": 778,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mipsel-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mipsisa32r6-linux-gnu",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mipsr6 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mipsisa32r6-linux-gnu-4:12.2.0-1-x86_64.mind",
-   "sha256": "6fe1e52b6f4cfdec3ba7b8f7e854aa9e285e393684b2f8dcb73c3e3162ce995c",
-   "size": 704,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mipsisa32r6-linux-gnu-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsisa32r6-linux-gnu (>= 4:14.2.0-1)",
+    "g++-mipsisa32r6-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-mipsisa32r6-linux-gnu (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mipsisa32r6-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "f35a2b2d0962be0e906ae8ae84f6b75b4d658d84590d46e730990f5530a65e91",
+   "size": 786,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mipsisa32r6-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mipsisa32r6el-linux-gnu",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mipsr6el architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mipsisa32r6el-linux-gnu-4:12.2.0-1-x86_64.mind",
-   "sha256": "9caf9a8f10ee7a9b6f68a70d629d687bee92afb441d6729f73efe864470bcf7c",
-   "size": 710,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mipsisa32r6el-linux-gnu-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsisa32r6el-linux-gnu (>= 4:14.2.0-1)",
+    "g++-mipsisa32r6el-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-mipsisa32r6el-linux-gnu (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mipsisa32r6el-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "02ecbd5472f36a2cfd31522c88d17ab3d7b6c40cafc3fe4c18448a1759290308",
+   "size": 793,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mipsisa32r6el-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mipsisa64r6-linux-gnuabi64",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mips64r6 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mipsisa64r6-linux-gnuabi64-4:12.2.0-1-x86_64.mind",
-   "sha256": "2b083f85109e711f35e3a7e0403edca46d7a339046877da7b6bd5c51a35f7a94",
-   "size": 714,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mipsisa64r6-linux-gnuabi64-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsisa64r6-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "g++-mipsisa64r6-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "gccgo-14-mipsisa64r6-linux-gnuabi64 (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mipsisa64r6-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "a141b7ef96c413fd654ce1c72f92eb5e9b746263f399d3159c8247045d451b73",
+   "size": 796,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mipsisa64r6-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-mipsisa64r6el-linux-gnuabi64",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the mips64r6el architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-mipsisa64r6el-linux-gnuabi64-4:12.2.0-1-x86_64.mind",
-   "sha256": "351d0a9c834dd881000f1bdf6eea7e346a696cae72d7aee0257a4bd27b64006d",
-   "size": 713,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-mipsisa64r6el-linux-gnuabi64-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsisa64r6el-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "g++-mipsisa64r6el-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "gccgo-14-mipsisa64r6el-linux-gnuabi64 (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-mipsisa64r6el-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "a97e55d9c83e092e69e4a8e785053145b939e53de6dd31ac5150b598e960b1a8",
+   "size": 796,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-mipsisa64r6el-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-multilib",
@@ -209148,17 +209370,25 @@
   },
   {
    "name": "gccgo-multilib-i686-linux-gnu",
-   "version": "4:13.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the i386 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-multilib-i686-linux-gnu-4:13.2.0-1-x86_64.mind",
-   "sha256": "306b3c828857af29d6b1e06850ccb363b5d3d354646d968ff80396937d999294",
-   "size": 594,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-multilib-i686-linux-gnu-4.13.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-i686-linux-gnu (>= 4:14.2.0-1)",
+    "g++-multilib-i686-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-i686-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-multilib-i686-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-multilib-i686-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "131753637af4133215b4ba0f8b518430b08fb4b371ae5584ef4a2489dff86d93",
+   "size": 638,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-multilib-i686-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-multilib-mips-linux-gnu",
@@ -209344,45 +209574,67 @@
   },
   {
    "name": "gccgo-multilib-x86-64-linux-gnux32",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the x32 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-multilib-x86-64-linux-gnux32-4:13.2.1-1-x86_64.mind",
-   "sha256": "d5a6732a98c8fbbd9c7fc4d6e9edaf0f88e300c3dbf2ce2fd7bfd8107f83d074",
-   "size": 591,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-multilib-x86-64-linux-gnux32-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-x86-64-linux-gnux32 (>= 4:14.2.0-1)",
+    "g++-multilib-x86-64-linux-gnux32 (>= 4:14.2.0-1)",
+    "gccgo-x86-64-linux-gnux32 (>= 4:14.2.0-1)",
+    "gccgo-14-multilib-x86-64-linux-gnux32 (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-multilib-x86-64-linux-gnux32-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "c20c5b55b6e3123b0efa65750fc19f9e95c86bc3cb170ba63a2adf224b1c2567",
+   "size": 648,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-multilib-x86-64-linux-gnux32-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-powerpc-linux-gnu",
-   "version": "4:13.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the powerpc architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-powerpc-linux-gnu-4:13.2.0-1-x86_64.mind",
-   "sha256": "fcb083360d47398d22f2ab0bacaa8971fb144679fc143abd3f2befafdf4ea3aa",
-   "size": 698,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-powerpc-linux-gnu-4.13.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-powerpc-linux-gnu (>= 4:14.2.0-1)",
+    "g++-powerpc-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-powerpc-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-powerpc-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "0ce0845e87167a174b3898583d385bc735c46baf82e5008e798f4861eb8ebeeb",
+   "size": 777,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-powerpc-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-powerpc64-linux-gnu",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the ppc64 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-powerpc64-linux-gnu-4:13.2.1-1-x86_64.mind",
-   "sha256": "33ab652e209990675d9758a1c4f64f95c75b31b1cef675fee5b037d2bef8a7a2",
-   "size": 699,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-powerpc64-linux-gnu-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-powerpc64-linux-gnu (>= 4:14.2.0-1)",
+    "g++-powerpc64-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-powerpc64-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-powerpc64-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "2f24ffbc82369a2a16d6c05e566898c1eafeb00db395688889c8356560073ced",
+   "size": 778,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-powerpc64-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-powerpc64le-linux-gnu",
@@ -209428,17 +209680,24 @@
   },
   {
    "name": "gccgo-s390x-linux-gnu",
-   "version": "4:13.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Go compiler (based on GCC) for the s390x architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gccgo-s390x-linux-gnu-4:13.2.0-1-x86_64.mind",
-   "sha256": "faefb75b10c970b0820e68212380002e24a4a0d2dd881f4dde74cd6609325d0f",
-   "size": 691,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gccgo-s390x-linux-gnu-4.13.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-s390x-linux-gnu (>= 4:14.2.0-1)",
+    "g++-s390x-linux-gnu (>= 4:14.2.0-1)",
+    "gccgo-14-s390x-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gccgo-s390x-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "23814ca913d2fd54a08075d3352e72476247af5621061239abe576a0b7473e20",
+   "size": 768,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gccgo-s390x-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gccgo-sparc64-linux-gnu",
@@ -210766,17 +211025,32 @@
   },
   {
    "name": "gdc-12-aarch64-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (version 2) (cross compiler for arm64 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-12-aarch64-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "5141e45de6a4493c680aaf994ba39ebf358241cd99e61fe998d78de68e86e9c7",
-   "size": 13583726,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-12-aarch64-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-aarch64-linux-gnu-base (>= 12)",
+    "g++-12-aarch64-linux-gnu (>= 12)",
+    "gdc-12 (>= 12)",
+    "libgphobos-12-dev-arm64-cross (>= 12)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-12-aarch64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "529e857baba36844d1e02b40ffa02ba5e14e8804c97f23b5b8b6c0a85e88322e",
+   "size": 13351092,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-12-aarch64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-12-arm-linux-gnueabi",
@@ -210809,17 +211083,32 @@
   },
   {
    "name": "gdc-12-arm-linux-gnueabihf",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (version 2) (cross compiler for armhf architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-12-arm-linux-gnueabihf-12.4.0-1-x86_64.mind",
-   "sha256": "312980b8d4623c0a23a3a260f8b61c3b96186d9ee1d904122d4d191fed6bdde2",
-   "size": 12872355,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-12-arm-linux-gnueabihf-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-arm-linux-gnueabihf-base (>= 12)",
+    "g++-12-arm-linux-gnueabihf (>= 12)",
+    "gdc-12 (>= 12)",
+    "libgphobos-12-dev-armhf-cross (>= 12)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-12-arm-linux-gnueabihf-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "c22be0ba109e7f5ff197ea3fe15aca35377f165364f5cb493eb57e9a5e2bf1ef",
+   "size": 12645349,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-12-arm-linux-gnueabihf-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-12-hppa-linux-gnu",
@@ -210918,17 +211207,26 @@
   },
   {
    "name": "gdc-12-multilib-i686-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (version 2, multilib support) (cross compiler for i386 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-12-multilib-i686-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "ee9af980a2553194711dac9c12854a4eeb155967921709de9832c1a8a0c17f02",
-   "size": 657,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-12-multilib-i686-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-i686-linux-gnu-base (>= 12)",
+    "gdc-12-i686-linux-gnu (= 12.4.0-5cross1)",
+    "gcc-12-multilib-i686-linux-gnu (= 12.4.0-5cross1)",
+    "lib64gphobos-12-dev-i386-cross (>= 12.4.0-5cross1)",
+    "libx32gphobos-12-dev-i386-cross (>= 12.4.0-5cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-12-multilib-i686-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "eaddb6076b57dfcf60deb455f5b98dc6abfe918f6b78cf737d9f7217ff447b73",
+   "size": 748,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-12-multilib-i686-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-12-multilib-mipsisa64r6-linux-gnuabi64",
@@ -211064,17 +211362,32 @@
   },
   {
    "name": "gdc-12-powerpc64-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (version 2) (cross compiler for ppc64 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-12-powerpc64-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "f2d5e96feea970361d7344f2f44f03bea2a61c29a52a601e8d5dc4c9086673ec",
-   "size": 12747035,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-12-powerpc64-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-powerpc64-linux-gnu-base (>= 12)",
+    "g++-12-powerpc64-linux-gnu (>= 12)",
+    "gdc-12 (>= 12)",
+    "libgphobos-12-dev-ppc64-cross (>= 12)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-12-powerpc64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "6e902483c1115d8305e1bf5c638e6f559ed62fb00cc6824c74b2e9971f5a32a0",
+   "size": 12557236,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-12-powerpc64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-12-powerpc64le-linux-gnu",
@@ -211107,17 +211420,32 @@
   },
   {
    "name": "gdc-12-riscv64-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (version 2) (cross compiler for riscv64 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-12-riscv64-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "83bb7011920cd9373aedbca6e4464c06122fd4f4f3cee7b9115b0400693be418",
-   "size": 11677305,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-12-riscv64-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-riscv64-linux-gnu-base (>= 12)",
+    "g++-12-riscv64-linux-gnu (>= 12)",
+    "gdc-12 (>= 12)",
+    "libgphobos-12-dev-riscv64-cross (>= 12)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-12-riscv64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "bc098cd3e1bcd05f65b7e2ae3d9dae20c4a0ce94d7754d615a45c67abb676a4b",
+   "size": 11505651,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-12-riscv64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-12-s390x-linux-gnu",
@@ -211643,17 +211971,26 @@
   },
   {
    "name": "gdc-13-multilib-i686-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (version 2, multilib support) (cross compiler for i386 architecture)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-13-multilib-i686-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "e2ee51ee1b117ed1099d615b56f7e29d05fcbe8d70f2d4c134e1b12219fda8db",
-   "size": 657,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-13-multilib-i686-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-13-i686-linux-gnu-base (>= 13)",
+    "gdc-13-i686-linux-gnu (= 13.3.0-16cross1)",
+    "gcc-13-multilib-i686-linux-gnu (= 13.3.0-16cross1)",
+    "lib64gphobos-13-dev-i386-cross (>= 13.3.0-16cross1)",
+    "libx32gphobos-13-dev-i386-cross (>= 13.3.0-16cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-13-multilib-i686-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "52db7fb3d95549272bf81347f4ee45b6dc78d207f6235248b86d23a1d3629438",
+   "size": 755,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-13-multilib-i686-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-13-multilib-mips-linux-gnu",
@@ -213161,17 +213498,23 @@
   },
   {
    "name": "gdc-arm-linux-gnueabi",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (based on GCC) for the armel architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-arm-linux-gnueabi-4:13.2.1-1-x86_64.mind",
-   "sha256": "60ac954709574bfa1e107b7d4c5214ec4fb0d827f9bd7245e72af85a46235c88",
-   "size": 693,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-arm-linux-gnueabi-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-arm-linux-gnueabi (>= 4:14.2.0-1)",
+    "gdc-14-arm-linux-gnueabi (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-arm-linux-gnueabi-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "f9c01c2f54e3bbd12f6dbed6ddbb64c6f79a3ab06f70c6d82fed3d2dd2b7a088",
+   "size": 737,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-arm-linux-gnueabi-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-arm-linux-gnueabihf",
@@ -213359,17 +213702,23 @@
   },
   {
    "name": "gdc-mipsel-linux-gnu",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (based on GCC) for the mipsel architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-mipsel-linux-gnu-4:12.2.0-1-x86_64.mind",
-   "sha256": "5533ecc0a9f1c63990b0a1b4de4d3564d4f4d22c015428771c488ad9aa3de826",
-   "size": 689,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-mipsel-linux-gnu-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsel-linux-gnu (>= 4:14.2.0-1)",
+    "gdc-14-mipsel-linux-gnu (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-mipsel-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "0a035fc0c7e1d290286c015c7d1e9b66e2896b548f85e36e704bffef593e4e39",
+   "size": 733,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-mipsel-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-mipsisa32r6-linux-gnu",
@@ -213413,17 +213762,23 @@
   },
   {
    "name": "gdc-mipsisa64r6-linux-gnuabi64",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU D compiler (based on GCC) for the mips64r6 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gdc-mipsisa64r6-linux-gnuabi64-4:12.2.0-1-x86_64.mind",
-   "sha256": "152d19c909cee3c59fc00f42f2b7ab049b89519e2f2cdbb2d12b85e7e2329af3",
-   "size": 710,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gdc-mipsisa64r6-linux-gnuabi64-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mipsisa64r6-linux-gnuabi64 (>= 4:14.2.0-1)",
+    "gdc-14-mipsisa64r6-linux-gnuabi64 (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gdc-mipsisa64r6-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "9023a99a7ab5a6c5410099f0ece02794448e344ed18da625d7ce2a68d05fe784",
+   "size": 752,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gdc-mipsisa64r6-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gdc-mipsisa64r6el-linux-gnuabi64",
@@ -219072,17 +219427,26 @@
   },
   {
    "name": "gfal2-plugin-mock",
-   "version": "2.22.1",
+   "version": "2.23.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Provides a mock dummy protocol for gfal2",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfal2-plugin-mock-2.22.1-1-x86_64.mind",
-   "sha256": "f9270c40acdb7f93cab4dc6c82198f343c99c43193f406ddfa78a00c6c817ca1",
-   "size": 14528,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfal2-plugin-mock-2.22.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libgfal2-2t64 (= 2.23.2-1)",
+    "libgfal-transfer2t64 (= 2.23.2-1)",
+    "libc6 (>= 2.38)",
+    "libglib2.0-0t64 (>= 2.32.0)",
+    "libuuid1 (>= 2.16)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gfal2-plugin-mock-2.23.2-1-1-x86_64.mind",
+   "sha256": "39be399f241e63b6ba9e7bb4cdf56279590604c6fc952abfd28a88f9362ae480",
+   "size": 17243,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfal2-plugin-mock-2.23.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfal2-plugin-sftp",
@@ -219645,31 +220009,65 @@
   },
   {
    "name": "gfortran-12-alpha-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-12-alpha-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "14a96dd46deac17091452457c6350b9cf1da11d675d11c43c1502eddea85f1d0",
-   "size": 10378507,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-12-alpha-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-alpha-linux-gnu-base (= 12.4.0-5cross1)",
+    "gcc-12-alpha-linux-gnu (= 12.4.0-5cross1)",
+    "libgfortran-12-dev-alpha-cross (>= 12)",
+    "libc6.1-dev-alpha-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst"
+   ],
+   "filename": "gfortran-12-alpha-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "151a33696ae3b8c86e766d15db5a2baae735de8fefdc2f154e4f3eba5f4105ff",
+   "size": 10145896,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-12-alpha-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-12-arc-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-12-arc-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "e12b4c2ae87d0c5e672b082898386b4ad755437098aebed8c80e79a1553e6e53",
-   "size": 10604792,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-12-arc-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-arc-linux-gnu-base (= 12.4.0-5cross1)",
+    "gcc-12-arc-linux-gnu (= 12.4.0-5cross1)",
+    "libgfortran-12-dev-arc-cross (>= 12)",
+    "libc6-dev-arc-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst"
+   ],
+   "filename": "gfortran-12-arc-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "84da043f32fa5fb8f89917b9c10deb2e56b7a1265c4ce8fd15add67c63259bf6",
+   "size": 10371222,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-12-arc-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-12-arm-linux-gnueabi",
@@ -220219,17 +220617,34 @@
   },
   {
    "name": "gfortran-12-sparc64-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-12-sparc64-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "cdfa4ab77712be3474267d0365b18f9385a3d913e68912ab2dafbc6d41998e8e",
-   "size": 10968478,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-12-sparc64-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-12-sparc64-linux-gnu-base (= 12.4.0-5cross1)",
+    "gcc-12-sparc64-linux-gnu (= 12.4.0-5cross1)",
+    "libgfortran-12-dev-sparc64-cross (>= 12)",
+    "libc6-dev-sparc64-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst"
+   ],
+   "filename": "gfortran-12-sparc64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "2007371a961f7868c291bafbd12732f483ad8f2cdbc99a52212eef796eacc4ed",
+   "size": 10714437,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-12-sparc64-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-12-x86-64-linux-gnux32",
@@ -222366,17 +222781,34 @@
   },
   {
    "name": "gfortran-14-powerpc-linux-gnu",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran compiler for the powerpc-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-14-powerpc-linux-gnu-14.2.0-1-x86_64.mind",
-   "sha256": "62306f68a447a51ba2e8300cac5647c37b51cc2376e298b95754a8b7997232b6",
-   "size": 14272542,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-14-powerpc-linux-gnu-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "gcc-14-powerpc-linux-gnu-base (= 14.2.0-19cross1)",
+    "gcc-14-powerpc-linux-gnu (= 14.2.0-19cross1)",
+    "libgfortran-14-dev-powerpc-cross (>= 14)",
+    "libc6-dev-powerpc-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst"
+   ],
+   "filename": "gfortran-14-powerpc-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "4181934e1953f3fe95320049a551c6a0b562fc8e4a4a1e0c117d432366183595",
+   "size": 13993065,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-14-powerpc-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-14-powerpc64-linux-gnu",
@@ -222710,17 +223142,24 @@
   },
   {
    "name": "gfortran-arc-linux-gnu",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran 95 compiler for the arc architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-arc-linux-gnu-4:13.2.1-1-x86_64.mind",
-   "sha256": "547d7d0cfe64f9dd5d94d2252ac921bf9d459e5ef9296ee67b4279ebcfb43416",
-   "size": 687,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-arc-linux-gnu-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-arc-linux-gnu (= 4:14.2.0-1)",
+    "gcc-arc-linux-gnu (= 4:14.2.0-1)",
+    "gfortran-14-arc-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gfortran-arc-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "8e15f9419dc459ae7e49f3790c1700f4ee1a8d179fd535d7428b86b0cb76ca3d",
+   "size": 770,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-arc-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-arm-linux-gnueabi",
@@ -222895,17 +223334,24 @@
   },
   {
    "name": "gfortran-m68k-linux-gnu",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran 95 compiler for the m68k architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-m68k-linux-gnu-4:13.2.1-1-x86_64.mind",
-   "sha256": "1ba051a0bf177c2a3686089260fefe8939ab2ca008beaec4048bb6cf93a4c09b",
-   "size": 693,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-m68k-linux-gnu-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-m68k-linux-gnu (= 4:14.2.0-1)",
+    "gcc-m68k-linux-gnu (= 4:14.2.0-1)",
+    "gfortran-14-m68k-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gfortran-m68k-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "53d8454980395b51d58bd4339a12b204912d08d951666f7944b2e674c71fc4d2",
+   "size": 776,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-m68k-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-mingw-w64",
@@ -223157,17 +223603,24 @@
   },
   {
    "name": "gfortran-mips64-linux-gnuabi64",
-   "version": "4:12.2.0",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran 95 compiler for the mips64 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-mips64-linux-gnuabi64-4:12.2.0-1-x86_64.mind",
-   "sha256": "14fc35f63659dcb59fc61db1280e951bb235a0d475208e9f30597dd6a7d3bae8",
-   "size": 696,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-mips64-linux-gnuabi64-4.12.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-mips64-linux-gnuabi64 (= 4:14.2.0-1)",
+    "gcc-mips64-linux-gnuabi64 (= 4:14.2.0-1)",
+    "gfortran-14-mips64-linux-gnuabi64 (>= 14.2.0-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gfortran-mips64-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "1798855025c40d797a81381de47884f8ae1456de77568ead7e2c4c976b675d44",
+   "size": 789,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-mips64-linux-gnuabi64-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-mips64el-linux-gnuabi64",
@@ -223717,17 +224170,24 @@
   },
   {
    "name": "gfortran-sh4-linux-gnu",
-   "version": "4:13.2.1",
+   "version": "4:14.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Fortran 95 compiler for the sh4 architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gfortran-sh4-linux-gnu-4:13.2.1-1-x86_64.mind",
-   "sha256": "e043ae9840944941d3d7e78d15c78f5a83325824e13ebf6127683fdef8eeabe3",
-   "size": 685,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/gfortran-sh4-linux-gnu-4.13.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "cpp-sh4-linux-gnu (= 4:14.2.0-1)",
+    "gcc-sh4-linux-gnu (= 4:14.2.0-1)",
+    "gfortran-14-sh4-linux-gnu (>= 14.2.0-6~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gfortran-sh4-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "sha256": "fbe9091cb8390b1fa6f2a7f3afe9563e0d78da53ab91d6c785d83b13db7c412f",
+   "size": 776,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gfortran-sh4-linux-gnu-4.14.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gfortran-sparc64-linux-gnu",
@@ -235397,7 +235857,7 @@
   },
   {
    "name": "glance-doc",
-   "version": "2:30.0.0-3+deb13u2",
+   "version": "2:30.0.0-3+deb13u5",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack Image Registry and Delivery Service - Documentation",
@@ -235408,11 +235868,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "glance-doc-2.30.0.0-3+deb13u2-1-x86_64.mind",
-   "sha256": "753ba6e1eeaee8a8acef2431b548718b3f35fe6bc4c4a05b0c642b7c97dce068",
-   "size": 3068848,
-   "chunk_tag": "v1.0-chunk-79",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-79/glance-doc-2.30.0.0-3+deb13u2-1-x86_64.mind"
+   "filename": "glance-doc-2.30.0.0-3+deb13u5-1-x86_64.mind",
+   "sha256": "5b2c55eb92db262f55c28842e93a3c8bfd984389e7d0036e4be736ec830094eb",
+   "size": 2876747,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/glance-doc-2.30.0.0-3%2Bdeb13u5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "glance-store-common",
@@ -238885,17 +239345,25 @@
   },
   {
    "name": "gm2-13-for-build",
-   "version": "13.3.0",
+   "version": "13.3.0-16",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Modula-2 compiler for the build architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gm2-13-for-build-13.3.0-1-x86_64.mind",
-   "sha256": "7da86516aec70bb6fba55ae44a13a14fdf31b68c24dc15389bf51074871eac11",
-   "size": 560,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gm2-13-for-build-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-13-base (>= 13)",
+    "gm2-13 (>= 13.3.0-16)",
+    "cpp-13-for-build (= 13.3.0-16)",
+    "gcc-13-for-build (= 13.3.0-16)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gm2-13-for-build-13.3.0-16-1-x86_64.mind",
+   "sha256": "de0d123b14a1927bf6a13b841029362b133b6632907fcd33ddcb4aae5421b9c7",
+   "size": 616,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gm2-13-for-build-13.3.0-16-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gm2-13-for-host",
@@ -239232,17 +239700,33 @@
   },
   {
    "name": "gm2-13-riscv64-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Modula-2 compiler for the riscv64-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gm2-13-riscv64-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "f973fcba44bc4e61e73c47b4722164fe37165080900a0ca67a1a24598e132c9e",
-   "size": 12260488,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gm2-13-riscv64-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-13-riscv64-linux-gnu-base (>= 13)",
+    "g++-13-riscv64-linux-gnu (>= 13.3.0-16cross1)",
+    "libgm2-13-dev-riscv64-cross (>= 13)",
+    "libc6 (>= 2.38)",
+    "libgcc-s1 (>= 3.0)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libstdc++6 (>= 5)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gm2-13-riscv64-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "3a8063ffd2453286e00a00eda084230d0d83e79dd68b7074a24ecd8ee594ee60",
+   "size": 11978569,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gm2-13-riscv64-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gm2-13-s390x-linux-gnu",
@@ -242125,17 +242609,32 @@
   },
   {
    "name": "gnat-12-s390x-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Ada compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gnat-12-s390x-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "04c2cf8a50186e095d8511e5629a357c54615338084fc70c196f7fe514d3b131",
-   "size": 27244463,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gnat-12-s390x-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-12-s390x-linux-gnu-base (= 12.4.0-5cross1)",
+    "gcc-12-s390x-linux-gnu (>= 12)",
+    "libgnat-12-s390x-cross (>= 12.4.0-5cross1)",
+    "libc6-dev-s390x-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gnat-12-s390x-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "6a84ae6ef931528d64db556acb1ecde3f855155b74b3eb1731859f135d980cb8",
+   "size": 27334892,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gnat-12-s390x-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gnat-12-sh4-linux-gnu",
@@ -242721,17 +243220,32 @@
   },
   {
    "name": "gnat-13-powerpc64-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Ada compiler for the powerpc64-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gnat-13-powerpc64-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "9adb30eca6705e80d5926fb5827e189a4988a9d10aa74debdf10b84a4b4a672e",
-   "size": 34034250,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gnat-13-powerpc64-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-13-powerpc64-linux-gnu-base (= 13.3.0-16cross1)",
+    "gcc-13-powerpc64-linux-gnu (>= 13)",
+    "libgnat-13-ppc64-cross (>= 13.3.0-16cross1)",
+    "libc6-dev-ppc64-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gnat-13-powerpc64-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "ef0c073fa59e3fd08e0c3694e591ca99bcbb51bffbe48dba78b8511382e3eae4",
+   "size": 34043998,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gnat-13-powerpc64-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gnat-13-powerpc64le-linux-gnu",
@@ -254001,31 +254515,61 @@
   },
   {
    "name": "gobjc++-12-s390x-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Objective-C++ compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gobjc++-12-s390x-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "5e65cdce066a7ce422b0aec23b77afc176b96392b19836a16c2014617c532e43",
-   "size": 11123367,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gobjc%2B%2B-12-s390x-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-12-s390x-linux-gnu-base (= 12.4.0-5cross1)",
+    "gobjc-12-s390x-linux-gnu (= 12.4.0-5cross1)",
+    "g++-12-s390x-linux-gnu (= 12.4.0-5cross1)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)",
+    "libobjc-12-dev-s390x-cross (>= 12)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gobjc++-12-s390x-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "86e777dd358f736d16e9df786d6ded8e5fd83954fb4fbeafedec25589c6ff714",
+   "size": 10894705,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gobjc%2B%2B-12-s390x-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gobjc++-12-sh4-linux-gnu",
-   "version": "12.4.0",
+   "version": "12.4.0-5cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Objective-C++ compiler",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gobjc++-12-sh4-linux-gnu-12.4.0-1-x86_64.mind",
-   "sha256": "26f57e89f0134e07e2948a9742a3769e7fffc41229ba7cb9505b33074a19afde",
-   "size": 11131170,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gobjc%2B%2B-12-sh4-linux-gnu-12.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-12-sh4-linux-gnu-base (= 12.4.0-5cross1)",
+    "gobjc-12-sh4-linux-gnu (= 12.4.0-5cross1)",
+    "g++-12-sh4-linux-gnu (= 12.4.0-5cross1)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)",
+    "libobjc-12-dev-sh4-cross (>= 12)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gobjc++-12-sh4-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "sha256": "6bb77b612c6256622a037ab3ec1c8c41305083823c8f6451db1386615d34b8fa",
+   "size": 10912466,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gobjc%2B%2B-12-sh4-linux-gnu-12.4.0-5cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gobjc++-12-sparc64-linux-gnu",
@@ -254283,17 +254827,32 @@
   },
   {
    "name": "gobjc++-13-i686-linux-gnu",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Objective-C++ compiler for the i686-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gobjc++-13-i686-linux-gnu-13.3.0-1-x86_64.mind",
-   "sha256": "7ad4449c970905d1620be8b21fbe907ad7b20b7c88b7b5a9064808ee5e5bafa6",
-   "size": 14227613,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gobjc%2B%2B-13-i686-linux-gnu-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-13-i686-linux-gnu-base (= 13.3.0-16cross1)",
+    "gobjc-13-i686-linux-gnu (= 13.3.0-16cross1)",
+    "g++-13-i686-linux-gnu (= 13.3.0-16cross1)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)",
+    "libobjc-13-dev-i386-cross (>= 13)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gobjc++-13-i686-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "63d0ed67e9e88582bb3ad8056391419d021ed93a3d80c979ec5ac5cf7aee390b",
+   "size": 14003664,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gobjc%2B%2B-13-i686-linux-gnu-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gobjc++-13-loongarch64-linux-gnu",
@@ -254857,17 +255416,25 @@
   },
   {
    "name": "gobjc++-13-multilib-x86-64-linux-gnux32",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Objective-C++ compiler (multilib support)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gobjc++-13-multilib-x86-64-linux-gnux32-13.3.0-1-x86_64.mind",
-   "sha256": "e6f86fd249a268a6d7e8f0b006370bc4c5ad36fd2fe1ede64c895e78c5cd069a",
-   "size": 655,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gobjc%2B%2B-13-multilib-x86-64-linux-gnux32-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-13-x86-64-linux-gnux32-base (= 13.3.0-16cross1)",
+    "gobjc++-13-x86-64-linux-gnux32 (= 13.3.0-16cross1)",
+    "g++-13-multilib-x86-64-linux-gnux32 (= 13.3.0-16cross1)",
+    "gobjc-13-multilib-x86-64-linux-gnux32 (= 13.3.0-16cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gobjc++-13-multilib-x86-64-linux-gnux32-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "430c7c1c1472a392ce7fa42f1f54ce2c96870b8d65bb9d1f52229a2193e38e82",
+   "size": 718,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gobjc%2B%2B-13-multilib-x86-64-linux-gnux32-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gobjc++-13-powerpc-linux-gnu",
@@ -255848,17 +256415,25 @@
   },
   {
    "name": "gobjc++-14-multilib-x86-64-linux-gnux32",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Objective-C++ compiler (multilib support)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gobjc++-14-multilib-x86-64-linux-gnux32-14.2.0-1-x86_64.mind",
-   "sha256": "33542ff912b051bbf833b8d9c131193ee5bedb218264e338e3823feb33923d51",
-   "size": 656,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gobjc%2B%2B-14-multilib-x86-64-linux-gnux32-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-14-x86-64-linux-gnux32-base (= 14.2.0-19cross1)",
+    "gobjc++-14-x86-64-linux-gnux32 (= 14.2.0-19cross1)",
+    "g++-14-multilib-x86-64-linux-gnux32 (= 14.2.0-19cross1)",
+    "gobjc-14-multilib-x86-64-linux-gnux32 (= 14.2.0-19cross1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gobjc++-14-multilib-x86-64-linux-gnux32-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "bd210f79e461d9a7b38b4130576d8ac6c2364ba539ed3e135fc8417b862d27d7",
+   "size": 714,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gobjc%2B%2B-14-multilib-x86-64-linux-gnux32-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gobjc++-14-powerpc-linux-gnu",
@@ -260042,17 +260617,32 @@
   },
   {
    "name": "gobjc-14-powerpc64-linux-gnu",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "GNU Objective-C compiler for the powerpc64-linux-gnu architecture",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "gobjc-14-powerpc64-linux-gnu-14.2.0-1-x86_64.mind",
-   "sha256": "02fc04fcaf32972a5c5dde31bd2bca9978345593b8a320c495277e416ffd8d46",
-   "size": 12962118,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/gobjc-14-powerpc64-linux-gnu-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "gcc-14-powerpc64-linux-gnu-base (= 14.2.0-19cross1)",
+    "gcc-14-powerpc64-linux-gnu (= 14.2.0-19cross1)",
+    "libc6-dev-ppc64-cross (>= 2.23-1~)",
+    "libc6 (>= 2.38)",
+    "libgmp10 (>= 2:6.3.0+dfsg)",
+    "libisl23 (>= 0.15)",
+    "libmpc3 (>= 1.1.0)",
+    "libmpfr6 (>= 3.1.3)",
+    "libzstd1 (>= 1.5.5)",
+    "zlib1g (>= 1:1.1.4)",
+    "libobjc-14-dev-ppc64-cross (>= 14)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "gobjc-14-powerpc64-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "ff6d2e9494f6aa4594e0953d811cffc4e5018d4f7c49abae08c5e03dee751b77",
+   "size": 12718525,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/gobjc-14-powerpc64-linux-gnu-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "gobjc-14-powerpc64le-linux-gnu",
@@ -298059,17 +298649,25 @@
   },
   {
    "name": "golang-github-sebest-xff",
-   "version": "0.0~git20160910.6c115e0",
+   "version": "0.0~git20160910.6c115e0-2+b17",
    "release": "1",
    "architecture": "x86_64",
    "description": "Golang Middleware to handle X-Forwarded-For Header",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "golang-github-sebest-xff-0.0~git20160910.6c115e0-1-x86_64.mind",
-   "sha256": "b2768349dd3c69ccadd3a4a539b722fca0b7418a3bea8b2897374462bdf57764",
-   "size": 4344687,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/golang-github-sebest-xff-0.0.git20160910.6c115e0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "libc6 (>= 2.34)",
+    "golang-github-codegangsta-negroni-dev",
+    "golang-github-gorilla-mux-dev",
+    "golang-github-stretchr-testify-dev"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "golang-github-sebest-xff-0.0.git20160910.6c115e0-2+b17-1-x86_64.mind",
+   "sha256": "7749e32e02cb1e7b2d982e326cf14c1e848b98cb1271951fc16fb349a9fbb63c",
+   "size": 4811477,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/golang-github-sebest-xff-0.0.git20160910.6c115e0-2%2Bb17-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "golang-github-sebest-xff-dev",
@@ -311535,17 +312133,35 @@
   },
   {
    "name": "google-android-build-tools-31.0.0-installer",
-   "version": "31.0.0",
+   "version": "31.0.0+1743526702-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Google's Android SDK Build-Tools 31 Installer",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "google-android-build-tools-31.0.0-installer-31.0.0-1-x86_64.mind",
-   "sha256": "f21f9e1ed68e216a12a1c3efae9d65455c0da99bbd5dd710e43083e34f2e34e8",
-   "size": 15339,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/google-android-build-tools-31.0.0-installer-31.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "google-android-licenses (>= 1653078891)",
+    "libstdc++6",
+    "zlib1g",
+    "wget",
+    "make | build-essential | dpkg-dev",
+    "unzip",
+    "ca-certificates",
+    "debconf",
+    "po-debconf",
+    "debconf (>= 0.5) | debconf-2.0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "google-android-build-tools-31.0.0-installer-31.0.0+1743526702-1-1-x86_64.mind",
+   "sha256": "60bc260603539dbf54ecfc9226a76b6d134ea645c902c0a95765531263403d29",
+   "size": 19399,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/google-android-build-tools-31.0.0-installer-31.0.0%2B1743526702-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "google-android-build-tools-32.0.0-installer",
@@ -311627,17 +312243,35 @@
   },
   {
    "name": "google-android-build-tools-33.0.2-installer",
-   "version": "33.0.2",
+   "version": "33.0.2+1743526702-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Google's Android SDK Build-Tools 33.0.2 Installer",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "google-android-build-tools-33.0.2-installer-33.0.2-1-x86_64.mind",
-   "sha256": "8eb0697c2db2c3eafcdc4d93609abe5e06317ea7e3c499a1c751e6013be0de7d",
-   "size": 15335,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/google-android-build-tools-33.0.2-installer-33.0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "google-android-licenses (>= 1653078891)",
+    "libstdc++6",
+    "zlib1g",
+    "wget",
+    "make | build-essential | dpkg-dev",
+    "unzip",
+    "ca-certificates",
+    "debconf",
+    "po-debconf",
+    "debconf (>= 0.5) | debconf-2.0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "google-android-build-tools-33.0.2-installer-33.0.2+1743526702-1-1-x86_64.mind",
+   "sha256": "0dd477903a79ee7c5617f7a1c098873a1151138e01b2a3113bea8ef806bfb36d",
+   "size": 19500,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/google-android-build-tools-33.0.2-installer-33.0.2%2B1743526702-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "google-android-build-tools-33.0.3-installer",
@@ -313690,17 +314324,32 @@
   },
   {
    "name": "google-android-platform-25-installer",
-   "version": "25",
+   "version": "25+r3.1743526702-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Google's Android SDK Platform 25 Installer",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "google-android-platform-25-installer-25-1-x86_64.mind",
-   "sha256": "e66ef6f1a5c96149469e95d86f0e5f18f33b178d4bd3e393c0b5a733eaa6b7b2",
-   "size": 10313,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/google-android-platform-25-installer-25-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "google-android-licenses (>= 1653078891)",
+    "wget",
+    "make | build-essential | dpkg-dev",
+    "unzip",
+    "ca-certificates",
+    "debconf",
+    "po-debconf",
+    "debconf (>= 0.5) | debconf-2.0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "postrm"
+   ],
+   "filename": "google-android-platform-25-installer-25+r3.1743526702-1-1-x86_64.mind",
+   "sha256": "55c042ac05a5480b345c80dcbb7ada2048034e37fee70f747f36ab27cb5b8de3",
+   "size": 18436,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/google-android-platform-25-installer-25%2Br3.1743526702-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "google-android-platform-26-installer",
@@ -314850,17 +315499,32 @@
   },
   {
    "name": "google-android-sources-30-installer",
-   "version": "30",
+   "version": "30+1743526702-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Google's 'Sources for Android 30' Installer",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "google-android-sources-30-installer-30-1-x86_64.mind",
-   "sha256": "f80239f9eb3e7381119bad995b9f4020fc2575e3d8398ba87a1b8e3e9c960a3c",
-   "size": 10315,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-06/google-android-sources-30-installer-30-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-06"
+   "dependencies": [
+    "google-android-licenses (>= 1653078891)",
+    "wget",
+    "make | build-essential | dpkg-dev",
+    "unzip",
+    "ca-certificates",
+    "debconf",
+    "po-debconf",
+    "debconf (>= 0.5) | debconf-2.0"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "postrm"
+   ],
+   "filename": "google-android-sources-30-installer-30+1743526702-1-1-x86_64.mind",
+   "sha256": "3114f1b0aec145036cdb58bb2215f0b02f914ff3f042b2f4c8e400cfc6f6734b",
+   "size": 18422,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/google-android-sources-30-installer-30%2B1743526702-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "google-android-sources-31-installer",
@@ -384396,17 +385060,35 @@
   },
   {
    "name": "kylin-process-manager",
-   "version": "4.0.0.0",
+   "version": "4.0.0.0-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Process manager for UKUI",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "kylin-process-manager-4.0.0.0-1-x86_64.mind",
-   "sha256": "46e05c9a289ac95f9c6a9cd04211cced68c09c27c756554ca57b2cb16e606862",
-   "size": 149218,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/kylin-process-manager-4.0.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "kylin-process-manager-daemon",
+    "xdg-utils",
+    "libc6 (>= 2.34)",
+    "libgcc-s1 (>= 3.0)",
+    "libglib2.0-0t64 (>= 2.28.0)",
+    "libkf5configcore5 (>= 4.97.0)",
+    "libkf5windowsystem5 (>= 5.35.0)",
+    "libkysdk-applications (>= 2.2.1.1)",
+    "libqt5core5t64 (>= 5.15.1)",
+    "libqt5dbus5t64 (>= 5.14.1)",
+    "libqt5gui5t64 (>= 5.0.2) | libqt5gui5-gles (>= 5.0.2)",
+    "libqt5widgets5t64 (>= 5.0.2)",
+    "libstdc++6 (>= 14)",
+    "libukui-log4qt1 (>= 1.0.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "kylin-process-manager-4.0.0.0-1.1-1-x86_64.mind",
+   "sha256": "b06cc2560c435e283d8f98439eff581afbfc1cbd36d95144209333ad8a329e91",
+   "size": 189265,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/kylin-process-manager-4.0.0.0-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "kylin-process-manager-daemon",
@@ -387761,17 +388443,23 @@
   },
   {
    "name": "lcmaps-plugins-basic-dummy",
-   "version": "1.7.1",
+   "version": "1.7.1-2+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Dummy LCMAPS plug-ins",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lcmaps-plugins-basic-dummy-1.7.1-1-x86_64.mind",
-   "sha256": "dc1880d40dfd9d97d12cc0d646f3754b614d86ffc8532e6a0c0217010420f36f",
-   "size": 9301,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/lcmaps-plugins-basic-dummy-1.7.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "libc6 (>= 2.4)",
+    "liblcmaps0 | liblcmaps0t64"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lcmaps-plugins-basic-dummy-1.7.1-2+b1-1-x86_64.mind",
+   "sha256": "0360195e7e9f8226814d9c7ecfe3353f6ab5a85ab4c69e8c283838897adbeeb8",
+   "size": 30949,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lcmaps-plugins-basic-dummy-1.7.1-2%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lcmaps-plugins-basic-ldap",
@@ -387918,17 +388606,23 @@
   },
   {
    "name": "lcmaps-plugins-voms",
-   "version": "1.7.1",
+   "version": "1.7.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "VOMS plugins for the LCMAPS authorization framework",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lcmaps-plugins-voms-1.7.1-1-x86_64.mind",
-   "sha256": "a1bee4441ab27c9d708fe6f07aac00b2a57bf976188f94c6079a98c58036255b",
-   "size": 46900,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/lcmaps-plugins-voms-1.7.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libc6 (>= 2.34)",
+    "liblcmaps0 (>= 1.5.0) | liblcmaps0t64 (>= 1.5.0)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lcmaps-plugins-voms-1.7.1-2-1-x86_64.mind",
+   "sha256": "d3306545d6df2c11bf29e5eaee371ec1f8baeb8e8e63cf7e38b1ec1d76b2f880",
+   "size": 71987,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lcmaps-plugins-voms-1.7.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lcov",
@@ -389246,22 +389940,22 @@
   },
   {
    "name": "lemonldap-ng-uwsgi-app",
-   "version": "2.21.2+ds-1+deb13u3",
+   "version": "2.21.2+ds-1+deb13u4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Lemonldap::NG uWSGI server",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "liblemonldap-ng-handler-perl (= 2.21.2+ds-1+deb13u3)"
+    "liblemonldap-ng-handler-perl (= 2.21.2+ds-1+deb13u4)"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "lemonldap-ng-uwsgi-app-2.21.2+ds-1+deb13u3-1-x86_64.mind",
-   "sha256": "718415b13cd8766acea4080b24a9e633ab09421c8d29b76157df6ff98527757f",
-   "size": 95465,
-   "chunk_tag": "v1.0-chunk-86",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-86/lemonldap-ng-uwsgi-app-2.21.2+ds-1+deb13u3-1-x86_64.mind"
+   "filename": "lemonldap-ng-uwsgi-app-2.21.2+ds-1+deb13u4-1-x86_64.mind",
+   "sha256": "0dd4f3861aaf8e8afa29d240d88d2dd559bebe607752d12ebd9dbad16e02be64",
+   "size": 93139,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lemonldap-ng-uwsgi-app-2.21.2%2Bds-1%2Bdeb13u4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lenovolegionlinux-dkms",
@@ -391998,17 +392692,24 @@
   },
   {
    "name": "lib32gfortran5-x32-cross",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Runtime library for GNU Fortran applications (32bit)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lib32gfortran5-x32-cross-14.2.0-1-x86_64.mind",
-   "sha256": "057ada7b449909039f600f8af4b9e076bc0d722db8e7de3e783b529a531105e5",
-   "size": 975905,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/lib32gfortran5-x32-cross-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "gcc-14-cross-base-ports (= 14.2.0-19cross1)",
+    "lib32gcc-s1-x32-cross (>= 4.4)",
+    "libc6-i386-x32-cross (>= 2.41)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lib32gfortran5-x32-cross-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "eb4d27aa26122df219d890377840e6c5a3b3e01b398adbf2dba5584fadfb4580",
+   "size": 963187,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lib32gfortran5-x32-cross-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lib32go-12-dev",
@@ -395110,17 +395811,24 @@
   },
   {
    "name": "lib32objc4-amd64-cross",
-   "version": "14.2.0",
+   "version": "14.2.0-19cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Runtime library for GNU Objective-C applications (32bit)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lib32objc4-amd64-cross-14.2.0-1-x86_64.mind",
-   "sha256": "291ed2089654c8e82fdcb9c8547891bf47160e343d10c308659df2f9444cf66f",
-   "size": 36757,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/lib32objc4-amd64-cross-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "gcc-14-cross-base (>= 14.2.0-19)",
+    "lib32gcc-s1-amd64-cross (>= 3.0)",
+    "libc6-i386-amd64-cross (>= 2.41)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lib32objc4-amd64-cross-14.2.0-19cross1-1-x86_64.mind",
+   "sha256": "03a34a4c7f3f15346eb8483a51ad267513f6c752dd464cc0f72322ff3ebd9d44",
+   "size": 44020,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lib32objc4-amd64-cross-14.2.0-19cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lib32objc4-mips64-cross",
@@ -395145,17 +395853,24 @@
   },
   {
    "name": "lib32objc4-mips64el-cross",
-   "version": "14.2.0",
+   "version": "14.2.0-13cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Runtime library for GNU Objective-C applications (32bit)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lib32objc4-mips64el-cross-14.2.0-1-x86_64.mind",
-   "sha256": "77a4c5f2637cb3e87e93f70edde36cafb8d3f9230c00cb71b8c0bf3b72d5e58d",
-   "size": 40948,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/lib32objc4-mips64el-cross-14.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "gcc-14-cross-base-mipsen (= 14.2.0-13cross1)",
+    "lib32gcc-s1-mips64el-cross (>= 3.0)",
+    "libc6-mips32-mips64el-cross (>= 2.40)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lib32objc4-mips64el-cross-14.2.0-13cross1-1-x86_64.mind",
+   "sha256": "137c6d9946044455f3d4f81a35ea8a4dba90b504b2a667a213afe021661193f4",
+   "size": 42201,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lib32objc4-mips64el-cross-14.2.0-13cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lib32objc4-mips64r6-cross",
@@ -399307,17 +400022,24 @@
   },
   {
    "name": "lib64gphobos4-x32-cross",
-   "version": "13.3.0",
+   "version": "13.3.0-16cross1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Phobos D standard library (runtime library)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "lib64gphobos4-x32-cross-13.3.0-1-x86_64.mind",
-   "sha256": "8caacf0199eefbc16725de5c5f7032cfc5532d04f5304fa454a882d1e2cec042",
-   "size": 2435874,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/lib64gphobos4-x32-cross-13.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "gcc-13-cross-base-ports (= 13.3.0-16cross1)",
+    "lib64gcc-s1-x32-cross",
+    "libc6 (>= 2.34)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "lib64gphobos4-x32-cross-13.3.0-16cross1-1-x86_64.mind",
+   "sha256": "a09398a1cbc7c84e48edc1e567b7ae0560a94e9baf1ab04b7c91bbfb960d978c",
+   "size": 2402793,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/lib64gphobos4-x32-cross-13.3.0-16cross1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "lib64gphobos5-i386-cross",
@@ -405618,17 +406340,22 @@
   },
   {
    "name": "libalgorithm-numerical-sample-perl",
-   "version": "2010011201",
+   "version": "2010011201-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Draw samples from a set",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libalgorithm-numerical-sample-perl-2010011201-1-x86_64.mind",
-   "sha256": "e9455ac7b828e69d0a4ec4abb73597ab019b382729dee55826ac4dc2613e869d",
-   "size": 8900,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/libalgorithm-numerical-sample-perl-2010011201-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libalgorithm-numerical-sample-perl-2010011201-2-1-x86_64.mind",
+   "sha256": "96de5c0f65877b8479f8bbde63d67111fb519f67ce55e308183595cfb9344904",
+   "size": 9252,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libalgorithm-numerical-sample-perl-2010011201-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libalgorithm-permute-perl",
@@ -408971,17 +409698,23 @@
   },
   {
    "name": "libanyevent-riperedis-perl",
-   "version": "0.48",
+   "version": "0.48-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Flexible non-blocking Redis client",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libanyevent-riperedis-perl-0.48-1-x86_64.mind",
-   "sha256": "7ad50cb77954eb593ede5207f21194060f575a3226f01edd4b0a53d537f1a431",
-   "size": 24477,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libanyevent-riperedis-perl-0.48-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "perl:any",
+    "libanyevent-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libanyevent-riperedis-perl-0.48-3-1-x86_64.mind",
+   "sha256": "a9f0124ae99c75168d0e3b2fba14c6a67180a9273a9d469baea7853026833320",
+   "size": 25220,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libanyevent-riperedis-perl-0.48-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libanyevent-serialize-perl",
@@ -418344,17 +419077,36 @@
   },
   {
    "name": "libatteanx-endpoint-perl",
-   "version": "0.002",
+   "version": "0.002-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "SPARQL 1.1 Protocol Endpoint",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libatteanx-endpoint-perl-0.002-1-x86_64.mind",
-   "sha256": "eb07c7d172df7aa6389e295c4ac068a496d91027e6bad7ab8458af67056ce69c",
-   "size": 27172,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libatteanx-endpoint-perl-0.002-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libattean-perl",
+    "libfile-sharedir-perl",
+    "libhtml-html5-writer-perl",
+    "libhttp-negotiate-perl",
+    "libjs-codemirror",
+    "libjson-perl",
+    "liblist-moreutils-perl",
+    "libmoo-perl",
+    "libmoox-log-any-perl",
+    "libnamespace-clean-perl",
+    "libplack-perl",
+    "libtrycatch-perl",
+    "libtype-tiny-perl",
+    "libxml-libxml-perl",
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libatteanx-endpoint-perl-0.002-6-1-x86_64.mind",
+   "sha256": "e6c9146f390d73020c606628156a98955aaa198f9febceb19e9617cc34149324",
+   "size": 28124,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libatteanx-endpoint-perl-0.002-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libatteanx-parser-jsonld-perl",
@@ -425265,17 +426017,26 @@
   },
   {
    "name": "libbiblio-citation-compare-perl",
-   "version": "0.57",
+   "version": "0.57-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl extension for performing fuzzy comparisons between bibliographic citations",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libbiblio-citation-compare-perl-0.57-1-x86_64.mind",
-   "sha256": "3d80fdd7d1e9eaa519610b291422f36d63e94a72fa16f14a0ab93b2d60711750",
-   "size": 10240,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/libbiblio-citation-compare-perl-0.57-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "perl:any",
+    "libhtml-parser-perl",
+    "libtext-levenshteinxs-perl",
+    "libtext-names-perl",
+    "libtext-roman-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libbiblio-citation-compare-perl-0.57-2-1-x86_64.mind",
+   "sha256": "9f9e06e8d457873b835cd6cd27cce6e4299f783e2b17859dbe05bd0dc8eeecf2",
+   "size": 10853,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libbiblio-citation-compare-perl-0.57-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libbiblio-citation-parser-perl",
@@ -452654,17 +453415,23 @@
   },
   {
    "name": "libchemistry-file-mdlmol-perl",
-   "version": "0.24",
+   "version": "0.24-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "MDL molfile/SDF (V2000) reader/writer",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libchemistry-file-mdlmol-perl-0.24-1-x86_64.mind",
-   "sha256": "a12ebcf538b648e73980fb4ad2f865813e0b31732538a02d23e96386c5e035f1",
-   "size": 12722,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libchemistry-file-mdlmol-perl-0.24-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libchemistry-mol-perl",
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libchemistry-file-mdlmol-perl-0.24-1-1-x86_64.mind",
+   "sha256": "fc7256b714958c38cb0bfb3608d8381ec04f324b391766bd54c3616bb278bb5b",
+   "size": 13725,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libchemistry-file-mdlmol-perl-0.24-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libchemistry-formula-perl",
@@ -455025,7 +455792,7 @@
   },
   {
    "name": "libclang-rt-22-dev-wasm64",
-   "version": "1:22.1.8-1~deb13u4",
+   "version": "1:22.1.8-1~deb13u5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Compiler-rt - wasm64 builtins",
@@ -455034,11 +455801,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libclang-rt-22-dev-wasm64-1.22.1.8-1.deb13u4-1-x86_64.mind",
-   "sha256": "9fb97de3e3c62a39e2f109950188f8def226ae5f06f34e267676bb8ce72510cf",
-   "size": 112326,
-   "chunk_tag": "v1.0-chunk-86",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-86/libclang-rt-22-dev-wasm64-1.22.1.8-1.deb13u4-1-x86_64.mind"
+   "filename": "libclang-rt-22-dev-wasm64-1.22.1.8-1.deb13u5-1-x86_64.mind",
+   "sha256": "1fe66b3c408d24ca227f885b2b397786e288a9e5b1078d9df7621e0c36ad064b",
+   "size": 108195,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libclang-rt-22-dev-wasm64-1.22.1.8-1.deb13u5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libclang-rt-22-dev-win",
@@ -456240,17 +457007,24 @@
   },
   {
    "name": "libclass-handle-perl",
-   "version": "1.07",
+   "version": "1.07-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "module to create objects which are handles to classes",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libclass-handle-perl-1.07-1-x86_64.mind",
-   "sha256": "871336598351a99db4a8ebcfc7f3e6246c033e077ee2d42e66ff154843d1ae43",
-   "size": 10805,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-04/libclass-handle-perl-1.07-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-04"
+   "dependencies": [
+    "perl:any",
+    "libclass-inspector-perl",
+    "libclass-isa-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libclass-handle-perl-1.07-5-1-x86_64.mind",
+   "sha256": "c069c4f47a9fcb8e977525338c25dcb4b84bfac096eadb1f4cb9a84849bbacce",
+   "size": 12362,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libclass-handle-perl-1.07-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libclass-inner-perl",
@@ -467310,17 +468084,25 @@
   },
   {
    "name": "libcoro-twiggy-perl",
-   "version": "0.03",
+   "version": "0.03-1.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Coro interface for Twiggy",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libcoro-twiggy-perl-0.03-1-x86_64.mind",
-   "sha256": "a7cdfe4c988b2ade6ae0dfa788e02096e47509b25d3c8487618c44a12868eedf",
-   "size": 5729,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libcoro-twiggy-perl-0.03-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "perl:any",
+    "libanyevent-perl",
+    "libcoro-perl",
+    "twiggy"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libcoro-twiggy-perl-0.03-1.1-1-x86_64.mind",
+   "sha256": "ef8226cb1f81feeb941c9a7e9df73b42325d95271ecc124b88d26bd26f22711e",
+   "size": 6012,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libcoro-twiggy-perl-0.03-1.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libcorona-perl",
@@ -476029,17 +476811,24 @@
   },
   {
    "name": "libdancer-session-memcached-perl",
-   "version": "0.2020",
+   "version": "0.2020-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Memcached-based session backend for Dancer",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libdancer-session-memcached-perl-0.2020-1-x86_64.mind",
-   "sha256": "9394644b705aa22dc5ea2acea14041936fa49945d9f26230a74585871fbd86bf",
-   "size": 6596,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libdancer-session-memcached-perl-0.2020-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "perl:any",
+    "libcache-memcached-perl",
+    "libdancer-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libdancer-session-memcached-perl-0.2020-3-1-x86_64.mind",
+   "sha256": "343cf9ca56d56671166c274bf69e3699ce40c66e8d40751e1e0eb38baee536cd",
+   "size": 7009,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libdancer-session-memcached-perl-0.2020-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libdancer2-perl",
@@ -478594,17 +479383,25 @@
   },
   {
    "name": "libdata-show-perl",
-   "version": "0.002004",
+   "version": "0.004001-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl module to dump data structures with name and point-of-origin",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libdata-show-perl-0.002004-1-x86_64.mind",
-   "sha256": "d8d5b4fd928a62e7f901fc6f1617bafadd2c30860d7ad59b5bb5c264e3a33da5",
-   "size": 10616,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libdata-show-perl-0.002004-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "perl:any",
+    "libdata-dump-perl",
+    "libppr-perl",
+    "libversion-perl"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libdata-show-perl-0.004001-1-1-x86_64.mind",
+   "sha256": "71b64c9b1d9d894ad3ed4fd0339ab2b251875c2de16870d153b4174d2dae13c6",
+   "size": 36694,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libdata-show-perl-0.004001-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libdata-showtable-perl",
@@ -479475,17 +480272,22 @@
   },
   {
    "name": "libdate-hijri-perl",
-   "version": "0.02",
+   "version": "0.02-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Perl module to convert Gregorian dates to Hijri and vice versa",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libdate-hijri-perl-0.02-1-x86_64.mind",
-   "sha256": "58251000e5d5794ad884602ad68a7695a693154b1ddc8a745d0b66b0a696b959",
-   "size": 7709,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libdate-hijri-perl-0.02-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libdate-hijri-perl-0.02-4-1-x86_64.mind",
+   "sha256": "1a455f6769ed4c3fdece24a8631ecc9f447e48e831731a449273747c3b6a13fc",
+   "size": 7953,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libdate-hijri-perl-0.02-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libdate-holidays-de-perl",
@@ -501356,22 +502158,22 @@
   },
   {
    "name": "libefisec-dev",
-   "version": "38-3.1+b1",
+   "version": "38-3.1+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Development headers for libefisec",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "libefisec1t64 (= 38-3.1+b1)"
+    "libefisec1t64 (= 38-3.1+deb13u1)"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libefisec-dev-38-3.1+b1-1-x86_64.mind",
-   "sha256": "3d01ad8ce19a5270aedec585d7820a99cc7b67370d449137f7e51738de103d68",
-   "size": 6896,
-   "chunk_tag": "v1.0-chunk-84",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-84/libefisec-dev-38-3.1+b1-1-x86_64.mind"
+   "filename": "libefisec-dev-38-3.1+deb13u1-1-x86_64.mind",
+   "sha256": "30cf9877a5ef8c7d2987b69d8e901a2f9b6a03d6a53d2f9bb62820695edbb047",
+   "size": 6503,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libefisec-dev-38-3.1%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libefisec1t64",
@@ -517534,17 +518336,22 @@
   },
   {
    "name": "libfilter-eof-perl",
-   "version": "0.04",
+   "version": "0.04-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "module to run a callback after a file has been compiled",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libfilter-eof-perl-0.04-1-x86_64.mind",
-   "sha256": "d0a550042a7db7b91548e25c0e027d0f6f4f6a4db7606fabbac247b8ea06eaf4",
-   "size": 6133,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libfilter-eof-perl-0.04-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "perl:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libfilter-eof-perl-0.04-5-1-x86_64.mind",
+   "sha256": "e51fad723851952c209cd49d3d5aa29701d0c3605d7be77b4415bf1f1d426390",
+   "size": 6479,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libfilter-eof-perl-0.04-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libfilter-perl",
@@ -525052,17 +525859,25 @@
   },
   {
    "name": "libfungw-perl1",
-   "version": "1.2.1",
+   "version": "1.2.1-3.1+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Scripting support for fungw: perl",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libfungw-perl1-1.2.1-1-x86_64.mind",
-   "sha256": "dfdfc94490470dbbdf47944ea213da132c494d6b5916ffbf87a5aea224d3a594",
-   "size": 12406,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libfungw-perl1-1.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libc6 (>= 2.34)",
+    "libperl5.40 (>= 5.40.0)",
+    "libfungw1 (>= 1.2.1-3.1)",
+    "libfungw1 (<< 1.2.1-3.1.1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libfungw-perl1-1.2.1-3.1+b2-1-x86_64.mind",
+   "sha256": "f5b26f55cb9cc5d2dcf0685ecbff3b249aa4b47eea507e05301148db60e38dc9",
+   "size": 14864,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libfungw-perl1-1.2.1-3.1%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libfungw-python3-1",
@@ -525088,17 +525903,25 @@
   },
   {
    "name": "libfungw-tcl1",
-   "version": "1.2.1",
+   "version": "1.2.1-3.1+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Scripting support for fungw: tcl",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libfungw-tcl1-1.2.1-1-x86_64.mind",
-   "sha256": "6e718691993d61d8f8f88bf93071e5b26f2a83735c4900e7826f8105a6309f4b",
-   "size": 8086,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libfungw-tcl1-1.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libc6 (>= 2.4)",
+    "libtcl8.6 (>= 8.6.0)",
+    "libfungw1 (>= 1.2.1-3.1)",
+    "libfungw1 (<< 1.2.1-3.1.1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libfungw-tcl1-1.2.1-3.1+b2-1-x86_64.mind",
+   "sha256": "301b3646374db6ccd2a35456f99a825d48c8e8b7861fd1fed82eb35bd12ddbdb",
+   "size": 10698,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libfungw-tcl1-1.2.1-3.1%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libfungw1",
@@ -525496,22 +526319,22 @@
   },
   {
    "name": "libfuzzer-22-dev",
-   "version": "1:22.1.8-1~deb13u4",
+   "version": "1:22.1.8-1~deb13u5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Library for coverage-guided fuzz testing",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "clang-22 (= 1:22.1.8-1~deb13u4)"
+    "clang-22 (= 1:22.1.8-1~deb13u5)"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libfuzzer-22-dev-1.22.1.8-1.deb13u4-1-x86_64.mind",
-   "sha256": "1f226e3e026e89513f694170120a69dbe52c5f7c513b43c268540ba2fb992ecc",
-   "size": 294059,
-   "chunk_tag": "v1.0-chunk-86",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-86/libfuzzer-22-dev-1.22.1.8-1.deb13u4-1-x86_64.mind"
+   "filename": "libfuzzer-22-dev-1.22.1.8-1.deb13u5-1-x86_64.mind",
+   "sha256": "f6ee28bfacac2efa31b4e2662fb2dc624a312510a17ea0a24b645d200befe229",
+   "size": 262164,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libfuzzer-22-dev-1.22.1.8-1.deb13u5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libfuzzy-dev",
@@ -557544,17 +558367,25 @@
   },
   {
    "name": "libghc-fgl-arbitrary-prof",
-   "version": "0.2.0.6",
+   "version": "0.2.0.6-4+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "QuickCheck support for fgl; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-fgl-arbitrary-prof-0.2.0.6-1-x86_64.mind",
-   "sha256": "d82d1efbfc75b123ad4bdf5c5ba0c2e1608d632bc5dd97d066f738c0de563e80",
-   "size": 91745,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libghc-fgl-arbitrary-prof-0.2.0.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-fgl-arbitrary-dev (= 0.2.0.6-4+b1)",
+    "libghc-fgl-prof-5.8.3.0-206fa",
+    "libghc-quickcheck-prof-2.14.3-955ee"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-fgl-arbitrary-prof-0.2.0.6-4+b1-1-x86_64.mind",
+   "sha256": "77a7b4ef947efb7c75c2607e4e521ead62cf7d50c46a406e32d2ff38e0cd3f0d",
+   "size": 95326,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-fgl-arbitrary-prof-0.2.0.6-4%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-fgl-dev",
@@ -564252,17 +565083,32 @@
   },
   {
    "name": "libghc-gtk2hs-buildtools-prof",
-   "version": "0.13.10.0",
+   "version": "0.13.11.0-1+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "gtk2hs-buildtools libraries; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-gtk2hs-buildtools-prof-0.13.10.0-1-x86_64.mind",
-   "sha256": "d872ef8ea837364aa6e2e906e1d86d9481271b3d9f6154b23c5546d92bde2e77",
-   "size": 1879516,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libghc-gtk2hs-buildtools-prof-0.13.10.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libghc-array-prof-0.5.6.0-65c23",
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-cabal-prof-3.10.3.0-8d809",
+    "libghc-containers-prof-0.6.7-7a228",
+    "libghc-directory-prof-1.3.8.5-98ebe",
+    "libghc-filepath-prof-1.4.300.1-f6cd4",
+    "libghc-gtk2hs-buildtools-dev (= 0.13.11.0-1+b1)",
+    "libghc-hashtables-prof-1.3.1-c6196",
+    "libghc-pretty-prof-1.1.3.6-8f6c9",
+    "libghc-process-prof-1.6.19.0-48ee2",
+    "libghc-random-prof-1.2.1.2-67d7d"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-gtk2hs-buildtools-prof-0.13.11.0-1+b1-1-x86_64.mind",
+   "sha256": "ca83769741da81e29e776993fb3244f220a2cd5a7794602622e19f236d131dfd",
+   "size": 1903803,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-gtk2hs-buildtools-prof-0.13.11.0-1%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-gtk3-dev",
@@ -566687,17 +567533,24 @@
   },
   {
    "name": "libghc-hex-prof",
-   "version": "0.2.0",
+   "version": "0.2.0-3+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "convert strings into hexadecimal and back; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-hex-prof-0.2.0-1-x86_64.mind",
-   "sha256": "57200b774b1aad82a122712c03471b5f0c4c5f734b57b9fcf6bc1e2594004d80",
-   "size": 14256,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libghc-hex-prof-0.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-bytestring-prof-0.11.5.3-7048d",
+    "libghc-hex-dev (= 0.2.0-3+b1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-hex-prof-0.2.0-3+b1-1-x86_64.mind",
+   "sha256": "841c467e248188e32247e59c55d172c3cc11a314731011063ee5e4fa119793ff",
+   "size": 14270,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-hex-prof-0.2.0-3%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-hexml-dev",
@@ -567018,17 +567871,25 @@
   },
   {
    "name": "libghc-hierarchical-clustering-prof",
-   "version": "0.4.7",
+   "version": "0.4.7-4+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "fast algorithms for single, average/UPGMA and complete linkage clustering; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-hierarchical-clustering-prof-0.4.7-1-x86_64.mind",
-   "sha256": "e949c001b8484e5a62a92e69594063b0db9605da6a7f89cd25fec045012b04be",
-   "size": 95615,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libghc-hierarchical-clustering-prof-0.4.7-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libghc-array-prof-0.5.6.0-65c23",
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-containers-prof-0.6.7-7a228",
+    "libghc-hierarchical-clustering-dev (= 0.4.7-4+b1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-hierarchical-clustering-prof-0.4.7-4+b1-1-x86_64.mind",
+   "sha256": "a4502bf684326ae1b3c35aafd7f0a92b9208200a74c15645e5968161b322b213",
+   "size": 95364,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-hierarchical-clustering-prof-0.4.7-4%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-hinotify-dev",
@@ -572261,17 +573122,40 @@
   },
   {
    "name": "libghc-http-reverse-proxy-prof",
-   "version": "0.6.0.1",
+   "version": "0.6.1.0-1+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "reverse-proxy HTTP requests, over raw sockets or with WAI; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-http-reverse-proxy-prof-0.6.0.1-1-x86_64.mind",
-   "sha256": "59541198493520dd129a894109136bc435dcee8d3b0af034c03c749c2a48d6f5",
-   "size": 110530,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libghc-http-reverse-proxy-prof-0.6.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-blaze-builder-prof-0.4.2.3-e841f",
+    "libghc-bytestring-prof-0.11.5.3-7048d",
+    "libghc-case-insensitive-prof-1.2.1.0-94a09",
+    "libghc-conduit-extra-prof-1.3.6-aaee5",
+    "libghc-conduit-prof-1.3.6-fff87",
+    "libghc-containers-prof-0.6.7-7a228",
+    "libghc-http-client-prof-0.7.17-4d7f0",
+    "libghc-http-reverse-proxy-dev (= 0.6.1.0-1+b1)",
+    "libghc-http-types-prof-0.12.4-1907e",
+    "libghc-network-prof-3.1.4.0-a0756",
+    "libghc-resourcet-prof-1.3.0-2d998",
+    "libghc-streaming-commons-prof-0.2.2.6-510f4",
+    "libghc-text-prof-2.0.2-5b954",
+    "libghc-transformers-prof-0.6.1.0-5335d",
+    "libghc-unliftio-prof-0.2.25.0-04764",
+    "libghc-wai-logger-prof-2.4.1-6e955",
+    "libghc-wai-prof-3.2.4-ed743",
+    "libghc-word8-prof-0.1.3-2625f"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-http-reverse-proxy-prof-0.6.1.0-1+b1-1-x86_64.mind",
+   "sha256": "fcbe836d38ffc6cf11d74d085a8aba8119c1662a22915229f44d7661e520ac0a",
+   "size": 121178,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-http-reverse-proxy-prof-0.6.1.0-1%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-http-streams-dev",
@@ -573062,17 +573946,27 @@
   },
   {
    "name": "libghc-hxt-tagsoup-prof",
-   "version": "9.1.4",
+   "version": "9.1.4-9+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "TagSoup parser for HXT; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-hxt-tagsoup-prof-9.1.4-1-x86_64.mind",
-   "sha256": "2fd3afe416b520d0305e8ef821f911da3874f693a6d3928f0b79b1fc5c0cbd16",
-   "size": 51274,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-21/libghc-hxt-tagsoup-prof-9.1.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-21"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-hxt-charproperties-prof-9.5.0.0-6d029",
+    "libghc-hxt-prof-9.3.1.22-afe4e",
+    "libghc-hxt-tagsoup-dev (= 9.1.4-9+b1)",
+    "libghc-hxt-unicode-prof-9.0.2.4-8f422",
+    "libghc-tagsoup-prof-0.14.8-96510"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-hxt-tagsoup-prof-9.1.4-9+b1-1-x86_64.mind",
+   "sha256": "acb01455b4bb08cd5a166eff16b1b0a1262cb369378fe3ae410d730d5f1b1147",
+   "size": 52653,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-hxt-tagsoup-prof-9.1.4-9%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-hxt-unicode-dev",
@@ -577398,17 +578292,24 @@
   },
   {
    "name": "libghc-language-c99-prof",
-   "version": "0.2.0",
+   "version": "0.2.0-3+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Impl. of C99 AST that strictly follows the standard; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-language-c99-prof-0.2.0-1-x86_64.mind",
-   "sha256": "8812b83636f04892630f0d522011ad95436aa393b7c763d6a6af2703d16ca935",
-   "size": 366769,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libghc-language-c99-prof-0.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-language-c99-dev (= 0.2.0-3+b1)",
+    "libghc-pretty-prof-1.1.3.6-8f6c9"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-language-c99-prof-0.2.0-3+b1-1-x86_64.mind",
+   "sha256": "8b214d7e51651b70ba2ecfe4efbaa5c191476d39d7bb13b3988dd7216f17cfdd",
+   "size": 380341,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-language-c99-prof-0.2.0-3%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-language-c99-simple-dev",
@@ -577520,17 +578421,25 @@
   },
   {
    "name": "libghc-language-c99-util-prof",
-   "version": "0.2.0",
+   "version": "0.2.0-3+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Utilities for language-c99.; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-language-c99-util-prof-0.2.0-1-x86_64.mind",
-   "sha256": "df7ef4c8d65d76510592e01d23c4ac97085789be4d5ed66f9ed44e68c899648a",
-   "size": 58272,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libghc-language-c99-util-prof-0.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-ieee754-prof-0.8.0-47e51",
+    "libghc-language-c99-prof-0.2.0-b4688",
+    "libghc-language-c99-util-dev (= 0.2.0-3+b1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-language-c99-util-prof-0.2.0-3+b1-1-x86_64.mind",
+   "sha256": "6a4bb9c0f8c6d25cbc9ea02c959cec332f3ab45e8d4845231ad9bcff7e94fab2",
+   "size": 63070,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-language-c99-util-prof-0.2.0-3%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-language-glsl-dev",
@@ -579039,17 +579948,33 @@
   },
   {
    "name": "libghc-log-domain-prof",
-   "version": "0.13.2",
+   "version": "0.13.2-3+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "log-domain arithmetic; profiling libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libghc-log-domain-prof-0.13.2-1-x86_64.mind",
-   "sha256": "58c5cb28253ea90bb046e79a9abc52acd91e876a5a53237d22c483dd01b344b7",
-   "size": 198457,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-05/libghc-log-domain-prof-0.13.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-05"
+   "dependencies": [
+    "libghc-base-prof-4.18.2.1-8e81e",
+    "libghc-binary-prof-0.8.9.1-8e26a",
+    "libghc-bytes-prof-0.17.3-a4e23",
+    "libghc-cereal-prof-0.5.8.3-7d511",
+    "libghc-comonad-prof-5.0.8-e1e0b",
+    "libghc-deepseq-prof-1.4.8.1-9013f",
+    "libghc-distributive-prof-0.6.2.1-d9a73",
+    "libghc-hashable-prof-1.4.4.0-fb202",
+    "libghc-log-domain-dev (= 0.13.2-3+b2)",
+    "libghc-semigroupoids-prof-6.0.1-b41bf",
+    "libghc-semigroups-prof-0.20-307a4",
+    "libghc-vector-prof-0.13.1.0-ca5d5"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libghc-log-domain-prof-0.13.2-3+b2-1-x86_64.mind",
+   "sha256": "dcf1c434ccd2a40a8e5823ea224d832b22aa2d148070a1161df17a6a90a80cdf",
+   "size": 189316,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libghc-log-domain-prof-0.13.2-3%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libghc-logging-facade-dev",
@@ -999200,26 +1000125,26 @@
   },
   {
    "name": "libunbound-dev",
-   "version": "1.26.2-0+deb13u1",
+   "version": "1.26.3-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "static library, header files, and docs for libunbound",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [
-    "libunbound8 (= 1.26.2-0+deb13u1)"
+    "libunbound8 (= 1.26.3-0+deb13u1)"
    ],
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libunbound-dev-1.26.2-0+deb13u1-1-x86_64.mind",
-   "sha256": "4b564135a9e954c4eb61bb45eda9b2ad5f72b6f1f8094d3aad3941289b6a58b1",
-   "size": 219036,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-62/libunbound-dev-1.26.2-0%2Bdeb13u1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-62"
+   "filename": "libunbound-dev-1.26.3-0+deb13u1-1-x86_64.mind",
+   "sha256": "419ba126814ad054ea1325ddec83a964428e8eba51338eb5361e26b06788cc9e",
+   "size": 218385,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libunbound-dev-1.26.3-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libunbound8",
-   "version": "1.26.2-0+deb13u1",
+   "version": "1.26.3-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "library implementing DNS resolution and validation",
@@ -999232,11 +1000157,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libunbound8-1.26.2-0+deb13u1-1-x86_64.mind",
-   "sha256": "e01dbc49d49d7fc3366069bf3ef4292d766e88b672d4b7b880e6fffc78a01be7",
+   "filename": "libunbound8-1.26.3-0+deb13u1-1-x86_64.mind",
+   "sha256": "170bf6cd106092b13ceb357a0a76d6181f84ca2eead47d2bbbb56aa4e3751ed3",
    "size": 778268,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-56/libunbound8-1.26.2-0%2Bdeb13u1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-56"
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libunbound8-1.26.3-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libuncommons-maths-java",
@@ -1378357,7 +1379282,7 @@
   },
   {
    "name": "python3-unbound",
-   "version": "1.26.2-0+deb13u1",
+   "version": "1.26.3-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "library implementing DNS resolution and validation (Python3 bindings)",
@@ -1378376,11 +1379301,11 @@
     "postinst",
     "prerm"
    ],
-   "filename": "python3-unbound-1.26.2-0+deb13u1-1-x86_64.mind",
-   "sha256": "7216264126d001f9a8683be7eac5a0d745036738ef9a1f0ccdc91af9e5053b50",
-   "size": 263201,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-88/python3-unbound-1.26.2-0%2Bdeb13u1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-88"
+   "filename": "python3-unbound-1.26.3-0+deb13u1-1-x86_64.mind",
+   "sha256": "cd377a37f55471d0e2d207f7c35f21932bd088115aabdd698f76d0f40c995d18",
+   "size": 264120,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-unbound-1.26.3-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-uncertainties",
@@ -1575711,7 +1576636,7 @@
   },
   {
    "name": "unbound",
-   "version": "1.26.2-0+deb13u1",
+   "version": "1.26.3-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "validating, recursive, caching DNS resolver",
@@ -1575736,15 +1576661,15 @@
     "prerm",
     "postrm"
    ],
-   "filename": "unbound-1.26.2-0+deb13u1-1-x86_64.mind",
-   "sha256": "3b89855b6d11353f73d1a37271f378873ed08b80e682ed57f232d5a711162069",
-   "size": 1430651,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-56/unbound-1.26.2-0%2Bdeb13u1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-56"
+   "filename": "unbound-1.26.3-0+deb13u1-1-x86_64.mind",
+   "sha256": "03846b56082819878d78109b194aca627a7dea40e8c6146cabdc14ffbf4aa87c",
+   "size": 1431740,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/unbound-1.26.3-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "unbound-anchor",
-   "version": "1.26.2-0+deb13u1",
+   "version": "1.26.3-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "utility to securely fetch the root DNS trust anchor",
@@ -1575758,15 +1576683,15 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "unbound-anchor-1.26.2-0+deb13u1-1-x86_64.mind",
-   "sha256": "2c109f32e00f76d0a09a48614651423e4890cd9f2ecbd9a4d2298cd7befe1532",
-   "size": 230919,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-56/unbound-anchor-1.26.2-0%2Bdeb13u1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-56"
+   "filename": "unbound-anchor-1.26.3-0+deb13u1-1-x86_64.mind",
+   "sha256": "8d7c1162d386a215e218153356a24dd748bdf32b4e19eb0671aa2f7fa533205c",
+   "size": 230565,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/unbound-anchor-1.26.3-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "unbound-host",
-   "version": "1.26.2-0+deb13u1",
+   "version": "1.26.3-0+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "reimplementation of the 'host' command",
@@ -1575779,11 +1576704,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "unbound-host-1.26.2-0+deb13u1-1-x86_64.mind",
-   "sha256": "f44f65da829994cf0dab9fcdab3aa9b9748285456537e4986474e203c11f1677",
-   "size": 257626,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-90/unbound-host-1.26.2-0%2Bdeb13u1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-90"
+   "filename": "unbound-host-1.26.3-0+deb13u1-1-x86_64.mind",
+   "sha256": "c983855fc320d9dd1eccde33972597d4fabe720a9d1032b4e904cb34eabee1ad",
+   "size": 258056,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/unbound-host-1.26.3-0%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "uncalled",
