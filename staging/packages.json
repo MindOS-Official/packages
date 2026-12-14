@@ -674414,7 +674414,7 @@
   },
   {
    "name": "libjcodings-java",
-   "version": "1.0.58-1",
+   "version": "1.0.58-1+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Java-based codings helper classes for Joni and JRuby",
@@ -674423,11 +674423,11 @@
    "origin": "debian/trixie",
    "format": 2,
    "maintscripts": [],
-   "filename": "libjcodings-java-1.0.58-1-1-x86_64.mind",
-   "sha256": "be003876755571251d0fb0a9d141c93991f86e4ddf43665ec71f663a7054fb23",
-   "size": 1546286,
-   "chunk_tag": "v1.0-chunk-47",
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-47/libjcodings-java-1.0.58-1-1-x86_64.mind"
+   "filename": "libjcodings-java-1.0.58-1+deb13u1-1-x86_64.mind",
+   "sha256": "f6505125973b829ac0eeab6e17fee163e223bf4e69cac186bb5df012e11bf7eb",
+   "size": 1508580,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libjcodings-java-1.0.58-1%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libjcommander-java",
@@ -1004404,17 +1004404,26 @@
   },
   {
    "name": "libusermetrics-tools",
-   "version": "1.3.2",
+   "version": "1.3.3-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "library for exporting anonymous metrics about users (cmdline tools)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "libusermetrics-tools-1.3.2-1-x86_64.mind",
-   "sha256": "b4f40af72596d56ee64708b63addf58ea3834b9a312431dca8c16c06cc376a3f",
-   "size": 8276,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-22/libusermetrics-tools-1.3.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-22"
+   "dependencies": [
+    "libusermetricsinput1 (= 1.3.3-2)",
+    "libc6 (>= 2.34)",
+    "libgcc-s1 (>= 3.0)",
+    "libqt5core5t64 (>= 5.15.1)",
+    "libstdc++6 (>= 5.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "libusermetrics-tools-1.3.3-2-1-x86_64.mind",
+   "sha256": "45efcee59e0e88971325da019473088b21c77666f5609ec7a47bdad20c279469",
+   "size": 24845,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/libusermetrics-tools-1.3.3-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "libusermetricsinput-dev",
@@ -1167675,7 +1167684,7 @@
   },
   {
    "name": "openvpn",
-   "version": "2.6.14-1+deb13u3",
+   "version": "2.6.14-1+deb13u4",
    "release": "1",
    "architecture": "x86_64",
    "description": "virtual private network daemon",
@@ -1167701,11 +1167710,11 @@
     "prerm",
     "postrm"
    ],
-   "filename": "openvpn-2.6.14-1+deb13u3-1-x86_64.mind",
-   "sha256": "c98399643ee4df9dee442009edf0905c5f2f449ed68e7335081ecbd52205d7cb",
-   "size": 778386,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-28/openvpn-2.6.14-1%2Bdeb13u3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-28"
+   "filename": "openvpn-2.6.14-1+deb13u4-1-x86_64.mind",
+   "sha256": "d50280f5edbda40f0d8504a5cb8d410b056420c012de16c95dc58d2288e6e990",
+   "size": 782321,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/openvpn-2.6.14-1%2Bdeb13u4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "openvpn-auth-ldap",
@@ -1274715,17 +1274724,27 @@
   },
   {
    "name": "python3-dar",
-   "version": "2.7.13",
+   "version": "2.7.17-1+b20",
    "release": "1",
    "architecture": "x86_64",
    "description": "Disk ARchive: Python bindings",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-dar-2.7.13-1-x86_64.mind",
-   "sha256": "8d3cfdc27c68ec47e5dbbe40a48e2ce58a265e1e66c65e5e933f3b42f31a051a",
-   "size": 404911,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-dar-2.7.13-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "libc6 (>= 2.34)",
+    "libdar64-6000t64 (>= 2.7.17)",
+    "libgcc-s1 (>= 3.0)",
+    "libstdc++6 (>= 14)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-dar-2.7.17-1+b20-1-x86_64.mind",
+   "sha256": "5243a1f577b257503bd7b4215da09fc96b4a7371b9e818c1770e2b1c60ec9e64",
+   "size": 452619,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-dar-2.7.17-1%2Bb20-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-dartpy",
@@ -1279081,31 +1279100,50 @@
   },
   {
    "name": "python3-django-dynamic-fixture",
-   "version": "4.0.1",
+   "version": "4.0.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "create dynamic model instances for testing purposes (Python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-django-dynamic-fixture-4.0.1-1-x86_64.mind",
-   "sha256": "0015e8e9bce42721ace28ebe665dc4970429722781357e646a459d770f5d5d89",
-   "size": 44442,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-django-dynamic-fixture-4.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-django",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-django-dynamic-fixture-4.0.1-1-1-x86_64.mind",
+   "sha256": "0dfb8a05da3e4344033ef4e583aaaf35d4063ef861851b460f371e322b8ac940",
+   "size": 45837,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-django-dynamic-fixture-4.0.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-django-dynamic-preferences",
-   "version": "1.16.0",
+   "version": "1.17.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Dynamic global and instance settings for your django project",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-django-dynamic-preferences-1.16.0-1-x86_64.mind",
-   "sha256": "208403a29bd656fb893593ad3514ba7540d5928533aad69e667b9d8c5491079d",
-   "size": 31752,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-django-dynamic-preferences-1.16.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-django",
+    "python3-persisting-theory",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-django-dynamic-preferences-1.17.0-1-1-x86_64.mind",
+   "sha256": "d49840b3088045004cb19ec2cb5c422f8203e8482de482cf66738966c2d931a1",
+   "size": 41646,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-django-dynamic-preferences-1.17.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-django-environ",
@@ -1279177,17 +1279215,27 @@
   },
   {
    "name": "python3-django-favicon-plus-reloaded",
-   "version": "1.1.3",
+   "version": "1.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Django app for uploading and managing favicons and more",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-django-favicon-plus-reloaded-1.1.3-1-x86_64.mind",
-   "sha256": "493e9e440e46285c81af7a6b4cd58f772373115ca5fdd57a27b89f281ff5809e",
-   "size": 7504,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-django-favicon-plus-reloaded-1.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-django (>= 3:4.2.0~)",
+    "python3-pil (>= 10.0.0~)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-django-favicon-plus-reloaded-1.2-1-1-x86_64.mind",
+   "sha256": "310f8f46c7f3963ae2f4e1cc2a6fc5fe6cc7be193be17ccfe1fe06b204bb8a4c",
+   "size": 8961,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-django-favicon-plus-reloaded-1.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-django-filters",
@@ -1281962,17 +1282010,27 @@
   },
   {
    "name": "python3-django-titofisto",
-   "version": "0.1.2.post1",
+   "version": "1.1.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Django Time-Token File Storage",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-django-titofisto-0.1.2.post1-1-x86_64.mind",
-   "sha256": "5eac360d095e4624951225e2c72fb62697a542364dea8e93b4bee42eea72960d",
-   "size": 6119,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-django-titofisto-0.1.2.post1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-django",
+    "python3-shortuuid",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-django-titofisto-1.1.0-1-1-x86_64.mind",
+   "sha256": "7b2decf216cb6ebaf44acde2223a291a7335a9794d395f049096afc9f9ca149d",
+   "size": 13643,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-django-titofisto-1.1.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-django-tree-queries",
@@ -1282814,17 +1282872,31 @@
   },
   {
    "name": "python3-dna-jellyfish",
-   "version": "2.3.1",
+   "version": "2.3.1-4+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "count k-mers in DNA sequences (Python bindings of jellyfish)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-dna-jellyfish-2.3.1-1-x86_64.mind",
-   "sha256": "974e9cb4751298c974d2427225e21cdc06c8913ee77d8a7455fdf048a5b1eb0f",
-   "size": 60550,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-dna-jellyfish-2.3.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.38)",
+    "libgcc-s1 (>= 3.0)",
+    "libjellyfish-2.0-2 (>= 2.3.1)",
+    "libstdc++6 (>= 13.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-dna-jellyfish-2.3.1-4+b1-1-x86_64.mind",
+   "sha256": "3428e49278d765d9f34466d61a2a6a45247723eaef6c19ea5b260f71c97eaaf3",
+   "size": 69619,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-dna-jellyfish-2.3.1-4%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-dnaio",
@@ -1284566,17 +1284638,25 @@
   },
   {
    "name": "python3-duo-client",
-   "version": "5.0.1",
+   "version": "5.5.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Interact with the Duo Auth, Admin, and Accounts APIs (Python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-duo-client-5.0.1-1-x86_64.mind",
-   "sha256": "8156c15b30c8e9307a462a2cdcf8173d2749d821b5dbf0765d4f7ea6d57896b8",
-   "size": 50500,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-duo-client-5.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-duo-client-5.5.0-1-1-x86_64.mind",
+   "sha256": "36875025e914a583427ab5841e2e60d09be39ddae61613cb52da39645c2f53e1",
+   "size": 71640,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-duo-client-5.5.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-dxchange",
@@ -1284733,17 +1284813,25 @@
   },
   {
    "name": "python3-easy-enum",
-   "version": "0.3.0",
+   "version": "0.3.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "User friendly implementation of Enum in Python",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-easy-enum-0.3.0-1-x86_64.mind",
-   "sha256": "198c6b775a2624916fbaf5c08820e5c7969d1d3ffa67001bd0e6c91c1451dd93",
-   "size": 2862,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-easy-enum-0.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-easy-enum-0.3.0-2-1-x86_64.mind",
+   "sha256": "d14dd92c864e3210e255d61858b949b711c27625d43531608c857a16422110df",
+   "size": 4009,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-easy-enum-0.3.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-easyansi",
@@ -1285170,17 +1285258,32 @@
   },
   {
    "name": "python3-edgegrid",
-   "version": "1.1.1",
+   "version": "1.3.1-4",
    "release": "1",
    "architecture": "x86_64",
-   "description": "Authentication handler for Akamai OPEN EdgeGrid Authentication scheme - Python 3",
+   "description": "OPEN client authentication protocol for python-requests - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-edgegrid-1.1.1-1-x86_64.mind",
-   "sha256": "c6736053b928c05879a2eb2a38e93035ddc72ef85deb986bb477ad767db8593f",
-   "size": 7235,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-edgegrid-1.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3-requests",
+    "python3-openssl",
+    "python3-ndg-httpsclient",
+    "python3-pyasn1",
+    "python3-requests-toolbelt",
+    "python3-urllib3",
+    "python3-cffi",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-edgegrid-1.3.1-4-1-x86_64.mind",
+   "sha256": "5cba52f5c194fb56fb4112a586262222a3e07723f474031c4441ab816bb05248",
+   "size": 13592,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-edgegrid-1.3.1-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-editables",
@@ -1286036,17 +1286139,20 @@
   },
   {
    "name": "python3-enlighten-examples",
-   "version": "1.11.2",
+   "version": "1.11.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "console progress bar module for Python3 (examples)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "python3-enlighten-examples-1.11.2-1-x86_64.mind",
-   "sha256": "e13558c4ae299aa0dd5be710a2887ae8bfd3343507b29b6aa6e2ef694c6d56b3",
-   "size": 13071,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-enlighten-examples-1.11.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-enlighten-examples-1.11.2-1-1-x86_64.mind",
+   "sha256": "3d31a7d8f1009f549d405470072c3a7e7be6775e010a849b1da5c50e07ac363f",
+   "size": 12994,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-enlighten-examples-1.11.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-enmerkar",
@@ -1286460,17 +1286566,25 @@
   },
   {
    "name": "python3-escapism",
-   "version": "1.0.1",
+   "version": "1.0.1-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple, generic API for escaping strings.",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-escapism-1.0.1-1-x86_64.mind",
-   "sha256": "b941c99b8572f775f82265bf53b521d8227fe78190460ba0126dbd842a9a5022",
-   "size": 4289,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-escapism-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-escapism-1.0.1-4-1-x86_64.mind",
+   "sha256": "526d79f687a6afb87baea3ed9b15f43dfc183ebd31cb8144e1faaaee835dccbd",
+   "size": 5446,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-escapism-1.0.1-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-escript",
@@ -1288348,17 +1288462,31 @@
   },
   {
    "name": "python3-fastdtw",
-   "version": "0.3.4",
+   "version": "0.3.4-4+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Dynamic Time Warping (DTW) algorithm with an O(N) complexity",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-fastdtw-0.3.4-1-x86_64.mind",
-   "sha256": "5d7d9c6a60b1417920de1a86f36a6a0a38184b2529b293d46eae829eefe0faa8",
-   "size": 106628,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-10/python3-fastdtw-0.3.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-10"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3-numpy",
+    "python3:any",
+    "libc6 (>= 2.29)",
+    "libgcc-s1 (>= 3.0)",
+    "libstdc++6 (>= 5.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-fastdtw-0.3.4-4+b1-1-x86_64.mind",
+   "sha256": "a09a8974dffb3c4b4a60ffbada52590efdee9ac2aea4278f0bf40ab0f40cd8f9",
+   "size": 116322,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-fastdtw-0.3.4-4%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-fasteners",
@@ -1289994,17 +1290122,34 @@
   },
   {
    "name": "python3-flanker",
-   "version": "0.9.14",
+   "version": "0.9.15-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python email address and Mime parsing library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-flanker-0.9.14-1-x86_64.mind",
-   "sha256": "f95e3300667c4ae317ca79d1418cc3121a6d26a57360179da211fe6f0ff91f24",
-   "size": 69391,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-flanker-0.9.14-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-attr",
+    "python3-chardet",
+    "python3-cryptography (>= 0.5)",
+    "python3-idna",
+    "python3-ply",
+    "python3-regex",
+    "python3-six",
+    "python3-tld",
+    "python3-webob",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-flanker-0.9.15-1-1-x86_64.mind",
+   "sha256": "25e541e9640c8b93274b404bc3d4302f80d6fa0c488e997b80b3e9f3febe8af7",
+   "size": 71962,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-flanker-0.9.15-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-flasgger",
@@ -1292050,17 +1292195,28 @@
   },
   {
    "name": "python3-freenom",
-   "version": "0.0.2",
+   "version": "0.0.2-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Unofficial Python implementation of Freenom API",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-freenom-0.0.2-1-x86_64.mind",
-   "sha256": "c4bcf856fdc53efddbb4208eef120ff9b46e0faa60211287784c4adb6573deff",
-   "size": 6045,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-freenom-0.0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-lxml",
+    "python3-requests",
+    "python3-retrying",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-freenom-0.0.2-2-1-x86_64.mind",
+   "sha256": "0471a0177b4382a84a19286af128adb99327a6e86c8e4755c63a798fb92d4de8",
+   "size": 7214,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-freenom-0.0.2-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-freenub",
@@ -1292203,17 +1292359,30 @@
   },
   {
    "name": "python3-freezerclient",
-   "version": "5.2.0",
+   "version": "6.0.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack backup restore and disaster recovery service - client files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-freezerclient-5.2.0-1-x86_64.mind",
-   "sha256": "7b87167130dd2b81c7bffc8a4f1852be874b8f3b86138732a4ac6ca9671245d2",
-   "size": 24808,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-freezerclient-5.2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-cliff",
+    "python3-keystoneauth1",
+    "python3-oslo.serialization",
+    "python3-oslo.utils",
+    "python3-pbr",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-freezerclient-6.0.0-3-1-x86_64.mind",
+   "sha256": "fa8254cafdf39684fa19e0e10726deb7cd8de4b1ab2efcff88fc8a59a6edeac9",
+   "size": 26509,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-freezerclient-6.0.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-friendly-traceback",
@@ -1292429,17 +1292598,25 @@
   },
   {
    "name": "python3-fsquota",
-   "version": "0.1.0",
+   "version": "0.1.0+dfsg1-5+b3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python filesystem quota module (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-fsquota-0.1.0-1-x86_64.mind",
-   "sha256": "80607416b57a33aa7aeffa9953a5e1ff7382f015363ec886ef5cd43a03280845",
-   "size": 27272,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-fsquota-0.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "libc6 (>= 2.33)",
+    "libtirpc3t64 (>= 1.0.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-fsquota-0.1.0+dfsg1-5+b3-1-x86_64.mind",
+   "sha256": "7daef34f0c5cb531d986cedba7602faf062d4d51041e309f748723ba07978257",
+   "size": 35581,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-fsquota-0.1.0%2Bdfsg1-5%2Bb3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-fsspec",
@@ -1293075,17 +1293252,26 @@
   },
   {
    "name": "python3-gau2grid",
-   "version": "2.0.7",
+   "version": "2.0.7-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Computing gaussians on a grid (Python 3 module)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-gau2grid-2.0.7-1-x86_64.mind",
-   "sha256": "7b5a664005974575709d913b3d389cdbfb6876c728fc32db281b1332c34017d2",
-   "size": 41384,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-gau2grid-2.0.7-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-numpy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-gau2grid-2.0.7-3-1-x86_64.mind",
+   "sha256": "436d5800653222cbd453b7f43b70e723258b8cf07c1f8e17923e074fec6c88a6",
+   "size": 42302,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-gau2grid-2.0.7-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-gavo",
@@ -1293504,17 +1293690,30 @@
   },
   {
    "name": "python3-geneagrapher-core",
-   "version": "0.1.3",
+   "version": "0.1.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "request and build graphs of records from the Math Genealogy Project",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-geneagrapher-core-0.1.3-1-x86_64.mind",
-   "sha256": "196eb1b96600b319e821a5eef23b7c3e9e160dade813c6423bf896fea449bc8c",
-   "size": 30084,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-geneagrapher-core-0.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-aiodns",
+    "python3-aiohttp",
+    "python3-bs4 (>= 4.11.1)",
+    "python3-bs4 (<< 5.0.0)",
+    "python3-typeshed",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-geneagrapher-core-0.1.3-1-1-x86_64.mind",
+   "sha256": "b1ec713c0c35b74065cab50e9e40331d1810b0d2185650e50dd9f242a15622b6",
+   "size": 32810,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-geneagrapher-core-0.1.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-geneimpacts",
@@ -1294166,17 +1294365,27 @@
   },
   {
    "name": "python3-gerritlib",
-   "version": "0.8.0",
+   "version": "0.11.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "client library for accessing Gerrit with Python3",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-gerritlib-0.8.0-1-x86_64.mind",
-   "sha256": "f6529970447cd69b2a635e80f503050a64c343cfab62b60e6d5a2d6623f69184",
-   "size": 7717,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-gerritlib-0.8.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-paramiko",
+    "python3-pbr",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-gerritlib-0.11.0-1-1-x86_64.mind",
+   "sha256": "ebe1483811ca2b4832af0bfb5623354dc6c018d08324716763bcff064ad805f9",
+   "size": 9950,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-gerritlib-0.11.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-ges-1.0",
@@ -1294381,31 +1294590,54 @@
   },
   {
    "name": "python3-gfal2",
-   "version": "1.12.2",
+   "version": "1.13.0-2+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python bindings for gfal2",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-gfal2-1.12.2-1-x86_64.mind",
-   "sha256": "b6269dc978e2c00508763b484b3498e7444eae8dde01d27b78a9b283689a483f",
-   "size": 158847,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-gfal2-1.12.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "libboost-python1.83.0 (>= 1.83.0)",
+    "libboost-python1.83.0-py313",
+    "libc6 (>= 2.32)",
+    "libgcc-s1 (>= 3.0)",
+    "libgfal-transfer2t64 (>= 2.23.1)",
+    "libgfal2-2t64 (>= 2.23.1)",
+    "libglib2.0-0t64 (>= 2.12.0)",
+    "libstdc++6 (>= 14)",
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-gfal2-1.13.0-2+b1-1-x86_64.mind",
+   "sha256": "749454441ffa74fe967516aa3a2f19cf721e59b722016ec09dd5b46c0bf777f9",
+   "size": 184810,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-gfal2-1.13.0-2%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-gfal2-util",
-   "version": "1.8.1",
+   "version": "1.9.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "GFAL2 clients for Python 3",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-gfal2-util-1.8.1-1-x86_64.mind",
-   "sha256": "41b20079ffce043aa1acba893ea8cc97034b5d2ca675cb7e17e42f3cf75f317e",
-   "size": 19433,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-gfal2-util-1.8.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-gfal2 (>= 1.13.0)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-gfal2-util-1.9.0-2-1-x86_64.mind",
+   "sha256": "b51b7c02bfd6b392deaff6b99eccb07e3cf41ed3fbe5f4822a1f30a6bafa7012",
+   "size": 20736,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-gfal2-util-1.9.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-gfapy",
@@ -1295229,17 +1295461,29 @@
   },
   {
    "name": "python3-glgrib-glfw",
-   "version": "1.0",
+   "version": "1.0-4+b3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Display GRIB2 fields using OpenGL (glgrib Python3 bindings)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-glgrib-glfw-1.0-1-x86_64.mind",
-   "sha256": "555a405badd99a20ff7777ec9e0775c93e1781405bc712b631b576cd4e25af94",
-   "size": 17080,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-glgrib-glfw-1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "libc6 (>= 2.14)",
+    "libgcc-s1 (>= 3.0)",
+    "libglgrib-glfw0 (>= 1.0)",
+    "libstdc++6 (>= 13.1)",
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "glgrib-shaders",
+    "glgrib-data"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-glgrib-glfw-1.0-4+b3-1-x86_64.mind",
+   "sha256": "381f7a7e97dcd0b67b8e018e59e99fda72c76e0253a7c83dc93a51d42421a65b",
+   "size": 17873,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-glgrib-glfw-1.0-4%2Bb3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-glob2",
@@ -1296380,17 +1296624,30 @@
   },
   {
    "name": "python3-gradientmodel",
-   "version": "0.0.2",
+   "version": "0.0.2-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Gradient Model",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-gradientmodel-0.0.2-1-x86_64.mind",
-   "sha256": "1e6569cff281fc633e2c892e3309ac3fd4f76d881db59a0a519513dd3c893d74",
-   "size": 789908,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-gradientmodel-0.0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "init-system-helpers (>= 1.56~)",
+    "python3-mpmath",
+    "python3-numpy",
+    "python3-scipy",
+    "python3:any",
+    "python3"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-gradientmodel-0.0.2-2-1-x86_64.mind",
+   "sha256": "4d764af0c10619b92ee9f24b64eec3389994972349ad3aa9163e23d7951fca11",
+   "size": 837329,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-gradientmodel-0.0.2-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-grammalecte",
@@ -1297881,17 +1298138,31 @@
   },
   {
    "name": "python3-halide",
-   "version": "17.0.1",
+   "version": "19.0.0-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "fast, portable computation on images and tensors -- Python3 bindings",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-halide-17.0.1-1-x86_64.mind",
-   "sha256": "5cd35dc652b043f0187b0863febc424578fee21687c495b01772247263bb5d95",
-   "size": 861325,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-halide-17.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "libhalide19-0 (= 19.0.0-6)",
+    "libc6 (>= 2.38)",
+    "libgcc-s1 (>= 3.0)",
+    "libstdc++6 (>= 13.1)",
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-halide-19.0.0-6-1-x86_64.mind",
+   "sha256": "64d5173fc6e4e1133a3d77b82d8ff23fb762ab0b75d5b7e50b85783d68c613d5",
+   "size": 1022949,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-halide-19.0.0-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-halide-doc",
@@ -1298132,17 +1298403,29 @@
   },
   {
    "name": "python3-harmonypy",
-   "version": "0.0.9",
+   "version": "0.0.9-3.1",
    "release": "1",
    "architecture": "x86_64",
    "description": "is a data integration algorithm",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-harmonypy-0.0.9-1-x86_64.mind",
-   "sha256": "6cdf78b8ad0a3cf4f7ccbea1e97a61a097f413a61e90d0df443f905599c13fe6",
-   "size": 9448,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-harmonypy-0.0.9-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-numpy",
+    "python3-pandas",
+    "python3-scipy",
+    "python3-sklearn",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-harmonypy-0.0.9-3.1-1-x86_64.mind",
+   "sha256": "7072cf0983b5de0191742b394b89ea96dae1ba34aa9a5cde82747526d9debe04",
+   "size": 12016,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-harmonypy-0.0.9-3.1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-harp",
@@ -1298965,17 +1299248,36 @@
   },
   {
    "name": "python3-heat-dashboard",
-   "version": "11.0.0",
+   "version": "13.0.0-1",
    "release": "1",
    "architecture": "x86_64",
-   "description": "OpenStack orchestration service - Python 3 dashboard plugin",
+   "description": "OpenStack orchestration service - dashboard plugin",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-heat-dashboard-11.0.0-1-x86_64.mind",
-   "sha256": "fb1aeca42989cfcf7478c9a2ba3c1dd085e493ea72fad0a2f2afb8196b437266",
-   "size": 837209,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-heat-dashboard-11.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "openstack-dashboard (>= 3:25.0.0)",
+    "python3-heatclient",
+    "python3-pbr",
+    "python3-xstatic-angular-uuid",
+    "python3-xstatic-angular-vis",
+    "python3-xstatic-filesaver",
+    "python3-xstatic-js-yaml",
+    "python3-xstatic-json2yaml",
+    "python3-django-horizon",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst",
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "python3-heat-dashboard-13.0.0-1-1-x86_64.mind",
+   "sha256": "960bba6b219cb9d8c3e4fa82f4961882a4a48d319f7930628e9d8bb3c6e87839",
+   "size": 958106,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-heat-dashboard-13.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-heatclient",
@@ -1299013,17 +1299315,25 @@
   },
   {
    "name": "python3-hexbytes",
-   "version": "0.3.0",
+   "version": "0.3.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python bytes subclass decodes hex (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-hexbytes-0.3.0-1-x86_64.mind",
-   "sha256": "9ad5d36a25e3e4fbd8ad5e9c634f1d1f0dadfc40927c3b2b2cae2dffd9c9bbb0",
-   "size": 6273,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-hexbytes-0.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-hexbytes-0.3.0-1-1-x86_64.mind",
+   "sha256": "e9c3dc0b468931033bb13963c17a2021523c7a40f576f361c07fe68149688de9",
+   "size": 7430,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-hexbytes-0.3.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-hfst",
@@ -1299102,17 +1299412,27 @@
   },
   {
    "name": "python3-hickle",
-   "version": "5.0.2",
+   "version": "5.0.3-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "HDF5 based version of pickle",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-hickle-5.0.2-1-x86_64.mind",
-   "sha256": "eb5df27d9978a2018861e8761feb84fe5e8531c8109901342093db364ee61eb6",
-   "size": 92353,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-hickle-5.0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-h5py (>= 2.10.0)",
+    "python3-numpy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-hickle-5.0.3-2-1-x86_64.mind",
+   "sha256": "a258ad95c6444eac7e3456dbdf5657ac33c808fb9a504648c4385350dd898950",
+   "size": 99242,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-hickle-5.0.3-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-hid",
@@ -1299991,17 +1300311,25 @@
   },
   {
    "name": "python3-http-relay",
-   "version": "2.1.3",
+   "version": "2.1.3-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python3 library for relaying HTTP requests from local host to a remote host",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-http-relay-2.1.3-1-x86_64.mind",
-   "sha256": "58065a15c36df1fb4fae617b6e01f0cf1a3a5491f0e99d8a34afd74e92d6d481",
-   "size": 10581,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-http-relay-2.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-http-relay-2.1.3-2-1-x86_64.mind",
+   "sha256": "d86c86703c97921887a4d94124af5f958cf53cb789aea207053d6a8dc0d0ca00",
+   "size": 11820,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-http-relay-2.1.3-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-httpbin",
@@ -1302946,17 +1303274,25 @@
   },
   {
    "name": "python3-ipfix",
-   "version": "0.9.7",
+   "version": "0.9.7-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "IPFIX implementation for Python 3",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-ipfix-0.9.7-1-x86_64.mind",
-   "sha256": "b8aebbc9323752c96ce162176c1151bbd75207aa81aa5444b97b43bc9b832401",
-   "size": 53671,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-ipfix-0.9.7-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-ipfix-0.9.7-4-1-x86_64.mind",
+   "sha256": "0917506fcb490f726a40b65647ec3743462356f6b8bb8bca4e3dadf72f9b12b5",
+   "size": 55485,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-ipfix-0.9.7-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-iptables",
@@ -1303231,17 +1303567,27 @@
   },
   {
    "name": "python3-ironic-inspector-client",
-   "version": "5.1.0",
+   "version": "5.3.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "client for Ironic Inspector - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-ironic-inspector-client-5.1.0-1-x86_64.mind",
-   "sha256": "2ab55ba2ad1748603965ca3032e9d8469841d3070e5065aa47f066525807ceff",
-   "size": 26970,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-11/python3-ironic-inspector-client-5.1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-11"
+   "dependencies": [
+    "python3-keystoneauth1",
+    "python3-osc-lib",
+    "python3-oslo.i18n",
+    "python3-oslo.utils",
+    "python3-pbr",
+    "python3-requests"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-ironic-inspector-client-5.3.0-4-1-x86_64.mind",
+   "sha256": "b3be12e31cb1a8db9ed029e48e2772702ccfd315bf68739c4b9c14ee8018376c",
+   "size": 2638,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-ironic-inspector-client-5.3.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-ironic-lib",
@@ -1306782,17 +1307128,25 @@
   },
   {
    "name": "python3-kgb",
-   "version": "7.1.1",
+   "version": "7.2-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Utilities for spying on function calls in Python unit tests",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-kgb-7.1.1-1-x86_64.mind",
-   "sha256": "77fd960c85690e4b854ec2e186c0731e4efa81a6c20bb2255ff9d6f9e52abf68",
-   "size": 65724,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-kgb-7.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-kgb-7.2-1-1-x86_64.mind",
+   "sha256": "5ef55fd156057f535c8872a73f3dbd704eec8bd41370416e45d7b42e46ed1e94",
+   "size": 67453,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-kgb-7.2-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-kineticstools",
@@ -1307234,17 +1307588,28 @@
   },
   {
    "name": "python3-kytos-sphinx-theme",
-   "version": "0.0.1",
+   "version": "0.0.1+dfsg-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Theme used by kytos with sphinx -- Python",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-kytos-sphinx-theme-0.0.1-1-x86_64.mind",
-   "sha256": "0f941ee71405b457a9e589e038e21a3d94fda65a82170d6fb27c463f64d88d13",
-   "size": 1638,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-kytos-sphinx-theme-0.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "kytos-sphinx-theme-common (= 0.0.1+dfsg-2)",
+    "python3-sphinx",
+    "python3-sphinx-autobuild",
+    "python3:any (>= 3.7~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-kytos-sphinx-theme-0.0.1+dfsg-2-1-x86_64.mind",
+   "sha256": "ba299f4b82e4fbf668bd8633893158e078507b22157bc9dcdf40a9993b55ce6f",
+   "size": 2780,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-kytos-sphinx-theme-0.0.1%2Bdfsg-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-l20n",
@@ -1309219,17 +1309584,29 @@
   },
   {
    "name": "python3-libkdumpfile",
-   "version": "0.5.4",
+   "version": "0.5.4-3+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python bindings for libkdumpfile",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-libkdumpfile-0.5.4-1-x86_64.mind",
-   "sha256": "81a9b4235205ddddf12a631c610e77b3a32e53dbabaa87542d28acefa4efd36a",
-   "size": 48912,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-libkdumpfile-0.5.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.14)",
+    "libkdumpfile10 (>= 0.5.4)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-libkdumpfile-0.5.4-3+b1-1-x86_64.mind",
+   "sha256": "a0c50cd9c4552d024570e6118ccbe5d084e479d68b58927e9d06a01c25887e40",
+   "size": 51123,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-libkdumpfile-0.5.4-3%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-libknot",
@@ -1311341,17 +1311718,40 @@
   },
   {
    "name": "python3-loki-ecmwf",
-   "version": "0.2.1",
+   "version": "0.3.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Source-to-source translation for Fortran",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-loki-ecmwf-0.2.1-1-x86_64.mind",
-   "sha256": "6ee038a3b0433a4aa19b0d1d429f38464679cb0456203f6e75a7c122edfec767",
-   "size": 293992,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-loki-ecmwf-0.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-click",
+    "python3-codetiming",
+    "python3-coloredlogs",
+    "python3-fparser",
+    "python3-graphviz",
+    "python3-junit.xml",
+    "python3-more-itertools",
+    "python3-networkx",
+    "python3-numpy",
+    "python3-pcpp",
+    "python3-pydantic",
+    "python3-pymbolic",
+    "python3-toml",
+    "python3-tqdm",
+    "python3-yaml",
+    "python3:any (>= 3.10~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-loki-ecmwf-0.3.1-1-1-x86_64.mind",
+   "sha256": "335440ebb09c26ee5de0b495b16cca2e271dff348eaeb7274a530ec02fb0ffca",
+   "size": 748874,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-loki-ecmwf-0.3.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-loki-ecmwf-doc",
@@ -1311376,17 +1311776,26 @@
   },
   {
    "name": "python3-loki-ecmwf-lint-rules",
-   "version": "0.2.1",
+   "version": "0.3.1-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Source-to-source translation for Fortran - Lint rules",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-loki-ecmwf-lint-rules-0.2.1-1-x86_64.mind",
-   "sha256": "a160af5c0012017008c0541b8e177ed741bbbe86f404fd82b3773d67107bf9cf",
-   "size": 12443,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-loki-ecmwf-lint-rules-0.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-loki-ecmwf",
+    "python3:any (>= 3.10~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-loki-ecmwf-lint-rules-0.3.1-1-1-x86_64.mind",
+   "sha256": "9dedb42fb7b0f5e4d574132c99c3349a38479604ee413334322fc04c97137918",
+   "size": 15012,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-loki-ecmwf-lint-rules-0.3.1-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-loki-ecmwf-transformations",
@@ -1311404,17 +1311813,28 @@
   },
   {
    "name": "python3-londiste",
-   "version": "3.12",
+   "version": "3.12-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Database replication for PostgreSQL based on PgQ",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-londiste-3.12-1-x86_64.mind",
-   "sha256": "a2e35fe9c9518c0171fe4a7b741db00111ff5556c741e994c847b992b0d0a6e2",
-   "size": 62949,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-londiste-3.12-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-pgq",
+    "python3-skytools (>= 3.7.0)",
+    "python3:any",
+    "python3-yaml"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-londiste-3.12-1-1-x86_64.mind",
+   "sha256": "e3ac5639366de3294d99159b39e2b4edbb4c5ca74241f649b8d127b81a08a9ef",
+   "size": 63697,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-londiste-3.12-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-loompy",
@@ -1311600,17 +1312020,28 @@
   },
   {
    "name": "python3-lti",
-   "version": "0.9.5",
+   "version": "0.9.5-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Learning Tools Interoperability implementation (Python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-lti-0.9.5-1-x86_64.mind",
-   "sha256": "ed5dd17e190fa1692f5d401e647ca6daa53e130a22ab2ea0bfcb601729ae31c0",
-   "size": 18513,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-lti-0.9.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-lxml",
+    "python3-oauthlib",
+    "python3-requests-oauthlib",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-lti-0.9.5-5-1-x86_64.mind",
+   "sha256": "81c1d17b963e9f5f2335abd9588e009f5a7adc5a3e0804b37e7ff8f603e6e740",
+   "size": 21130,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-lti-0.9.5-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-lttng",
@@ -1312546,17 +1312977,32 @@
   },
   {
    "name": "python3-magnum-ui",
-   "version": "14.0.0",
+   "version": "16.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack Magnum - dashboard plugin",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-magnum-ui-14.0.0-1-x86_64.mind",
-   "sha256": "d9f26234cb34b4bfbc3551869bee52228ca1e0359a2850fe7c6f5cadc359bd56",
-   "size": 100190,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-magnum-ui-14.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "openstack-dashboard",
+    "python3-heatclient",
+    "python3-magnumclient (>= 4.2.0)",
+    "python3-django-horizon",
+    "python3-pbr",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst",
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "python3-magnum-ui-16.0.0-1-1-x86_64.mind",
+   "sha256": "d399f5769c604032e9cab22b004f8cdc1e07aca8d1942ad23a73dce53dcece1a",
+   "size": 104441,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-magnum-ui-16.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-magnumclient",
@@ -1313490,17 +1313936,28 @@
   },
   {
    "name": "python3-marshmallow-dataclass",
-   "version": "8.5.14",
+   "version": "8.5.14-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Automatic generation of marshmallow schemas from dataclasses",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-marshmallow-dataclass-8.5.14-1-x86_64.mind",
-   "sha256": "6416f2440c361de237990787508e56f1346b35c033c4a96267b8bebd2451a2cb",
-   "size": 17150,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-marshmallow-dataclass-8.5.14-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-dataclasses | python3-supported-max (<< 3.6) | python3-supported-min (>= 3.7)",
+    "python3-marshmallow (>= 3.18.0)",
+    "python3-typing-inspect",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-marshmallow-dataclass-8.5.14-2-1-x86_64.mind",
+   "sha256": "12478f4953bfa8a2b9137eff9531d680cd8f2482f32b6a3ae5fb5438a86a2301",
+   "size": 22860,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-marshmallow-dataclass-8.5.14-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-marshmallow-doc",
@@ -1314695,17 +1315152,25 @@
   },
   {
    "name": "python3-memoize",
-   "version": "1.0.3",
+   "version": "1.0.3-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple Python cache and memoizing module (Python3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-memoize-1.0.3-1-x86_64.mind",
-   "sha256": "79ba6a18321ee4b2b229729bd1413ca95101c2a68375c54bd443610f2a91bc96",
-   "size": 7977,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-memoize-1.0.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-memoize-1.0.3-3-1-x86_64.mind",
+   "sha256": "ef4c30659152b3bc20c86d76345d8a932ef9bfe734158ab38dec26018c1bb96c",
+   "size": 9113,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-memoize-1.0.3-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-memoized-property",
@@ -1314955,17 +1315420,25 @@
   },
   {
    "name": "python3-mergedict",
-   "version": "1.0.0",
+   "version": "1.0.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python dict with a merge() method",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-mergedict-1.0.0-1-x86_64.mind",
-   "sha256": "26390dd800f7b5bdec6adf48070fd1b1de2acb22e7f5c5ad86d9761c0663f433",
-   "size": 4484,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-mergedict-1.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-mergedict-1.0.0-3-1-x86_64.mind",
+   "sha256": "135eae82307595ebb3e65e2a53de3ccc76c612492482ba888c18392880405a7d",
+   "size": 6058,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-mergedict-1.0.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-meshio",
@@ -1316803,17 +1317276,26 @@
   },
   {
    "name": "python3-monasca-statsd",
-   "version": "2.7.0",
+   "version": "2.7.0-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "monasca statsd client - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-monasca-statsd-2.7.0-1-x86_64.mind",
-   "sha256": "555d607fed8782b7a111b81bcff3fc2e1c6251b6973738b2bfb364c097b90e9f",
-   "size": 8301,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-monasca-statsd-2.7.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-six (>= 1.12.0)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-monasca-statsd-2.7.0-4-1-x86_64.mind",
+   "sha256": "0d681770b5588dfc6b7a4ecf56e9bb1cb0747b8f5005d2d95913f9fc80aa7d67",
+   "size": 9552,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-monasca-statsd-2.7.0-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-monascaclient",
@@ -1317118,17 +1317600,25 @@
   },
   {
    "name": "python3-morph",
-   "version": "0.1.3",
+   "version": "0.1.3-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "collection of routines to help identify and morph objects - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-morph-0.1.3-1-x86_64.mind",
-   "sha256": "ba1df3741c1c75c781644729d457999152286ad684cfe8662f155d6f2e8982c4",
-   "size": 10103,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-morph-0.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-morph-0.1.3-5-1-x86_64.mind",
+   "sha256": "289fdae9e8e364c66821ede3cc536ce3ead9f545536fcc28db7b7de859f91da5",
+   "size": 11506,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-morph-0.1.3-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-morris",
@@ -1317695,17 +1318185,26 @@
   },
   {
    "name": "python3-mpsolve",
-   "version": "3.2.1",
+   "version": "3.2.1-11",
    "release": "1",
    "architecture": "x86_64",
    "description": "Multiprecision polynomial solver (Python interface)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-mpsolve-3.2.1-1-x86_64.mind",
-   "sha256": "a168462ac41c40d0d8bc68d86412564778a5bdd6ca61c604506707cf6a448982",
-   "size": 5166,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-mpsolve-3.2.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "libmps3t64 (>= 3.2.1-11)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-mpsolve-3.2.1-11-1-x86_64.mind",
+   "sha256": "cddca103e7d803f643669e311196ee895edc5ad75efb9115bcfad96b1488f8a5",
+   "size": 10184,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-mpsolve-3.2.1-11-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-mpv",
@@ -1317819,17 +1318318,27 @@
   },
   {
    "name": "python3-mrgingham",
-   "version": "1.24",
+   "version": "1.26-1+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Chessboard finder for visual calibration routines",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-mrgingham-1.24-1-x86_64.mind",
-   "sha256": "2fba30c9d08d564b4e15d4b5c6f805b8d97df593f2980ccae830f6da49c3ccf3",
-   "size": 9827,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-mrgingham-1.24-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "libc6 (>= 2.38)",
+    "libgcc-s1 (>= 3.0)",
+    "libmrgingham2 (= 1.26-1+b1)",
+    "python3-numpy2-abi0 | python3-numpy-abi9",
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-mrgingham-1.26-1+b1-1-x86_64.mind",
+   "sha256": "6b646a8ca230a9cf037425fe22715e9b3b45c567696a1e33caea44390709615e",
+   "size": 11826,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-mrgingham-1.26-1%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-mrtparse",
@@ -1318853,17 +1319362,29 @@
   },
   {
    "name": "python3-mwoauth",
-   "version": "0.3.7",
+   "version": "0.4.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Generic MediaWiki OAuth handshake helper.",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-mwoauth-0.3.7-1-x86_64.mind",
-   "sha256": "818fbc28eb2045a5476ff77a4627c6b398ee9a6488d7fdeff3cb1f0a0ad8273f",
-   "size": 10755,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-mwoauth-0.3.7-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "dependencies": [
+    "python3-jwt",
+    "python3-oauthlib",
+    "python3-requests",
+    "python3-requests-oauthlib",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-mwoauth-0.4.0-1-1-x86_64.mind",
+   "sha256": "a131f7172f06982d8eb379b2a0b4269d2865e3dee023d01d10ed12eab7533067",
+   "size": 12081,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-mwoauth-0.4.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-mwparserfromhell",
@@ -1319309,17 +1319830,20 @@
   },
   {
    "name": "python3-nanoget-examples",
-   "version": "1.19.3",
+   "version": "1.19.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "example data for python3-nanoget (dealing with Oxford Nanopore data)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
    "dependencies": [],
-   "filename": "python3-nanoget-examples-1.19.3-1-x86_64.mind",
-   "sha256": "04dfaea3acce1b579d8d0c5a0dd98112e45ef881e5b72f40b1e04c229804f7ab",
-   "size": 26192061,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-12/python3-nanoget-examples-1.19.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-12"
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-nanoget-examples-1.19.3-1-1-x86_64.mind",
+   "sha256": "923f3ce6c6050d097025321b8ecab2e83993866ab33f71e8a3b5db74db229fe6",
+   "size": 26193155,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-nanoget-examples-1.19.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-nanomath",
@@ -1320421,17 +1320945,31 @@
   },
   {
    "name": "python3-networking-l2gw",
-   "version": "1:20.0.0",
+   "version": "1:21.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack virtual network service - L2 gateway extension",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-networking-l2gw-1:20.0.0-1-x86_64.mind",
-   "sha256": "01b637501d96ab71e2d5b9ef6877a456e66dbb209fdba10ab224cf1f4de6ef26",
-   "size": 109728,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/python3-networking-l2gw-1.20.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "python3-neutron (>= 2:26.0.0~)",
+    "python3-neutron-lib (>= 2.0.0)",
+    "python3-neutronclient",
+    "python3-ovsdbapp (>= 0.17.0)",
+    "python3-pbr",
+    "python3-psycopg2 (>= 2.8.5)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-networking-l2gw-1.21.0.0-1-1-x86_64.mind",
+   "sha256": "b65727eb4660c472621cc67630219eeeaea8706516d54940dd2e38ddefe1a89c",
+   "size": 113778,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-networking-l2gw-1.21.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-networking-mlnx",
@@ -1320738,17 +1321276,44 @@
   },
   {
    "name": "python3-neutron-vpnaas",
-   "version": "2:24.0.1",
+   "version": "2:26.0.0-1",
    "release": "1",
    "architecture": "x86_64",
-   "description": "VPN-as-a-Service driver for OpenStack Neutron",
+   "description": "OpenStack virtual network service - Python library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-neutron-vpnaas-2:24.0.1-1-x86_64.mind",
-   "sha256": "0e150c992c93acf41ae3a60ed1624de33d20961604b3d172c00d6271e8160001",
-   "size": 128315,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/python3-neutron-vpnaas-2.24.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "alembic",
+    "python3-jinja2",
+    "python3-netaddr",
+    "python3-neutron (>= 2:26.0.0~)",
+    "python3-neutron-lib (>= 3.18.2)",
+    "python3-oslo.concurrency",
+    "python3-oslo.config",
+    "python3-oslo.db",
+    "python3-oslo.log",
+    "python3-oslo.messaging",
+    "python3-oslo.reports",
+    "python3-oslo.serialization",
+    "python3-oslo.service",
+    "python3-oslo.utils",
+    "python3-pbr",
+    "python3-sqlalchemy (>= 1.3.0)",
+    "strongswan",
+    "python3-alembic",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "python3-neutron-vpnaas-2.26.0.0-1-1-x86_64.mind",
+   "sha256": "4f4986cf5e34bb702dd88734da5aacb3b7bbc96202b08916bc61901cb4a25a95",
+   "size": 148970,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-neutron-vpnaas-2.26.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-neutron-vpnaas-dashboard",
@@ -1321511,17 +1322076,23 @@
   },
   {
    "name": "python3-nopie",
-   "version": "3.12.3",
+   "version": "3.13.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python interpreter linked without PIE (default python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-nopie-3.12.3-1-x86_64.mind",
-   "sha256": "d681fc9ea6a10c4e9ab219cb6ec30683bb4a1db974e9a6d897a661f7abc5eee7",
-   "size": 619,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-nopie-3.12.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3 (= 3.13.5-1)",
+    "python3.13-nopie (>= 3.13.5-1~)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-nopie-3.13.5-1-1-x86_64.mind",
+   "sha256": "eeab1bec4bbf2a72ca0191946ec7c393893b932a248ee28ff1f3520cbf0cf1ab",
+   "size": 666,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-nopie-3.13.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-nordugrid-arc",
@@ -1322990,17 +1323561,25 @@
   },
   {
    "name": "python3-obsub",
-   "version": "0.2",
+   "version": "0.2.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python 3.x module that implements the observer pattern via a decorator",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-obsub-0.2-1-x86_64.mind",
-   "sha256": "25b91bfa73c70d63a087ac4c8a98cb8864b93e2f76a44e85ab69925595a4bf85",
-   "size": 7709,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-obsub-0.2-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-obsub-0.2.1-2-1-x86_64.mind",
+   "sha256": "8400c9ebf1e587572aae92bc9d3f0c4425e614401c8aabffecd967e9547ee227",
+   "size": 9673,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-obsub-0.2.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-ocspbuilder",
@@ -1323054,17 +1323633,75 @@
   },
   {
    "name": "python3-octavia",
-   "version": "1:14.0.0",
+   "version": "16.0.0-2+deb13u1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack Load Balancer as a Service - Python libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-octavia-1:14.0.0-1-x86_64.mind",
-   "sha256": "3b82b89bd1bdff0085f20770f088abf288ad4be4333d5e15cb68b7eb5bc6ce84",
-   "size": 813925,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/python3-octavia-1.14.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "alembic",
+    "python3-barbicanclient",
+    "python3-castellan",
+    "python3-cinderclient",
+    "python3-cotyledon",
+    "python3-cryptography (>= 38.0.0)",
+    "python3-dateutil",
+    "python3-distro",
+    "python3-flask",
+    "python3-futurist",
+    "python3-glanceclient",
+    "python3-gunicorn",
+    "python3-jinja2",
+    "python3-jsonschema",
+    "python3-keystoneauth1",
+    "python3-keystonemiddleware",
+    "python3-novaclient",
+    "python3-octavia-lib (>= 3.8.0)",
+    "python3-openstacksdk (>= 0.103.0)",
+    "python3-oslo.config",
+    "python3-oslo.context",
+    "python3-oslo.db",
+    "python3-oslo.i18n",
+    "python3-oslo.log",
+    "python3-oslo.messaging (>= 14.1.0)",
+    "python3-oslo.middleware",
+    "python3-oslo.policy",
+    "python3-oslo.reports",
+    "python3-oslo.serialization",
+    "python3-oslo.upgradecheck",
+    "python3-oslo.utils",
+    "python3-pecan",
+    "python3-psutil",
+    "python3-pyasn1",
+    "python3-pyasn1-modules",
+    "python3-pyroute2",
+    "python3-requests",
+    "python3-rfc3986",
+    "python3-setproctitle",
+    "python3-sqlalchemy (>= 1.2.19)",
+    "python3-sqlalchemy-utils",
+    "python3-stevedore",
+    "python3-taskflow (>= 5.9.0)",
+    "python3-tenacity",
+    "python3-webob",
+    "python3-wsme",
+    "python3-yaml",
+    "python3-alembic",
+    "python3-pbr",
+    "python3-werkzeug",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-octavia-16.0.0-2+deb13u1-1-x86_64.mind",
+   "sha256": "1d0b9a4fd326f00714478dca56d2c5edf2db210f867a6e591c7751236960d860",
+   "size": 827637,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-octavia-16.0.0-2%2Bdeb13u1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-octavia-dashboard",
@@ -1323082,17 +1323719,29 @@
   },
   {
    "name": "python3-octavia-lib",
-   "version": "3.5.0",
+   "version": "3.8.0-2",
    "release": "1",
    "architecture": "x86_64",
-   "description": "Library to support Octavia provider drivers",
+   "description": "library to support Octavia provider drivers - Python 3.x",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-octavia-lib-3.5.0-1-x86_64.mind",
-   "sha256": "e54e268fea7aecb020169a6b0b86e7ad52579f4c9500a8bf64a4ae8add65744b",
-   "size": 26771,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-octavia-lib-3.5.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-oslo.i18n",
+    "python3-oslo.serialization",
+    "python3-pbr",
+    "python3-tenacity",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-octavia-lib-3.8.0-2-1-x86_64.mind",
+   "sha256": "986f6d394cbd3987a54f45b418378442353adfb905beb8311ff25d69df5d1a6b",
+   "size": 28829,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-octavia-lib-3.8.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-octaviaclient",
@@ -1323398,17 +1324047,23 @@
   },
   {
    "name": "python3-okasha-examples",
-   "version": "0.3.0",
+   "version": "0.3.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "trivial WSGI web framework for Python (examples)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-okasha-examples-0.3.0-1-x86_64.mind",
-   "sha256": "40c191899f2a2b9be7829db7ad8479592a3b3c4f128899aa84a36b812b05516d",
-   "size": 134441,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-okasha-examples-0.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-okasha (= 0.3.0-2)",
+    "libjs-jquery"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-okasha-examples-0.3.0-2-1-x86_64.mind",
+   "sha256": "66032ce3c8370af0224de726a87797fbd04ff1f17416dbc4793e0367b14d87c9",
+   "size": 168200,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-okasha-examples-0.3.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-oldmemo",
@@ -1327263,17 +1327918,40 @@
   },
   {
    "name": "python3-ovn-bgp-agent",
-   "version": "2.0.1",
+   "version": "4.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack virtual network service - OVN BGP agent library",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-ovn-bgp-agent-2.0.1-1-x86_64.mind",
-   "sha256": "2abda23a1871839cdc291c80712d68360d14479f748642109b5b94e9875ee870",
-   "size": 136714,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-ovn-bgp-agent-2.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-jinja2",
+    "python3-netaddr",
+    "python3-neutron-lib",
+    "python3-openvswitch",
+    "python3-oslo.concurrency",
+    "python3-oslo.config",
+    "python3-oslo.log",
+    "python3-oslo.privsep",
+    "python3-oslo.rootwrap",
+    "python3-oslo.service",
+    "python3-ovsdbapp (>= 2.10.0)",
+    "python3-pbr",
+    "python3-pyroute2 (>= 0.6.4)",
+    "python3-stevedore",
+    "python3-tenacity",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-ovn-bgp-agent-4.0.0-1-1-x86_64.mind",
+   "sha256": "2ddd7941bfd9e8cdef543fdd1be9fc39c0fa8227f134256ea04dde0e33c736e2",
+   "size": 167491,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-ovn-bgp-agent-4.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-ovn-octavia-provider",
@@ -1327415,17 +1328093,25 @@
   },
   {
    "name": "python3-package-smoke-test",
-   "version": "1.0",
+   "version": "1.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "simple import test for Python packages — Python 3",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-package-smoke-test-1.0-1-x86_64.mind",
-   "sha256": "1e0fdeaaa9c7bcaf27439628a192733dfa668e27a635b52b19ea0c0fbdbba9af",
-   "size": 4733,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-package-smoke-test-1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-package-smoke-test-1.0-3-1-x86_64.mind",
+   "sha256": "8d3109a4b7b42d38eb73c55d796676d0f84247d9493bb3d6f36970e458ca9fad",
+   "size": 5942,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-package-smoke-test-1.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-packageurl",
@@ -1330243,17 +1330929,25 @@
   },
   {
    "name": "python3-persisting-theory",
-   "version": "1.0",
+   "version": "1.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python utility designed to automate data discovering inside of packages",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-persisting-theory-1.0-1-x86_64.mind",
-   "sha256": "7ad9a57bdf2a074e307925f0950f0302138683e064930373fbbd0dd12accb491",
-   "size": 10685,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-persisting-theory-1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-persisting-theory-1.0-3-1-x86_64.mind",
+   "sha256": "82211500230230d18553de4e91e7a83ca28fee965d3692ed953839596241f0fa",
+   "size": 12317,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-persisting-theory-1.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-petl",
@@ -1332084,17 +1332778,30 @@
   },
   {
    "name": "python3-plfit",
-   "version": "0.9.4",
+   "version": "0.9.6+ds-2+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "fitting power-law distributions to empirical data -- Python",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-plfit-0.9.4-1-x86_64.mind",
-   "sha256": "b645feb1f053c10068c142207b64c4d9928edea2654f2904130f843866ebe377",
-   "size": 27506,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-plfit-0.9.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.14)",
+    "libplfit0 (>= 0.8.2)",
+    "libpython3.13 (>= 3.13.0~rc3)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-plfit-0.9.6+ds-2+b1-1-x86_64.mind",
+   "sha256": "87c47d89602b706826814f3b44f34e52098d877be3e5ac5dd206fed3522043f0",
+   "size": 31090,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-plfit-0.9.6%2Bds-2%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-plist",
@@ -1333625,17 +1334332,25 @@
   },
   {
    "name": "python3-prefixdate",
-   "version": "0.4.1",
+   "version": "0.4.1-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Prefix date parser",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-prefixdate-0.4.1-1-x86_64.mind",
-   "sha256": "090b7e1d6c13c6eb77ece51833fc91c77050becd81e71d41d9c978abb61d2154",
-   "size": 6566,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-prefixdate-0.4.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-prefixdate-0.4.1-2-1-x86_64.mind",
+   "sha256": "1f10e97fa2fc90ad1e80a775de65189200a0c32c74bb2dd2e5f8f238b99553dd",
+   "size": 7646,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-prefixdate-0.4.1-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-prefixed",
@@ -1333713,17 +1334428,25 @@
   },
   {
    "name": "python3-presets",
-   "version": "0.1.3",
+   "version": "1.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python module to handle default parameters of functions",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-presets-0.1.3-1-x86_64.mind",
-   "sha256": "86cc9afaa8deeb4b30a17c13eae3b1688692a15cf744f440ae588e26e74696bb",
-   "size": 5324,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-presets-0.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-presets-1.0.0-1-1-x86_64.mind",
+   "sha256": "d4e261a0f03c5b16291053c39526395eacb60f472413152c87498c80626cbe20",
+   "size": 7055,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-presets-1.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-preshed",
@@ -1334047,31 +1334770,50 @@
   },
   {
    "name": "python3-procset",
-   "version": "1.0",
+   "version": "1.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Pure Python implementation of the interval set data structure",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-procset-1.0-1-x86_64.mind",
-   "sha256": "5550d728c90a9ff1f08858d1d72a5a2aa7988fa2b869831712ed46d077d7044e",
-   "size": 8479,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-procset-1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-procset-1.0-2-1-x86_64.mind",
+   "sha256": "a4faa668e60c1034b1ec321c25ecd879e412d9b943352e0cbed98a335f24695d",
+   "size": 12053,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-procset-1.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-prodigy",
-   "version": "2.1.5",
+   "version": "2.2.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Protein Binding Affinity Prediction (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-prodigy-2.1.5-1-x86_64.mind",
-   "sha256": "a70917af6d7c3849684039391dd06af6da16639b20d3ae005a20bbcaaf43392e",
-   "size": 16178,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-13/python3-prodigy-2.1.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-13"
+   "dependencies": [
+    "python3-biopython",
+    "python3-freesasa",
+    "python3-numpy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-prodigy-2.2.5-1-1-x86_64.mind",
+   "sha256": "f8a5b0ea6160c6ce1108671e1da76c2c1b19a4ba43a01ec042799be3e8e3175e",
+   "size": 17303,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-prodigy-2.2.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-progettihwsw",
@@ -1340913,17 +1341655,30 @@
   },
   {
    "name": "python3-pykube-ng",
-   "version": "22.9.0",
+   "version": "22.9.0-2",
    "release": "1",
    "architecture": "x86_64",
    "description": "client library for Kubernetes",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pykube-ng-22.9.0-1-x86_64.mind",
-   "sha256": "fc1de9b565d427cf798b34f923a497bbe615d7bb188fc44dea4f8b3f890a4e19",
-   "size": 18493,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pykube-ng-22.9.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-google-auth",
+    "python3-requests",
+    "python3-requests-oauthlib",
+    "python3-urllib3",
+    "python3-yaml",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pykube-ng-22.9.0-2-1-x86_64.mind",
+   "sha256": "ad1d079880cee5bb598db4f3b933858f7283376c04dafa0ad5cee7b8e213f2ce",
+   "size": 21463,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-pykube-ng-22.9.0-2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-pykulersky",
@@ -1342920,17 +1343675,31 @@
   },
   {
    "name": "python3-pynormaliz",
-   "version": "2.19",
+   "version": "2.21+ds-1+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python bindings for LibNormaliz",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pynormaliz-2.19-1-x86_64.mind",
-   "sha256": "ea1465777b6893f70923d3afdd4bb46e78d83f805ed7d7050dfbbc8917e9d55f",
-   "size": 132958,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pynormaliz-2.19-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.14)",
+    "libgcc-s1 (>= 3.0)",
+    "libnormaliz3 (>= 3.10.4+ds)",
+    "libstdc++6 (>= 13.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pynormaliz-2.21+ds-1+b2-1-x86_64.mind",
+   "sha256": "812ef9bf06860d516420dc1f3e89f50816614d06897291c853fe5f085e469ea1",
+   "size": 140285,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-pynormaliz-2.21%2Bds-1%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-pynput",
@@ -1343318,17 +1344087,32 @@
   },
   {
    "name": "python3-pyodc",
-   "version": "1.1.4",
+   "version": "1.6.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python interface to `odc` for encoding/decoding ODB-2 files",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyodc-1.1.4-1-x86_64.mind",
-   "sha256": "bab15bcb3368aee2282ac106a9ab4d08d4239792a5c99356a310b22cf35415c8",
-   "size": 20843,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyodc-1.1.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-cffi-backend-api-min (<= 9729)",
+    "python3-cffi-backend-api-max (>= 9729)",
+    "python3-findlibs",
+    "python3-packaging",
+    "python3-pandas",
+    "python3:any",
+    "libodc-0d",
+    "python3-cffi"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyodc-1.6.0-1-1-x86_64.mind",
+   "sha256": "31076728e6b2a4b4d3c51545c9fa0cb11000bb976316aaf4e18609611bdb85ce",
+   "size": 28233,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-pyodc-1.6.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-pyodc-docs",
@@ -1346236,17 +1347020,27 @@
   },
   {
    "name": "python3-pyrgg",
-   "version": "1.4",
+   "version": "1.6-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python Random Graph Generator",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyrgg-1.4-1-x86_64.mind",
-   "sha256": "0884ffba39f01893be73ba073ce73b95e855f8ae67b03f1530f4164e3bad829c",
-   "size": 35601,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyrgg-1.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-art",
+    "python3-yaml",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyrgg-1.6-1-1-x86_64.mind",
+   "sha256": "0b1cce6c504e638964045cb26958040e1a2effcd7e5fe1e1e32325e56732042c",
+   "size": 41640,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-pyrgg-1.6-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-pyric",
@@ -1349953,17 +1350747,31 @@
   },
   {
    "name": "python3-pyspike",
-   "version": "0.8.0",
+   "version": "0.8.0+dfsg-3.1+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python 3 library for the numerical analysis of spike train similarity",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pyspike-0.8.0-1-x86_64.mind",
-   "sha256": "33d68482446f9a3f4990174c82db04c91fa9275d4d0252307afb1ea0a245217f",
-   "size": 289868,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pyspike-0.8.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-pkg-resources",
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3-numpy",
+    "python3-numpy2-abi0 | python3-numpy-abi9",
+    "python3:any",
+    "libc6 (>= 2.14)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pyspike-0.8.0+dfsg-3.1+b2-1-x86_64.mind",
+   "sha256": "1853810ca5c5475071e15a54b1dd42999affd71965fb76cd3ef52fc0cd3d96ae",
+   "size": 353852,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-pyspike-0.8.0%2Bdfsg-3.1%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-pyspnego",
@@ -1350015,17 +1350823,27 @@
   },
   {
    "name": "python3-pysqm",
-   "version": "0.4.0",
+   "version": "0.4.0-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "SQM reading and plotting software",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-pysqm-0.4.0-1-x86_64.mind",
-   "sha256": "6cfca7519ecb05967ff43f0d05c8a95606a6306a3bb01e080187511c6d5cd145",
-   "size": 21567,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-14/python3-pysqm-0.4.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-14"
+   "dependencies": [
+    "python3-matplotlib",
+    "python3-numpy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-pysqm-0.4.0-3-1-x86_64.mind",
+   "sha256": "80700fd57e39ee10e39111b9c0f1ab159c41377ed014cb7ec57ce62571ddee05",
+   "size": 24192,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-pysqm-0.4.0-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-pysrt",
@@ -1356542,31 +1357360,50 @@
   },
   {
    "name": "python3-receptor-python-worker",
-   "version": "1.4.4",
+   "version": "1.5.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Command to let receptor supervise a Python worker plugin",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-receptor-python-worker-1.4.4-1-x86_64.mind",
-   "sha256": "0975d447faa16f0ee6c20b92cdcc6e5e3dc04d13b69df62790f6832760d4e933",
-   "size": 14544,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-receptor-python-worker-1.4.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-receptor-python-worker-1.5.5-1-1-x86_64.mind",
+   "sha256": "660fd9ec6f10c17ba12333bf6fa26deb586d49f5328f895bf009580d4e0d9bfe",
+   "size": 16028,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-receptor-python-worker-1.5.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-receptorctl",
-   "version": "1.4.4",
+   "version": "1.5.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python library and client for interacting with receptor daemon",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-receptorctl-1.4.4-1-x86_64.mind",
-   "sha256": "40457be0ebabc616480be64b7e3259bda4ea3561bdfc12b47584532f19107ba1",
-   "size": 20299,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-receptorctl-1.4.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-click",
+    "python3-dateutil",
+    "python3-yaml",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-receptorctl-1.5.5-1-1-x86_64.mind",
+   "sha256": "ab8c5399b4428cf78d24a03ff6bbd39e3229eae96019c9e408c8ecb711f9d86f",
+   "size": 21803,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-receptorctl-1.5.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-recipe-scrapers",
@@ -1357431,17 +1358268,26 @@
   },
   {
    "name": "python3-repoze.tm2",
-   "version": "2.0",
+   "version": "2.2.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Zope-like transaction manager WSGI middleware (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-repoze.tm2-2.0-1-x86_64.mind",
-   "sha256": "630cd8bfc2af76bb83f4007a6f160f8f1a67df6dc5da49babe90ba581bf31fa4",
-   "size": 10252,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-repoze.tm2-2.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-transaction",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-repoze.tm2-2.2.0-1-1-x86_64.mind",
+   "sha256": "8777cedc9e9c6e65745691677d63354bff7ec242e53b9edaa763b923d43f043a",
+   "size": 13834,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-repoze.tm2-2.2.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-repoze.who",
@@ -1358704,17 +1359550,35 @@
   },
   {
    "name": "python3-rna",
-   "version": "2.5.1",
+   "version": "2.6.4+dfsg-1+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "ViennaRNA Python wrappers",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-rna-2.5.1-1-x86_64.mind",
-   "sha256": "102dded7974f286fed060d5c0f17dbc998f4433d15baf6b95327a7c8b3f9239c",
-   "size": 1473767,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-rna-2.5.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.38)",
+    "libdlib19.2 (>= 19.24.6+dfsg)",
+    "libgcc-s1 (>= 3.0)",
+    "libgomp1 (>= 4.9)",
+    "libgsl28 (>= 2.8+dfsg)",
+    "libgslcblas0 (>= 2.8)",
+    "libmpfr6 (>= 3.1.3)",
+    "libstdc++6 (>= 13.1)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-rna-2.6.4+dfsg-1+b1-1-x86_64.mind",
+   "sha256": "789dfa89477ac36d48bf1714d71780f16ccb5c2336d04d6d7ceb35055cc2e546",
+   "size": 2016469,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-rna-2.6.4%2Bdfsg-1%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-rnc2rng",
@@ -1358755,17 +1359619,26 @@
   },
   {
    "name": "python3-robber",
-   "version": "1.1.5",
+   "version": "1.1.5-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "BDD / TDD assertion library for Python (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-robber-1.1.5-1-x86_64.mind",
-   "sha256": "2513e84350c785e20290b864f8908b257f06b82fc2dbc87c66e5648ff77fc5ec",
-   "size": 9559,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-robber-1.1.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-termcolor",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-robber-1.1.5-3-1-x86_64.mind",
+   "sha256": "b582de386929d6342c71c7cda472391dc2218187cb1aeaf378ea882aa486238f",
+   "size": 10831,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-robber-1.1.5-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-roborock",
@@ -1361945,31 +1362818,52 @@
   },
   {
    "name": "python3-scrapli",
-   "version": "2023.7.30",
+   "version": "2023.7.30-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "sync/async screen scraping client specifically for network devices",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-scrapli-2023.7.30-1-x86_64.mind",
-   "sha256": "56a08c3a355d21d1365bec2c4b1cef9927020c0fda2360af8e8ed37051ff9bb6",
-   "size": 92786,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-scrapli-2023.7.30-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-asyncssh",
+    "python3-paramiko",
+    "python3-textfsm",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-scrapli-2023.7.30-3-1-x86_64.mind",
+   "sha256": "25f8dad909484962e1c2a182ec762167cafdcd1049f84bb9082c0d6896ff11ad",
+   "size": 112075,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-scrapli-2023.7.30-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-scrapli-replay",
-   "version": "2023.7.30",
+   "version": "2023.7.30-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "enable easy testing of scrapli programs",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-scrapli-replay-2023.7.30-1-x86_64.mind",
-   "sha256": "9df6ac83c25010bb3f249c6ec2e2058cfd7efc992f845f465026be9bf75c50f6",
-   "size": 25563,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-scrapli-replay-2023.7.30-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-asyncssh",
+    "python3-ruamel.yaml",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-scrapli-replay-2023.7.30-3-1-x86_64.mind",
+   "sha256": "de65b49acaabd8430a3757a3a5e528f63605eb1842be4bc610d96d7ba5196d91",
+   "size": 27270,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-scrapli-replay-2023.7.30-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-scrapy",
@@ -1362013,17 +1362907,27 @@
   },
   {
    "name": "python3-scrapy-djangoitem",
-   "version": "1.1.1",
+   "version": "1.1.1-6",
    "release": "1",
    "architecture": "x86_64",
    "description": "Scrapy extension to write scraped items using Django models (Python3 version)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-scrapy-djangoitem-1.1.1-1-x86_64.mind",
-   "sha256": "e0957b514395be202c1b741fedc2d6c7593db42e3487d422aba1c4e495843e12",
-   "size": 9740,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-scrapy-djangoitem-1.1.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-django",
+    "python3-scrapy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-scrapy-djangoitem-1.1.1-6-1-x86_64.mind",
+   "sha256": "a2a18a393cd4a4e712b46d89aa032c65d30bcd3b4c15c65d79d40f99373cf943",
+   "size": 10811,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-scrapy-djangoitem-1.1.1-6-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-screed",
@@ -1366590,17 +1367494,30 @@
   },
   {
    "name": "python3-solv",
-   "version": "0.7.28",
+   "version": "0.7.32-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "dependency solver using a satisfiability algorithm (Python3 bindings)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-solv-0.7.28-1-x86_64.mind",
-   "sha256": "e0e7d757dc0045b023e7b00dd3e1816c990f0b767234fd30eaa52402d632a680",
-   "size": 126588,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-solv-0.7.28-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.33)",
+    "libsolv1 (= 0.7.32-1)",
+    "libsolvext1 (>= 0.7.11)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-solv-0.7.32-1-1-x86_64.mind",
+   "sha256": "5267819c130f21869d9d64be4f253c20dbaf0f6434850d1e9ae1db7b5ffa389c",
+   "size": 138574,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-solv-0.7.32-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-somfy-mylink-synergy",
@@ -1366947,17 +1367864,26 @@
   },
   {
    "name": "python3-sparkpost",
-   "version": "1.3.10",
+   "version": "1.3.10-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "SparkPost Python API client (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-sparkpost-1.3.10-1-x86_64.mind",
-   "sha256": "58d52c39354775c9db8de4fb3c6ada628ac21fff4d1500b0e8d769f0428f3165",
-   "size": 17061,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-sparkpost-1.3.10-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-requests",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-sparkpost-1.3.10-5-1-x86_64.mind",
+   "sha256": "5cb36093c8b45ef13fd689c3d60186c9e451bbbed0f862380f469876025d829f",
+   "size": 21033,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-sparkpost-1.3.10-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-sparqlwrapper",
@@ -1367209,17 +1368135,28 @@
   },
   {
    "name": "python3-speechpy-fast",
-   "version": "2.4",
+   "version": "2.4-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Fork of the speechpy package for extracting speech features (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-speechpy-fast-2.4-1-x86_64.mind",
-   "sha256": "f9ae34154e32b39fc7426e7d5e4027ddbd06e329b0433eb59fbf38ac01db4d0d",
-   "size": 8520,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-speechpy-fast-2.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3-backports.functools-lru-cache | python3-supported-min (>= 3.2)",
+    "python3-numpy",
+    "python3-scipy",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-speechpy-fast-2.4-4-1-x86_64.mind",
+   "sha256": "ccdae3058c1980977b60b635c5d4ad57ec5986d205a0829dd8136c3ed79fa406",
+   "size": 9695,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-speechpy-fast-2.4-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-speg",
@@ -1369821,17 +1370758,25 @@
   },
   {
    "name": "python3-spoon",
-   "version": "1.0.6",
+   "version": "1.0.6-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Simple to use pre-forking server interface",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-spoon-1.0.6-1-x86_64.mind",
-   "sha256": "6dcd5409154c4dd9314c949de6227be1c5bd68e7e6c6495681f5cb9c54ef3952",
-   "size": 7075,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-15/python3-spoon-1.0.6-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-15"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-spoon-1.0.6-5-1-x86_64.mind",
+   "sha256": "8c81d2d173847c6856da21e538cf6506052af7441a8e93469ae66eb18d5be1b9",
+   "size": 8211,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-spoon-1.0.6-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-spotifyaio",
@@ -1371285,17 +1372230,26 @@
   },
   {
    "name": "python3-staticconf",
-   "version": "0.11.1",
+   "version": "0.11.1-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python library for loading and reading configuration (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-staticconf-0.11.1-1-x86_64.mind",
-   "sha256": "7f87820edf8e81282dd89ea2acd3a40abbc40aef3bd0be88c547446ba81f9a94",
-   "size": 21259,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-staticconf-0.11.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-typing-extensions",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-staticconf-0.11.1-3-1-x86_64.mind",
+   "sha256": "cd6a47b2b3b1591693c8d6d934ee1ba40e177e4fb1d366ca832ac36f00285da6",
+   "size": 22743,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-staticconf-0.11.1-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-statmake",
@@ -1372010,17 +1372964,32 @@
   },
   {
    "name": "python3-stravalib",
-   "version": "1.3.0",
+   "version": "2.3-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "tool for accessing and downloading Strava data from the Strava",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-stravalib-1.3.0-1-x86_64.mind",
-   "sha256": "75414a2389f9251a7bb28da82e066cf6c3b4c39bd6d2775f0780d9e631dae9fd",
-   "size": 38060,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-stravalib-1.3.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-arrow",
+    "python3-pint",
+    "python3-pydantic (>= 2.0)",
+    "python3-pytz",
+    "python3-requests",
+    "python3:any",
+    "python3-wheel",
+    "python3-tz"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-stravalib-2.3-1-1-x86_64.mind",
+   "sha256": "9e2b5124e5dd42bc7604e26aa433e7a9ca08db13773c751e7e949c6beae9ad75",
+   "size": 124044,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-stravalib-2.3-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-streamlink",
@@ -1372506,17 +1373475,33 @@
   },
   {
    "name": "python3-suitesparse-graphblas",
-   "version": "7.4.0.0",
+   "version": "7.4.0.0-2+b3",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python CFFI Binding around SuiteSparse:GraphBLAS (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-suitesparse-graphblas-7.4.0.0-1-x86_64.mind",
-   "sha256": "c3e7af97271217218469d963bfeccecce3905a65bec91565bc1e65471eec30a2",
-   "size": 390826,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-suitesparse-graphblas-7.4.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-numpy2-abi0 | python3-numpy-abi9",
+    "python3 (<< 3.14)",
+    "python3 (>= 3~)",
+    "python3-cffi-backend-api-min (<= 9729)",
+    "python3-cffi-backend-api-max (>= 9729)",
+    "python3-numpy",
+    "python3:any",
+    "libc6 (>= 2.14)",
+    "libgraphblas7 (>= 7.4.0+dfsg)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-suitesparse-graphblas-7.4.0.0-2+b3-1-x86_64.mind",
+   "sha256": "5e709d4769d93845050c9367c9ce6c05cbc4be6d5f5f66875db8445f592bf625",
+   "size": 399731,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-suitesparse-graphblas-7.4.0.0-2%2Bb3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-sunpinyin",
@@ -1373193,17 +1374178,34 @@
   },
   {
    "name": "python3-symmetrize",
-   "version": "0.5.5",
+   "version": "0.5.5+ds2-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Symmetrization and centering of 2D pattern",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-symmetrize-0.5.5-1-x86_64.mind",
-   "sha256": "22cde029d46f2ac088dba0cb3cd1034d866ff9d8670e547cd90be6932a803846",
-   "size": 16299,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-symmetrize-0.5.5-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-astropy",
+    "python3-matplotlib",
+    "python3-numpy",
+    "python3-photutils",
+    "python3-recommonmark",
+    "python3-scipy",
+    "python3-skimage",
+    "python3-sphinx",
+    "python3-sphinx-rtd-theme",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-symmetrize-0.5.5+ds2-4-1-x86_64.mind",
+   "sha256": "d37e515c8f3c9960d1c18812ff3a9f0a95b4b299ae251067580ddac650930a12",
+   "size": 17933,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-symmetrize-0.5.5%2Bds2-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-sympy",
@@ -1375954,17 +1376956,26 @@
   },
   {
    "name": "python3-tinyarray",
-   "version": "1.2.3",
+   "version": "1.2.4-1+b1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Arrays of numbers, optimized for small sizes",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-tinyarray-1.2.3-1-x86_64.mind",
-   "sha256": "894d4071ec35839525fef79e98fac75371ad7f9ecd615a4df3269417797999e9",
-   "size": 52272,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-tinyarray-1.2.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "libc6 (>= 2.14)",
+    "libgcc-s1 (>= 4.0)",
+    "libstdc++6 (>= 5.2)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [],
+   "filename": "python3-tinyarray-1.2.4-1+b1-1-x86_64.mind",
+   "sha256": "b104dbd352e0fecd5c1c4a651f647389054fc63a53d07b273937748c2dfb7367",
+   "size": 59514,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-tinyarray-1.2.4-1%2Bb1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-tinycss",
@@ -1377087,17 +1378098,26 @@
   },
   {
    "name": "python3-toro",
-   "version": "1.0.1",
+   "version": "1.0.1-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Synchronization primitives for Tornado coroutines (python3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-toro-1.0.1-1-x86_64.mind",
-   "sha256": "dc00ebcf90c2699b9a176f4268c9daf4953dd0203580819e66f5c4aedaa01108",
-   "size": 14104,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-toro-1.0.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-tornado",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-toro-1.0.1-5-1-x86_64.mind",
+   "sha256": "f09e62e223a9a026ba0b08ba7e34e70924516ceae1bd50b32a2c2c1dc102605a",
+   "size": 17934,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-toro-1.0.1-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-torrequest",
@@ -1377542,17 +1378562,26 @@
   },
   {
    "name": "python3-translation-finder",
-   "version": "1.0",
+   "version": "1.0-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Translation file finder for Weblate",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-translation-finder-1.0-1-x86_64.mind",
-   "sha256": "72c720b8f53561448ecb5cf466c7018f559108fb8e8a30797136e54024eb07ad",
-   "size": 10033,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-translation-finder-1.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-chardet",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-translation-finder-1.0-5-1-x86_64.mind",
+   "sha256": "41cc066c4b1dd14d2f05501369bf6ca2132fa0c882d6ed3852f4a30ba444b177",
+   "size": 11687,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-translation-finder-1.0-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-translationstring",
@@ -1378934,17 +1379963,27 @@
   },
   {
    "name": "python3-txws",
-   "version": "0.9.1",
+   "version": "0.9.1-5",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python module to add Websocket support to the Twisted framework (Python 3)",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-txws-0.9.1-1-x86_64.mind",
-   "sha256": "b6020a59588e7e45d0613ddd0ded510847750a61545829b7961d721e8dc1ea7f",
-   "size": 11715,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-txws-0.9.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-six",
+    "python3-twisted",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-txws-0.9.1-5-1-x86_64.mind",
+   "sha256": "7d04f59d0c1a9dc6e3b1af2ce0a31c971050ea17589524d22710cd07d5c930b2",
+   "size": 13432,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-txws-0.9.1-5-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-txzmq",
@@ -1382093,17 +1383132,32 @@
   },
   {
    "name": "python3-volume-key",
-   "version": "0.3.12",
+   "version": "0.3.12-9",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python 3 bindings for volume-key",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-volume-key-0.3.12-1-x86_64.mind",
-   "sha256": "e475aaaf3b88634950e588e3840ded8d776d31d5ffc7f195190a58d9ec4c5db8",
-   "size": 25834,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-volume-key-0.3.12-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any",
+    "libc6 (>= 2.14)",
+    "libglib2.0-0t64 (>= 2.18.0)",
+    "libnss3 (>= 2:3.13.4-2~)",
+    "libpython3.13 (>= 3.13.0~rc3)",
+    "libvolume-key1 (>= 0.3.9)"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-volume-key-0.3.12-9-1-x86_64.mind",
+   "sha256": "3ac5306cfdada61fbe63073987b48cde36c0d01e0d41e1c043067cd8c21410bb",
+   "size": 34857,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-volume-key-0.3.12-9-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-voluptuous",
@@ -1382383,17 +1383437,25 @@
   },
   {
    "name": "python3-vulndb",
-   "version": "0.1.3",
+   "version": "0.1.3-4",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python3 tool to provide access to the vulndb information",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-vulndb-0.1.3-1-x86_64.mind",
-   "sha256": "f11fae9509a6decd45b0325aa6a23a59bba54ac90617880a7bb1abbcc1c390ee",
-   "size": 43737,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-vulndb-0.1.3-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-vulndb-0.1.3-4-1-x86_64.mind",
+   "sha256": "dc238c8de81ad5a1b98d686d5502e52f1e821671ee9db384382a34f1cc16936d",
+   "size": 45451,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-vulndb-0.1.3-4-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-vultr",
@@ -1382633,31 +1383695,102 @@
   },
   {
    "name": "python3-watcher",
-   "version": "2:12.0.0",
+   "version": "14.0.0-1+deb13u2",
    "release": "1",
    "architecture": "x86_64",
-   "description": "OpenStack Cloud Optimization as a Service - Python 3 libraries",
+   "description": "OpenStack Cloud Optimization as a Service - Python libraries",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-watcher-2:12.0.0-1-x86_64.mind",
-   "sha256": "726d0d92dd6f0fd06c7426b1e9814d2c4608c882f0c9197aae81d8609190b734",
-   "size": 440562,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-24/python3-watcher-2.12.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-24"
+   "dependencies": [
+    "python3-apscheduler",
+    "python3-cinderclient",
+    "python3-croniter",
+    "python3-eventlet",
+    "python3-futurist",
+    "python3-glanceclient",
+    "python3-gnocchiclient",
+    "python3-ironicclient",
+    "python3-jsonpatch",
+    "python3-jsonschema",
+    "python3-keystoneauth1",
+    "python3-keystoneclient",
+    "python3-keystonemiddleware",
+    "python3-lxml",
+    "python3-microversion-parse",
+    "python3-monascaclient",
+    "python3-networkx",
+    "python3-neutronclient",
+    "python3-novaclient",
+    "python3-observabilityclient",
+    "python3-openstackclient",
+    "python3-os-resource-classes",
+    "python3-oslo.cache",
+    "python3-oslo.concurrency",
+    "python3-oslo.config",
+    "python3-oslo.context",
+    "python3-oslo.db",
+    "python3-oslo.i18n",
+    "python3-oslo.log",
+    "python3-oslo.messaging (>= 14.1.0)",
+    "python3-oslo.policy (>= 4.5.0)",
+    "python3-oslo.reports",
+    "python3-oslo.serialization",
+    "python3-oslo.service",
+    "python3-oslo.upgradecheck",
+    "python3-oslo.utils (>= 7.0.0)",
+    "python3-oslo.versionedobjects",
+    "python3-pastedeploy",
+    "python3-pbr",
+    "python3-pecan",
+    "python3-prettytable",
+    "python3-sqlalchemy (>= 1.2.5)",
+    "python3-stevedore",
+    "python3-taskflow",
+    "python3-webob",
+    "python3-wsme",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-watcher-14.0.0-1+deb13u2-1-x86_64.mind",
+   "sha256": "0d943dbe7f4cf2ffed5a4e89bbd8e8026c6d8f74f51b0e07d2484a0dccef69ea",
+   "size": 430112,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-watcher-14.0.0-1%2Bdeb13u2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-watcher-dashboard",
-   "version": "11.0.0",
+   "version": "13.0.0-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "OpenStack Optimization as a service - dashboard plugin",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-watcher-dashboard-11.0.0-1-x86_64.mind",
-   "sha256": "0f2d34426c1fd5677d9d1613b5e4cdf58f974847134756b05c29f8b7ff166bbf",
-   "size": 46908,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-watcher-dashboard-11.0.0-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "openstack-dashboard (>= 3:20.0.0+git2020.09.21.27036cc0eb)",
+    "python3-httplib2",
+    "python3-keystoneclient",
+    "python3-watcherclient",
+    "python3-yaml",
+    "python3-django-horizon",
+    "python3-pbr",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "preinst",
+    "postinst",
+    "prerm",
+    "postrm"
+   ],
+   "filename": "python3-watcher-dashboard-13.0.0-1-1-x86_64.mind",
+   "sha256": "cdbb6a8854b18a5b48711215e304593ea8d4f6c4a5a0111a1f69b6cce6643bf2",
+   "size": 50896,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-watcher-dashboard-13.0.0-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-watcherclient",
@@ -1383693,17 +1384826,34 @@
   },
   {
    "name": "python3-wikkid",
-   "version": "0.4",
+   "version": "0.5-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "VCS-backed wiki",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-wikkid-0.4-1-x86_64.mind",
-   "sha256": "27a3c52a016d3f03a78c50f51119e0e0a82456023f3cf3bd51bebe4b802555dc",
-   "size": 75240,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-wikkid-0.4-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-breezy",
+    "python3-docutils",
+    "python3-dulwich",
+    "python3-jinja2",
+    "python3-merge3",
+    "python3-pygments",
+    "python3-twisted",
+    "python3-webob",
+    "python3-zope.interface",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-wikkid-0.5-1-1-x86_64.mind",
+   "sha256": "95aa03366e9dcbb3d2e0d16ca0e3ebaad07270a60aaf16810976cb81552038be",
+   "size": 77411,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-wikkid-0.5-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-wilderness",
@@ -1383753,17 +1384903,26 @@
   },
   {
    "name": "python3-wimsapi",
-   "version": "0.5.11",
+   "version": "0.5.11-3",
    "release": "1",
    "architecture": "x86_64",
    "description": "API to communicate with a WIMS server",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-wimsapi-0.5.11-1-x86_64.mind",
-   "sha256": "b9eaf43b56088489753b1ec0c370df8c992a15f7f705666a3a177f0aede2ab0a",
-   "size": 46886,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-wimsapi-0.5.11-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-requests",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-wimsapi-0.5.11-3-1-x86_64.mind",
+   "sha256": "3d97bc5238a887caa0ac7d57ea095cc7e6ea139533223be489813d4315f8056b",
+   "size": 50100,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-wimsapi-0.5.11-3-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-windowmocker",
@@ -1383926,17 +1385085,33 @@
   },
   {
    "name": "python3-workqueue",
-   "version": "9.9",
+   "version": "1:7.14.5-1+b2",
    "release": "1",
    "architecture": "x86_64",
    "description": "cooperative computing tools work queue Python3 bindings",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-workqueue-9.9-1-x86_64.mind",
-   "sha256": "5eab882874473561d704530892015079908d87be615d6d18bf17cd752e666382",
-   "size": 436336,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-workqueue-9.9-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "libc6 (>= 2.38)",
+    "libglobus-common0t64 (>= 17)",
+    "libglobus-gss-assist3t64 (>= 11)",
+    "libglobus-gssapi-gsi4t64 (>= 13)",
+    "libssl3t64 (>= 3.0.0)",
+    "zlib1g (>= 1:1.2.0)",
+    "python3 (<< 3.14)",
+    "python3 (>= 3.13~)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-workqueue-1.7.14.5-1+b2-1-x86_64.mind",
+   "sha256": "8f5d035e8e28b9f406b903e2fdbc6505e1ed1ad6476bb492ff69178935a6688d",
+   "size": 710982,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-workqueue-1.7.14.5-1%2Bb2-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-wrapt",
@@ -1385716,17 +1386891,45 @@
   },
   {
    "name": "python3-xsar",
-   "version": "2024.02.1",
+   "version": "2025.03.07-1",
    "release": "1",
    "architecture": "x86_64",
    "description": "Python xarray reader to use Level-1 GRD Synthetic Aperture Radar products",
    "maintainer": "MindOS Team <https://github.com/MindOS-Official>",
-   "dependencies": [],
-   "filename": "python3-xsar-2024.02.1-1-x86_64.mind",
-   "sha256": "34ba1bf4117036e36845585ecc41c31494e3ebff5bdf6f7ac74ac82d071d6191",
-   "size": 566770,
-   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-16/python3-xsar-2024.02.1-1-x86_64.mind",
-   "chunk_tag": "v1.0-chunk-16"
+   "dependencies": [
+    "python3-affine",
+    "python3-aiohttp",
+    "python3-cartopy",
+    "python3-dask",
+    "python3-distributed",
+    "python3-fiona",
+    "python3-fsspec",
+    "python3-gdal",
+    "python3-geopandas",
+    "python3-jinja2",
+    "python3-lxml",
+    "python3-numpy",
+    "python3-psutil",
+    "python3-pyproj",
+    "python3-pytz",
+    "python3-rasterio",
+    "python3-rioxarray",
+    "python3-scipy",
+    "python3-shapely",
+    "python3-xarray (>= 2024.10.0)",
+    "python3:any"
+   ],
+   "origin": "debian/trixie",
+   "format": 2,
+   "maintscripts": [
+    "postinst",
+    "prerm"
+   ],
+   "filename": "python3-xsar-2025.03.07-1-1-x86_64.mind",
+   "sha256": "17d928e863dbc1c03de927d549d107b4998bf17035ed94bfabb65e8f2d327f2f",
+   "size": 574022,
+   "url": "https://github.com/MindOS-Official/packages/releases/download/v1.0-chunk-102/python3-xsar-2025.03.07-1-1-x86_64.mind",
+   "chunk_tag": "v1.0-chunk-102"
   },
   {
    "name": "python3-xstatic",
